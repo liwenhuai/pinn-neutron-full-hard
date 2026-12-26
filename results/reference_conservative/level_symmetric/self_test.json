@@ -1,0 +1,24 @@
+{
+  "reference_k_eff": 0.4787836592973832,
+  "permutations": [
+    {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "k_eff": 0.4787836592973832,
+      "abs_difference": 0.0
+    },
+    {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "k_eff": 0.4787836592973832,
+      "abs_difference": 0.0
+    }
+  ],
+  "passed": true
+}

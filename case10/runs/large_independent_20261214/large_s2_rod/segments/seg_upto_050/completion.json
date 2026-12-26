@@ -1,0 +1,8 @@
+{
+  "status": "interrupted_power_loss",
+  "completed_outer": 50,
+  "inner_per_outer": 100,
+  "completed_updates": 5000,
+  "elapsed_training_seconds": null,
+  "note": "last atomically loadable checkpoint; progress reported a later unsaved outer"
+}

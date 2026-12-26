@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "source": "l20",
+  "seed_index": 3,
+  "arm": "rod",
+  "remote_dir": "<REMOTE_HOME>/eaai_case10/CASE10/results/six_vacuum/large_independent_20261214/large_s3_rod",
+  "retrieved_unix": 1797568723.5975087,
+  "initial_checkpoint_sha256": "9882f1e946b944c0ccb298427fda8c31ef7a70d22bd4243c58ae55e64d2aff4b",
+  "final_checkpoint_sha256": "8890545f7a824c78e2d903e1baf6cb8403c716749ed0387908bf570d3581b47e",
+  "retrieved_files": [
+    "initial_random.pt",
+    "outer_200.pt",
+    "run.json",
+    "completion.json",
+    "history.json",
+    "source_hashes.json",
+    "seed_provenance.json",
+    "training_state.json",
+    "job_finished.json",
+    "run.log",
+    "sampling_regions.json",
+    "progress.json"
+  ],
+  "intermediate_outer_checkpoints_retrieved": false,
+  "night_segment_json_evidence_retrieved": false
+}

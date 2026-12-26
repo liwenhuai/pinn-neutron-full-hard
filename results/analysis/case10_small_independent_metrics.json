@@ -1,0 +1,970 @@
+{
+  "family": "small",
+  "run_count": 6,
+  "initialization_protocol": "independent fresh random weights, k=1, uniform source, independent sampling streams across pairs",
+  "reference_protocol": "common normalization and finest named S4 reference; all material metrics retained",
+  "statistical_note": "n=3 independent pairs; exploratory descriptive variability, not a high-precision uncertainty estimate",
+  "timing_note": "Night-run elapsed time sums all segments. If a hard-terminated segment lacks training elapsed time, its active wall time is used and explicitly labelled as an approximation.",
+  "rows": [
+    {
+      "seed_index": 1,
+      "arm": "integral",
+      "k_eff": 0.9863213300704956,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.014905171947199758,
+      "global_relative_l2": 0.009520323442440562,
+      "rod_relative_l2": 0.014318727527669425,
+      "rod_residual_rms_common_k": 0.014764624736125847,
+      "global_signed_balance_defect": -0.10675003237599867,
+      "global_symmetric_balance_defect": -0.00013337714010762695,
+      "rod_signed_balance_defect": -3.0896358955088914,
+      "rod_symmetric_balance_defect": -0.033106230169024226,
+      "negative_angular_volume_fraction": 0.000625,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 6099.805712223053,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s1\\e2_objective_integral_s1",
+      "checkpoint_sha256": "33659a0bd225030a1912ba38efa05b47b26c8394be8a522db04b9a880786519f",
+      "REFL_relative_l2": 0.009257328523925313,
+      "FUEL_A_relative_l2": 0.009430402201677821,
+      "FUEL_B_relative_l2": 0.009798182910449713,
+      "ROD_relative_l2": 0.014318727527669425,
+      "REFL_residual_rms_common_k": 0.004015932778641745,
+      "FUEL_A_residual_rms_common_k": 0.010856503863537741,
+      "FUEL_B_residual_rms_common_k": 0.006979694635245263,
+      "ROD_residual_rms_common_k": 0.014764624736125847
+    },
+    {
+      "seed_index": 1,
+      "arm": "differential",
+      "k_eff": 0.9844024181365967,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.016821697691844828,
+      "global_relative_l2": 0.03115495970772803,
+      "rod_relative_l2": 0.03138075579452718,
+      "rod_residual_rms_common_k": 0.015463254148533277,
+      "global_signed_balance_defect": -1.1285720441183003,
+      "global_symmetric_balance_defect": -0.0014293909776420231,
+      "rod_signed_balance_defect": -4.1603268145730326,
+      "rod_symmetric_balance_defect": -0.04528623327802143,
+      "negative_angular_volume_fraction": 0.0,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 5.684341886080802e-14,
+      "elapsed_training_seconds": 5162.240983009338,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s1\\e2_objective_differential_s1",
+      "checkpoint_sha256": "de453216d2c2c1c7a132b9d806fea863cf6422a0573f92e1ea6dea16c92d35ff",
+      "REFL_relative_l2": 0.035329935483380585,
+      "FUEL_A_relative_l2": 0.027561245671884317,
+      "FUEL_B_relative_l2": 0.03646280034376438,
+      "ROD_relative_l2": 0.03138075579452718,
+      "REFL_residual_rms_common_k": 0.0023972827288188275,
+      "FUEL_A_residual_rms_common_k": 0.007505595868012214,
+      "FUEL_B_residual_rms_common_k": 0.004164253216380788,
+      "ROD_residual_rms_common_k": 0.015463254148533277
+    },
+    {
+      "seed_index": 2,
+      "arm": "integral",
+      "k_eff": 0.9867428541183472,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.014484172069392454,
+      "global_relative_l2": 0.010561240451431458,
+      "rod_relative_l2": 0.019746713260194025,
+      "rod_residual_rms_common_k": 0.015046520440557721,
+      "global_signed_balance_defect": -0.3316082762891597,
+      "global_symmetric_balance_defect": -0.00041571198553028366,
+      "rod_signed_balance_defect": -3.1476926734510755,
+      "rod_symmetric_balance_defect": -0.03410521208251314,
+      "negative_angular_volume_fraction": 0.00034722222222222224,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": -5.684341886080802e-14,
+      "elapsed_training_seconds": 3686.6484649181366,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s2\\e2_objective_integral_s2",
+      "checkpoint_sha256": "3b6fa220c2e584f3fc7a0d6f744fc190100ee3027945f3042f586b8cb819787a",
+      "REFL_relative_l2": 0.0097018238621272,
+      "FUEL_A_relative_l2": 0.010300981240420578,
+      "FUEL_B_relative_l2": 0.011763075404582036,
+      "ROD_relative_l2": 0.019746713260194025,
+      "REFL_residual_rms_common_k": 0.003929530793678293,
+      "FUEL_A_residual_rms_common_k": 0.011150839362796865,
+      "FUEL_B_residual_rms_common_k": 0.006481295189230027,
+      "ROD_residual_rms_common_k": 0.015046520440557721
+    },
+    {
+      "seed_index": 2,
+      "arm": "differential",
+      "k_eff": 0.9841352105140686,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.017088573038594013,
+      "global_relative_l2": 0.029130590633252088,
+      "rod_relative_l2": 0.024280199634833646,
+      "rod_residual_rms_common_k": 0.01610924294086491,
+      "global_signed_balance_defect": -0.4419604113335822,
+      "global_symmetric_balance_defect": -0.0005576785847228893,
+      "rod_signed_balance_defect": -3.8354547982469427,
+      "rod_symmetric_balance_defect": -0.04120048159166633,
+      "negative_angular_volume_fraction": 0.0,
+      "incoming_angular_max": 2.9802322387695312e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 5140.380096673965,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s2\\e2_objective_differential_s2",
+      "checkpoint_sha256": "3af3c82a42d30c2b9008ba9d372fdd1c7503896a2d29d3cede24e113fa3212c9",
+      "REFL_relative_l2": 0.03390431996868691,
+      "FUEL_A_relative_l2": 0.027133544730518776,
+      "FUEL_B_relative_l2": 0.028478717543038358,
+      "ROD_relative_l2": 0.024280199634833646,
+      "REFL_residual_rms_common_k": 0.0023716429847203723,
+      "FUEL_A_residual_rms_common_k": 0.0075496936185952285,
+      "FUEL_B_residual_rms_common_k": 0.0038380322954590946,
+      "ROD_residual_rms_common_k": 0.01610924294086491
+    },
+    {
+      "seed_index": 3,
+      "arm": "integral",
+      "k_eff": 0.9876769781112671,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.013551209670495834,
+      "global_relative_l2": 0.007888035441939159,
+      "rod_relative_l2": 0.012114457439577004,
+      "rod_residual_rms_common_k": 0.01587455330763633,
+      "global_signed_balance_defect": 0.058337689539598614,
+      "global_symmetric_balance_defect": 7.28887017567219e-05,
+      "rod_signed_balance_defect": -3.4844152454809603,
+      "rod_symmetric_balance_defect": -0.03716167023824887,
+      "negative_angular_volume_fraction": 0.0010416666666666667,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": -5.684341886080802e-14,
+      "elapsed_training_seconds": 3809.620086669922,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s3\\e2_objective_integral_s3",
+      "checkpoint_sha256": "61ec377e23989163eeb2382515f764c4273f19bf85b2abbead85918403ca7bad",
+      "REFL_relative_l2": 0.009260538600096412,
+      "FUEL_A_relative_l2": 0.0069994900050550915,
+      "FUEL_B_relative_l2": 0.008240525617760492,
+      "ROD_relative_l2": 0.012114457439577004,
+      "REFL_residual_rms_common_k": 0.004179715210636839,
+      "FUEL_A_residual_rms_common_k": 0.011007377614144855,
+      "FUEL_B_residual_rms_common_k": 0.007364866545888933,
+      "ROD_residual_rms_common_k": 0.01587455330763633
+    },
+    {
+      "seed_index": 3,
+      "arm": "differential",
+      "k_eff": 0.9857999682426453,
+      "k_ref": 1.0012450598488267,
+      "k_relative_error": -0.015425885455568111,
+      "global_relative_l2": 0.029598871075759373,
+      "rod_relative_l2": 0.03151014093303546,
+      "rod_residual_rms_common_k": 0.013965846874556872,
+      "global_signed_balance_defect": -1.0599764987578055,
+      "global_symmetric_balance_defect": -0.0013375996692303364,
+      "rod_signed_balance_defect": -4.599816363213279,
+      "rod_symmetric_balance_defect": -0.0491125236959555,
+      "negative_angular_volume_fraction": 0.0,
+      "incoming_angular_max": 2.2351741790771484e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 5024.116151094437,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\e2_true_s3\\e2_objective_differential_s3",
+      "checkpoint_sha256": "dfe17f92c9a1b0bc6476b56974d1f4bf19c64d44d47cfa59dd8013f3a3002941",
+      "REFL_relative_l2": 0.033914985935460204,
+      "FUEL_A_relative_l2": 0.021649664302460275,
+      "FUEL_B_relative_l2": 0.04460575800386842,
+      "ROD_relative_l2": 0.03151014093303546,
+      "REFL_residual_rms_common_k": 0.0023995466233971917,
+      "FUEL_A_residual_rms_common_k": 0.007177088021955297,
+      "FUEL_B_residual_rms_common_k": 0.004297483179832181,
+      "ROD_residual_rms_common_k": 0.013965846874556872
+    }
+  ],
+  "aggregates": {
+    "integral.k_eff": {
+      "values": [
+        0.9863213300704956,
+        0.9867428541183472,
+        0.9876769781112671
+      ],
+      "mean": 0.9869137207667033,
+      "sample_sd": 0.0006937881241792997,
+      "min": 0.9863213300704956,
+      "max": 0.9876769781112671
+    },
+    "integral.k_ref": {
+      "values": [
+        1.0012450598488267,
+        1.0012450598488267,
+        1.0012450598488267
+      ],
+      "mean": 1.0012450598488267,
+      "sample_sd": 0.0,
+      "min": 1.0012450598488267,
+      "max": 1.0012450598488267
+    },
+    "integral.k_relative_error": {
+      "values": [
+        -0.014905171947199758,
+        -0.014484172069392454,
+        -0.013551209670495834
+      ],
+      "mean": -0.014313517895696015,
+      "sample_sd": 0.0006929253905972336,
+      "min": -0.014905171947199758,
+      "max": -0.013551209670495834
+    },
+    "integral.global_relative_l2": {
+      "values": [
+        0.009520323442440562,
+        0.010561240451431458,
+        0.007888035441939159
+      ],
+      "mean": 0.009323199778603727,
+      "sample_sd": 0.0013474604112281088,
+      "min": 0.007888035441939159,
+      "max": 0.010561240451431458
+    },
+    "integral.rod_relative_l2": {
+      "values": [
+        0.014318727527669425,
+        0.019746713260194025,
+        0.012114457439577004
+      ],
+      "mean": 0.015393299409146818,
+      "sample_sd": 0.00392795885596858,
+      "min": 0.012114457439577004,
+      "max": 0.019746713260194025
+    },
+    "integral.rod_residual_rms_common_k": {
+      "values": [
+        0.014764624736125847,
+        0.015046520440557721,
+        0.01587455330763633
+      ],
+      "mean": 0.015228566161439966,
+      "sample_sd": 0.0005769236013827803,
+      "min": 0.014764624736125847,
+      "max": 0.01587455330763633
+    },
+    "integral.global_signed_balance_defect": {
+      "values": [
+        -0.10675003237599867,
+        -0.3316082762891597,
+        0.058337689539598614
+      ],
+      "mean": -0.1266735397085199,
+      "sample_sd": 0.19573495772307142,
+      "min": -0.3316082762891597,
+      "max": 0.058337689539598614
+    },
+    "integral.global_symmetric_balance_defect": {
+      "values": [
+        -0.00013337714010762695,
+        -0.00041571198553028366,
+        7.28887017567219e-05
+      ],
+      "mean": -0.00015873347462706293,
+      "sample_sd": 0.0002452852740780206,
+      "min": -0.00041571198553028366,
+      "max": 7.28887017567219e-05
+    },
+    "integral.rod_signed_balance_defect": {
+      "values": [
+        -3.0896358955088914,
+        -3.1476926734510755,
+        -3.4844152454809603
+      ],
+      "mean": -3.240581271480309,
+      "sample_sd": 0.21315229889440487,
+      "min": -3.4844152454809603,
+      "max": -3.0896358955088914
+    },
+    "integral.rod_symmetric_balance_defect": {
+      "values": [
+        -0.033106230169024226,
+        -0.03410521208251314,
+        -0.03716167023824887
+      ],
+      "mean": -0.03479103749659541,
+      "sample_sd": 0.0021129164471694203,
+      "min": -0.03716167023824887,
+      "max": -0.033106230169024226
+    },
+    "integral.negative_angular_volume_fraction": {
+      "values": [
+        0.000625,
+        0.00034722222222222224,
+        0.0010416666666666667
+      ],
+      "mean": 0.0006712962962962962,
+      "sample_sd": 0.0003495293720032754,
+      "min": 0.00034722222222222224,
+      "max": 0.0010416666666666667
+    },
+    "integral.incoming_angular_max": {
+      "values": [
+        1.862645149230957e-08,
+        1.862645149230957e-08,
+        1.862645149230957e-08
+      ],
+      "mean": 1.862645149230957e-08,
+      "sample_sd": 0.0,
+      "min": 1.862645149230957e-08,
+      "max": 1.862645149230957e-08
+    },
+    "integral.sum_cell_vs_boundary_leakage_difference": {
+      "values": [
+        0.0,
+        -5.684341886080802e-14,
+        -5.684341886080802e-14
+      ],
+      "mean": -3.789561257387201e-14,
+      "sample_sd": 3.281856318094616e-14,
+      "min": -5.684341886080802e-14,
+      "max": 0.0
+    },
+    "integral.elapsed_training_seconds": {
+      "values": [
+        6099.805712223053,
+        3686.6484649181366,
+        3809.620086669922
+      ],
+      "mean": 4532.0247546037035,
+      "sample_sd": 1359.1296307727416,
+      "min": 3686.6484649181366,
+      "max": 6099.805712223053
+    },
+    "integral.REFL_relative_l2": {
+      "values": [
+        0.009257328523925313,
+        0.0097018238621272,
+        0.009260538600096412
+      ],
+      "mean": 0.009406563662049642,
+      "sample_sd": 0.0002557078713290533,
+      "min": 0.009257328523925313,
+      "max": 0.0097018238621272
+    },
+    "integral.FUEL_A_relative_l2": {
+      "values": [
+        0.009430402201677821,
+        0.010300981240420578,
+        0.0069994900050550915
+      ],
+      "mean": 0.008910291149051163,
+      "sample_sd": 0.001711095475009238,
+      "min": 0.0069994900050550915,
+      "max": 0.010300981240420578
+    },
+    "integral.FUEL_B_relative_l2": {
+      "values": [
+        0.009798182910449713,
+        0.011763075404582036,
+        0.008240525617760492
+      ],
+      "mean": 0.009933927977597415,
+      "sample_sd": 0.0017651938399508213,
+      "min": 0.008240525617760492,
+      "max": 0.011763075404582036
+    },
+    "integral.ROD_relative_l2": {
+      "values": [
+        0.014318727527669425,
+        0.019746713260194025,
+        0.012114457439577004
+      ],
+      "mean": 0.015393299409146818,
+      "sample_sd": 0.00392795885596858,
+      "min": 0.012114457439577004,
+      "max": 0.019746713260194025
+    },
+    "integral.REFL_residual_rms_common_k": {
+      "values": [
+        0.004015932778641745,
+        0.003929530793678293,
+        0.004179715210636839
+      ],
+      "mean": 0.004041726260985625,
+      "sample_sd": 0.0001270709975595927,
+      "min": 0.003929530793678293,
+      "max": 0.004179715210636839
+    },
+    "integral.FUEL_A_residual_rms_common_k": {
+      "values": [
+        0.010856503863537741,
+        0.011150839362796865,
+        0.011007377614144855
+      ],
+      "mean": 0.011004906946826487,
+      "sample_sd": 0.0001471833029890887,
+      "min": 0.010856503863537741,
+      "max": 0.011150839362796865
+    },
+    "integral.FUEL_B_residual_rms_common_k": {
+      "values": [
+        0.006979694635245263,
+        0.006481295189230027,
+        0.007364866545888933
+      ],
+      "mean": 0.006941952123454741,
+      "sample_sd": 0.00044299318106965057,
+      "min": 0.006481295189230027,
+      "max": 0.007364866545888933
+    },
+    "integral.ROD_residual_rms_common_k": {
+      "values": [
+        0.014764624736125847,
+        0.015046520440557721,
+        0.01587455330763633
+      ],
+      "mean": 0.015228566161439966,
+      "sample_sd": 0.0005769236013827803,
+      "min": 0.014764624736125847,
+      "max": 0.01587455330763633
+    },
+    "differential.k_eff": {
+      "values": [
+        0.9844024181365967,
+        0.9841352105140686,
+        0.9857999682426453
+      ],
+      "mean": 0.9847791989644369,
+      "sample_sd": 0.0008940511271089996,
+      "min": 0.9841352105140686,
+      "max": 0.9857999682426453
+    },
+    "differential.k_ref": {
+      "values": [
+        1.0012450598488267,
+        1.0012450598488267,
+        1.0012450598488267
+      ],
+      "mean": 1.0012450598488267,
+      "sample_sd": 0.0,
+      "min": 1.0012450598488267,
+      "max": 1.0012450598488267
+    },
+    "differential.k_relative_error": {
+      "values": [
+        -0.016821697691844828,
+        -0.017088573038594013,
+        -0.015425885455568111
+      ],
+      "mean": -0.01644538539533565,
+      "sample_sd": 0.0008929393641592562,
+      "min": -0.017088573038594013,
+      "max": -0.015425885455568111
+    },
+    "differential.global_relative_l2": {
+      "values": [
+        0.03115495970772803,
+        0.029130590633252088,
+        0.029598871075759373
+      ],
+      "mean": 0.029961473805579827,
+      "sample_sd": 0.0010597773785935324,
+      "min": 0.029130590633252088,
+      "max": 0.03115495970772803
+    },
+    "differential.rod_relative_l2": {
+      "values": [
+        0.03138075579452718,
+        0.024280199634833646,
+        0.03151014093303546
+      ],
+      "mean": 0.02905703212079876,
+      "sample_sd": 0.004137364085712721,
+      "min": 0.024280199634833646,
+      "max": 0.03151014093303546
+    },
+    "differential.rod_residual_rms_common_k": {
+      "values": [
+        0.015463254148533277,
+        0.01610924294086491,
+        0.013965846874556872
+      ],
+      "mean": 0.01517944798798502,
+      "sample_sd": 0.001099520862394184,
+      "min": 0.013965846874556872,
+      "max": 0.01610924294086491
+    },
+    "differential.global_signed_balance_defect": {
+      "values": [
+        -1.1285720441183003,
+        -0.4419604113335822,
+        -1.0599764987578055
+      ],
+      "mean": -0.876836318069896,
+      "sample_sd": 0.3781720876871061,
+      "min": -1.1285720441183003,
+      "max": -0.4419604113335822
+    },
+    "differential.global_symmetric_balance_defect": {
+      "values": [
+        -0.0014293909776420231,
+        -0.0005576785847228893,
+        -0.0013375996692303364
+      ],
+      "mean": -0.0011082230771984163,
+      "sample_sd": 0.0004789893941637268,
+      "min": -0.0014293909776420231,
+      "max": -0.0005576785847228893
+    },
+    "differential.rod_signed_balance_defect": {
+      "values": [
+        -4.1603268145730326,
+        -3.8354547982469427,
+        -4.599816363213279
+      ],
+      "mean": -4.198532658677752,
+      "sample_sd": 0.38361036924496983,
+      "min": -4.599816363213279,
+      "max": -3.8354547982469427
+    },
+    "differential.rod_symmetric_balance_defect": {
+      "values": [
+        -0.04528623327802143,
+        -0.04120048159166633,
+        -0.0491125236959555
+      ],
+      "mean": -0.04519974618854775,
+      "sample_sd": 0.003956730035963456,
+      "min": -0.0491125236959555,
+      "max": -0.04120048159166633
+    },
+    "differential.negative_angular_volume_fraction": {
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "differential.incoming_angular_max": {
+      "values": [
+        1.862645149230957e-08,
+        2.9802322387695312e-08,
+        2.2351741790771484e-08
+      ],
+      "mean": 2.359350522359212e-08,
+      "sample_sd": 5.690474926128784e-09,
+      "min": 1.862645149230957e-08,
+      "max": 2.9802322387695312e-08
+    },
+    "differential.sum_cell_vs_boundary_leakage_difference": {
+      "values": [
+        5.684341886080802e-14,
+        0.0,
+        0.0
+      ],
+      "mean": 1.8947806286936004e-14,
+      "sample_sd": 3.281856318094616e-14,
+      "min": 0.0,
+      "max": 5.684341886080802e-14
+    },
+    "differential.elapsed_training_seconds": {
+      "values": [
+        5162.240983009338,
+        5140.380096673965,
+        5024.116151094437
+      ],
+      "mean": 5108.912410259247,
+      "sample_sd": 74.2447221295983,
+      "min": 5024.116151094437,
+      "max": 5162.240983009338
+    },
+    "differential.REFL_relative_l2": {
+      "values": [
+        0.035329935483380585,
+        0.03390431996868691,
+        0.033914985935460204
+      ],
+      "mean": 0.03438308046250923,
+      "sample_sd": 0.0008200178434788895,
+      "min": 0.03390431996868691,
+      "max": 0.035329935483380585
+    },
+    "differential.FUEL_A_relative_l2": {
+      "values": [
+        0.027561245671884317,
+        0.027133544730518776,
+        0.021649664302460275
+      ],
+      "mean": 0.02544815156828779,
+      "sample_sd": 0.003296530169026454,
+      "min": 0.021649664302460275,
+      "max": 0.027561245671884317
+    },
+    "differential.FUEL_B_relative_l2": {
+      "values": [
+        0.03646280034376438,
+        0.028478717543038358,
+        0.04460575800386842
+      ],
+      "mean": 0.03651575863022372,
+      "sample_sd": 0.008063650658441933,
+      "min": 0.028478717543038358,
+      "max": 0.04460575800386842
+    },
+    "differential.ROD_relative_l2": {
+      "values": [
+        0.03138075579452718,
+        0.024280199634833646,
+        0.03151014093303546
+      ],
+      "mean": 0.02905703212079876,
+      "sample_sd": 0.004137364085712721,
+      "min": 0.024280199634833646,
+      "max": 0.03151014093303546
+    },
+    "differential.REFL_residual_rms_common_k": {
+      "values": [
+        0.0023972827288188275,
+        0.0023716429847203723,
+        0.0023995466233971917
+      ],
+      "mean": 0.0023894907789787975,
+      "sample_sd": 1.5498036152486708e-05,
+      "min": 0.0023716429847203723,
+      "max": 0.0023995466233971917
+    },
+    "differential.FUEL_A_residual_rms_common_k": {
+      "values": [
+        0.007505595868012214,
+        0.0075496936185952285,
+        0.007177088021955297
+      ],
+      "mean": 0.007410792502854246,
+      "sample_sd": 0.00020359148114743416,
+      "min": 0.007177088021955297,
+      "max": 0.0075496936185952285
+    },
+    "differential.FUEL_B_residual_rms_common_k": {
+      "values": [
+        0.004164253216380788,
+        0.0038380322954590946,
+        0.004297483179832181
+      ],
+      "mean": 0.0040999228972240205,
+      "sample_sd": 0.0002363843718605597,
+      "min": 0.0038380322954590946,
+      "max": 0.004297483179832181
+    },
+    "differential.ROD_residual_rms_common_k": {
+      "values": [
+        0.015463254148533277,
+        0.01610924294086491,
+        0.013965846874556872
+      ],
+      "mean": 0.01517944798798502,
+      "sample_sd": 0.001099520862394184,
+      "min": 0.013965846874556872,
+      "max": 0.01610924294086491
+    }
+  },
+  "paired_contrasts": {
+    "differential_minus_integral.k_eff": {
+      "paired_differences": [
+        -0.0019189119338989258,
+        -0.0026076436042785645,
+        -0.0018770098686218262
+      ],
+      "mean": -0.002134521802266439,
+      "sample_sd": 0.0004102707952353206,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.003153690956778625,
+        -0.0011153526477542528
+      ]
+    },
+    "differential_minus_integral.k_ref": {
+      "paired_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "exploratory_95_percent_paired_t_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "differential_minus_integral.k_relative_error": {
+      "paired_differences": [
+        -0.00191652574464507,
+        -0.002604400969201559,
+        -0.0018746757850722773
+      ],
+      "mean": -0.0021318674996396356,
+      "sample_sd": 0.0004097606187412757,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0031497693054832686,
+        -0.0011139656937960026
+      ]
+    },
+    "differential_minus_integral.global_relative_l2": {
+      "paired_differences": [
+        0.021634636265287464,
+        0.01856935018182063,
+        0.021710835633820216
+      ],
+      "mean": 0.020638274026976103,
+      "sample_sd": 0.0017921456396540099,
+      "exploratory_95_percent_paired_t_interval": [
+        0.016186337458395234,
+        0.025090210595556973
+      ]
+    },
+    "differential_minus_integral.rod_relative_l2": {
+      "paired_differences": [
+        0.017062028266857758,
+        0.004533486374639621,
+        0.01939568349345846
+      ],
+      "mean": 0.013663732711651945,
+      "sample_sd": 0.007992655085142573,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0061911232031104605,
+        0.03351858862641435
+      ]
+    },
+    "differential_minus_integral.rod_residual_rms_common_k": {
+      "paired_differences": [
+        0.0006986294124074303,
+        0.0010627225003071884,
+        -0.0019087064330794573
+      ],
+      "mean": -4.91181734549462e-05,
+      "sample_sd": 0.0016207073504072484,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.004075178422463959,
+        0.003976942075554066
+      ]
+    },
+    "differential_minus_integral.global_signed_balance_defect": {
+      "paired_differences": [
+        -1.0218220117423016,
+        -0.11035213504442254,
+        -1.1183141882974041
+      ],
+      "mean": -0.7501627783613761,
+      "sample_sd": 0.5561887534914076,
+      "exploratory_95_percent_paired_t_interval": [
+        -2.1318122358127507,
+        0.6314866790899983
+      ]
+    },
+    "differential_minus_integral.global_symmetric_balance_defect": {
+      "paired_differences": [
+        -0.0012960138375343962,
+        -0.00014196659919260562,
+        -0.0014104883709870582
+      ],
+      "mean": -0.0009494896025713534,
+      "sample_sd": 0.0007016738241103738,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.002692544010457553,
+        0.0007935648053148465
+      ]
+    },
+    "differential_minus_integral.rod_signed_balance_defect": {
+      "paired_differences": [
+        -1.0706909190641412,
+        -0.6877621247958672,
+        -1.1154011177323184
+      ],
+      "mean": -0.9579513871974422,
+      "sample_sd": 0.23505622434657492,
+      "exploratory_95_percent_paired_t_interval": [
+        -1.5418634185003746,
+        -0.37403935589450976
+      ]
+    },
+    "differential_minus_integral.rod_symmetric_balance_defect": {
+      "paired_differences": [
+        -0.012180003108997202,
+        -0.007095269509153193,
+        -0.011950853457706627
+      ],
+      "mean": -0.01040870869195234,
+      "sample_sd": 0.0028718089776747268,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.017542677674605583,
+        -0.0032747397092990974
+      ]
+    },
+    "differential_minus_integral.negative_angular_volume_fraction": {
+      "paired_differences": [
+        -0.000625,
+        -0.00034722222222222224,
+        -0.0010416666666666667
+      ],
+      "mean": -0.0006712962962962962,
+      "sample_sd": 0.0003495293720032754,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0015395753906866966,
+        0.0001969827980941042
+      ]
+    },
+    "differential_minus_integral.incoming_angular_max": {
+      "paired_differences": [
+        0.0,
+        1.1175870895385742e-08,
+        3.725290298461914e-09
+      ],
+      "mean": 4.967053731282552e-09,
+      "sample_sd": 5.690474926128784e-09,
+      "exploratory_95_percent_paired_t_interval": [
+        -9.168869631015255e-09,
+        1.9102977093580357e-08
+      ]
+    },
+    "differential_minus_integral.sum_cell_vs_boundary_leakage_difference": {
+      "paired_differences": [
+        5.684341886080802e-14,
+        5.684341886080802e-14,
+        5.684341886080802e-14
+      ],
+      "mean": 5.684341886080802e-14,
+      "sample_sd": 0.0,
+      "exploratory_95_percent_paired_t_interval": [
+        5.684341886080802e-14,
+        5.684341886080802e-14
+      ]
+    },
+    "differential_minus_integral.elapsed_training_seconds": {
+      "paired_differences": [
+        -937.5647292137146,
+        1453.7316317558289,
+        1214.4960644245148
+      ],
+      "mean": 576.887655655543,
+      "sample_sd": 1316.9976969213803,
+      "exploratory_95_percent_paired_t_interval": [
+        -2694.7159896782273,
+        3848.491300989313
+      ]
+    },
+    "differential_minus_integral.REFL_relative_l2": {
+      "paired_differences": [
+        0.02607260695945527,
+        0.02420249610655971,
+        0.024654447335363792
+      ],
+      "mean": 0.02497651680045959,
+      "sample_sd": 0.0009757690330143507,
+      "exploratory_95_percent_paired_t_interval": [
+        0.022552572147499332,
+        0.02740046145341985
+      ]
+    },
+    "differential_minus_integral.FUEL_A_relative_l2": {
+      "paired_differences": [
+        0.018130843470206496,
+        0.0168325634900982,
+        0.014650174297405182
+      ],
+      "mean": 0.01653786041923663,
+      "sample_sd": 0.001758949088974373,
+      "exploratory_95_percent_paired_t_interval": [
+        0.012168388654102177,
+        0.02090733218437108
+      ]
+    },
+    "differential_minus_integral.FUEL_B_relative_l2": {
+      "paired_differences": [
+        0.02666461743331467,
+        0.016715642138456322,
+        0.03636523238610793
+      ],
+      "mean": 0.026581830652626304,
+      "sample_sd": 0.00982505671553319,
+      "exploratory_95_percent_paired_t_interval": [
+        0.0021750367445665907,
+        0.05098862456068602
+      ]
+    },
+    "differential_minus_integral.ROD_relative_l2": {
+      "paired_differences": [
+        0.017062028266857758,
+        0.004533486374639621,
+        0.01939568349345846
+      ],
+      "mean": 0.013663732711651945,
+      "sample_sd": 0.007992655085142573,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0061911232031104605,
+        0.03351858862641435
+      ]
+    },
+    "differential_minus_integral.REFL_residual_rms_common_k": {
+      "paired_differences": [
+        -0.0016186500498229172,
+        -0.0015578878089579206,
+        -0.0017801685872396475
+      ],
+      "mean": -0.0016522354820068285,
+      "sample_sd": 0.00011488329747886605,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001937621413735044,
+        -0.0013668495502786129
+      ]
+    },
+    "differential_minus_integral.FUEL_A_residual_rms_common_k": {
+      "paired_differences": [
+        -0.0033509079955255277,
+        -0.003601145744201636,
+        -0.0038302895921895584
+      ],
+      "mean": -0.003594114443972241,
+      "sample_sd": 0.00023976813423018872,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.004189731508311868,
+        -0.0029984973796326145
+      ]
+    },
+    "differential_minus_integral.FUEL_B_residual_rms_common_k": {
+      "paired_differences": [
+        -0.0028154414188644753,
+        -0.0026432628937709327,
+        -0.0030673833660567525
+      ],
+      "mean": -0.0028420292262307197,
+      "sample_sd": 0.00021330665104115983,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0033719123222691605,
+        -0.002312146130192279
+      ]
+    },
+    "differential_minus_integral.ROD_residual_rms_common_k": {
+      "paired_differences": [
+        0.0006986294124074303,
+        0.0010627225003071884,
+        -0.0019087064330794573
+      ],
+      "mean": -4.91181734549462e-05,
+      "sample_sd": 0.0016207073504072484,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.004075178422463959,
+        0.003976942075554066
+      ]
+    }
+  }
+}

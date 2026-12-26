@@ -1,0 +1,6431 @@
+[
+  {
+    "outer": 0,
+    "k": 1.0,
+    "k_balance": 0.34276649502692164,
+    "balance_defect": -1.917438006656566,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.7020407915115356,
+    "production": 11120.236840169076,
+    "absorption": 13214.231595802585,
+    "leakage": 19228.370004729197,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 1.1888121366500854,
+        "mean_flux_ratio": 2.403862237930298
+      },
+      "FUEL_A": {
+        "relative_l2": 0.671705424785614,
+        "mean_flux_ratio": 0.48055317997932434
+      },
+      "FUEL_B": {
+        "relative_l2": 0.4473930597305298,
+        "mean_flux_ratio": 0.9743850231170654
+      },
+      "ROD": {
+        "relative_l2": 1.12465500831604,
+        "mean_flux_ratio": 2.1933341026306152
+      }
+    }
+  },
+  {
+    "k": 1.0,
+    "k_balance": 0.3571520222930807,
+    "balance_defect": -1.7999281470661677,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.7014972567558289,
+    "production": 7684.934691018492,
+    "absorption": 7050.718654380478,
+    "leakage": 14466.54629536744,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 1.2241544723510742,
+        "mean_flux_ratio": 2.4754562377929688
+      },
+      "FUEL_A": {
+        "relative_l2": 0.6672556400299072,
+        "mean_flux_ratio": 0.45781296491622925
+      },
+      "FUEL_B": {
+        "relative_l2": 0.43930327892303467,
+        "mean_flux_ratio": 1.0158241987228394
+      },
+      "ROD": {
+        "relative_l2": 0.8691166043281555,
+        "mean_flux_ratio": 0.21532198786735535
+      }
+    },
+    "heldout_fixed_source_loss": 231.3875675201416,
+    "outer": 1,
+    "k_updated": 0.6785759925842285,
+    "balance_defect_updated": -0.8999640215599445
+  },
+  {
+    "k": 0.6785759925842285,
+    "k_balance": 0.3642517278136942,
+    "balance_defect": -0.8629314311209076,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.6750351190567017,
+    "production": 3266.5172688050716,
+    "absorption": 2963.045008003753,
+    "leakage": 6004.701798336216,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 1.1457632780075073,
+        "mean_flux_ratio": 2.383126735687256
+      },
+      "FUEL_A": {
+        "relative_l2": 0.6464312076568604,
+        "mean_flux_ratio": 0.48465290665626526
+      },
+      "FUEL_B": {
+        "relative_l2": 0.42722558975219727,
+        "mean_flux_ratio": 1.0420128107070923
+      },
+      "ROD": {
+        "relative_l2": 0.8109833598136902,
+        "mean_flux_ratio": 0.3196069002151489
+      }
+    },
+    "heldout_fixed_source_loss": 12.275604486465454,
+    "outer": 2,
+    "k_updated": 0.5214138627052307,
+    "balance_defect_updated": -0.43146572244105075
+  },
+  {
+    "k": 0.5214138627052307,
+    "k_balance": 0.41743767987331415,
+    "balance_defect": -0.2490819296989952,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.6392280459403992,
+    "production": 2524.760351850903,
+    "absorption": 2280.6957700325333,
+    "leakage": 3767.5372323574966,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 1.0469762086868286,
+        "mean_flux_ratio": 2.2518486976623535
+      },
+      "FUEL_A": {
+        "relative_l2": 0.6166959404945374,
+        "mean_flux_ratio": 0.5246550440788269
+      },
+      "FUEL_B": {
+        "relative_l2": 0.41616368293762207,
+        "mean_flux_ratio": 1.0697184801101685
+      },
+      "ROD": {
+        "relative_l2": 0.6837126016616821,
+        "mean_flux_ratio": 0.5405851602554321
+      }
+    },
+    "heldout_fixed_source_loss": 1.7283646315336227,
+    "outer": 3,
+    "k_updated": 0.469425767660141,
+    "balance_defect_updated": -0.12454095615566962
+  },
+  {
+    "k": 0.469425767660141,
+    "k_balance": 0.485266387473962,
+    "balance_defect": 0.03264314245270268,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.5911458730697632,
+    "production": 2552.05753272388,
+    "absorption": 2261.935661574618,
+    "leakage": 2997.150066593225,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.9232192039489746,
+        "mean_flux_ratio": 2.081878423690796
+      },
+      "FUEL_A": {
+        "relative_l2": 0.5750309824943542,
+        "mean_flux_ratio": 0.5787364840507507
+      },
+      "FUEL_B": {
+        "relative_l2": 0.40161237120628357,
+        "mean_flux_ratio": 1.0991277694702148
+      },
+      "ROD": {
+        "relative_l2": 0.5773600339889526,
+        "mean_flux_ratio": 0.7274590134620667
+      }
+    },
+    "heldout_fixed_source_loss": 0.8568483591079712,
+    "outer": 4,
+    "k_updated": 0.4773460924625397,
+    "balance_defect_updated": 0.01632154053086421
+  },
+  {
+    "k": 0.4773460924625397,
+    "k_balance": 0.5544080801042179,
+    "balance_defect": 0.13899867337285585,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.5409046411514282,
+    "production": 2736.205638066197,
+    "absorption": 2359.2405350713652,
+    "leakage": 2576.1233895522505,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.8028372526168823,
+        "mean_flux_ratio": 1.912125587463379
+      },
+      "FUEL_A": {
+        "relative_l2": 0.5299094915390015,
+        "mean_flux_ratio": 0.6348724961280823
+      },
+      "FUEL_B": {
+        "relative_l2": 0.38580960035324097,
+        "mean_flux_ratio": 1.12213933467865
+      },
+      "ROD": {
+        "relative_l2": 0.5171285271644592,
+        "mean_flux_ratio": 0.8348432779312134
+      }
+    },
+    "heldout_fixed_source_loss": 0.6929381191730499,
+    "outer": 5,
+    "k_updated": 0.5158770680427551,
+    "balance_defect_updated": 0.06949936958750624
+  },
+  {
+    "k": 0.5158770680427551,
+    "k_balance": 0.6153019026100731,
+    "balance_defect": 0.16158707480923395,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.495893657207489,
+    "production": 2912.6381115374584,
+    "absorption": 2448.4313080008574,
+    "leakage": 2285.241868016031,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.7042738795280457,
+        "mean_flux_ratio": 1.7703975439071655
+      },
+      "FUEL_A": {
+        "relative_l2": 0.48819422721862793,
+        "mean_flux_ratio": 0.6836806535720825
+      },
+      "FUEL_B": {
+        "relative_l2": 0.36975085735321045,
+        "mean_flux_ratio": 1.13445246219635
+      },
+      "ROD": {
+        "relative_l2": 0.4813259541988373,
+        "mean_flux_ratio": 0.8905104398727417
+      }
+    },
+    "heldout_fixed_source_loss": 0.6271781586110592,
+    "outer": 6,
+    "k_updated": 0.5655894875526428,
+    "balance_defect_updated": 0.08079353378650911
+  },
+  {
+    "k": 0.5655894875526428,
+    "k_balance": 0.6655076358673349,
+    "balance_defect": 0.15013824474676665,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.45744872093200684,
+    "production": 3042.1930519319635,
+    "absorption": 2508.5302990424016,
+    "leakage": 2062.7065853656495,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.6281984448432922,
+        "mean_flux_ratio": 1.6601805686950684
+      },
+      "FUEL_A": {
+        "relative_l2": 0.45167672634124756,
+        "mean_flux_ratio": 0.7231951355934143
+      },
+      "FUEL_B": {
+        "relative_l2": 0.3535175323486328,
+        "mean_flux_ratio": 1.1378799676895142
+      },
+      "ROD": {
+        "relative_l2": 0.45059072971343994,
+        "mean_flux_ratio": 0.9277656674385071
+      }
+    },
+    "heldout_fixed_source_loss": 0.5750866644084454,
+    "outer": 7,
+    "k_updated": 0.6155485510826111,
+    "balance_defect_updated": 0.07506913834221252
+  },
+  {
+    "k": 0.6155485510826111,
+    "k_balance": 0.7071190866030089,
+    "balance_defect": 0.12949803965878143,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.4245126247406006,
+    "production": 3133.21676056306,
+    "absorption": 2545.6009501106896,
+    "leakage": 1885.3595767999802,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.5691165328025818,
+        "mean_flux_ratio": 1.5753268003463745
+      },
+      "FUEL_A": {
+        "relative_l2": 0.419824481010437,
+        "mean_flux_ratio": 0.754796028137207
+      },
+      "FUEL_B": {
+        "relative_l2": 0.33729124069213867,
+        "mean_flux_ratio": 1.1358858346939087
+      },
+      "ROD": {
+        "relative_l2": 0.42963945865631104,
+        "mean_flux_ratio": 0.9511873722076416
+      }
+    },
+    "heldout_fixed_source_loss": 0.5271681770682335,
+    "outer": 8,
+    "k_updated": 0.6613337993621826,
+    "balance_defect_updated": 0.06474904737867881
+  },
+  {
+    "k": 0.6613337993621826,
+    "k_balance": 0.7421334651482011,
+    "balance_defect": 0.10887484472874841,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.3957231044769287,
+    "production": 3199.214722665453,
+    "absorption": 2568.7186356157085,
+    "leakage": 1742.1161035596533,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.5218768119812012,
+        "mean_flux_ratio": 1.5088852643966675
+      },
+      "FUEL_A": {
+        "relative_l2": 0.39161592721939087,
+        "mean_flux_ratio": 0.7803505063056946
+      },
+      "FUEL_B": {
+        "relative_l2": 0.32143911719322205,
+        "mean_flux_ratio": 1.1311697959899902
+      },
+      "ROD": {
+        "relative_l2": 0.4107092022895813,
+        "mean_flux_ratio": 0.964808464050293
+      }
+    },
+    "heldout_fixed_source_loss": 0.4888690337538719,
+    "outer": 9,
+    "k_updated": 0.7017336487770081,
+    "balance_defect_updated": 0.05443740010178
+  },
+  {
+    "k": 0.7017336487770081,
+    "k_balance": 0.7722397151153497,
+    "balance_defect": 0.0913007515131622,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.36983951926231384,
+    "production": 3251.208234445495,
+    "absorption": 2585.296254827459,
+    "leakage": 1624.8060887950267,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.48259156942367554,
+        "mean_flux_ratio": 1.4552890062332153
+      },
+      "FUEL_A": {
+        "relative_l2": 0.36600595712661743,
+        "mean_flux_ratio": 0.8015658259391785
+      },
+      "FUEL_B": {
+        "relative_l2": 0.3061038553714752,
+        "mean_flux_ratio": 1.1250190734863281
+      },
+      "ROD": {
+        "relative_l2": 0.38771873712539673,
+        "mean_flux_ratio": 0.9725685119628906
+      }
+    },
+    "heldout_fixed_source_loss": 0.4510284811258316,
+    "outer": 10,
+    "k_updated": 0.7369866967201233,
+    "balance_defect_updated": 0.045650356625287936
+  },
+  {
+    "k": 0.7369866967201233,
+    "k_balance": 0.7977111026531237,
+    "balance_defect": 0.07612330545611809,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.3462769091129303,
+    "production": 3294.5206760685032,
+    "absorption": 2602.5272086508594,
+    "leakage": 1527.4399750967268,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.4489947557449341,
+        "mean_flux_ratio": 1.4108827114105225
+      },
+      "FUEL_A": {
+        "relative_l2": 0.3425523340702057,
+        "mean_flux_ratio": 0.8195443749427795
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2911912500858307,
+        "mean_flux_ratio": 1.1179907321929932
+      },
+      "ROD": {
+        "relative_l2": 0.361897736787796,
+        "mean_flux_ratio": 0.989788293838501
+      }
+    },
+    "heldout_fixed_source_loss": 0.4227691553533077,
+    "outer": 11,
+    "k_updated": 0.7673488855361938,
+    "balance_defect_updated": 0.03806167046684894
+  },
+  {
+    "k": 0.7673488855361938,
+    "k_balance": 0.8203722567897053,
+    "balance_defect": 0.06463330617859184,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.32517892122268677,
+    "production": 3329.406422582304,
+    "absorption": 2612.872905342484,
+    "leakage": 1445.536426551544,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.4199042320251465,
+        "mean_flux_ratio": 1.3738815784454346
+      },
+      "FUEL_A": {
+        "relative_l2": 0.3214913010597229,
+        "mean_flux_ratio": 0.8348004817962646
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2769351005554199,
+        "mean_flux_ratio": 1.1112996339797974
+      },
+      "ROD": {
+        "relative_l2": 0.35745638608932495,
+        "mean_flux_ratio": 0.9941859245300293
+      }
+    },
+    "heldout_fixed_source_loss": 0.39877903647720814,
+    "outer": 12,
+    "k_updated": 0.7938605546951294,
+    "balance_defect_updated": 0.03231667316289066
+  },
+  {
+    "k": 0.7938605546951294,
+    "k_balance": 0.8402303949616641,
+    "balance_defect": 0.05518705410395243,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.30543848872184753,
+    "production": 3360.4296403751327,
+    "absorption": 2623.4298993690395,
+    "leakage": 1375.9846189886948,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.3940817713737488,
+        "mean_flux_ratio": 1.3420134782791138
+      },
+      "FUEL_A": {
+        "relative_l2": 0.3017088770866394,
+        "mean_flux_ratio": 0.8481098413467407
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2632658779621124,
+        "mean_flux_ratio": 1.1047652959823608
+      },
+      "ROD": {
+        "relative_l2": 0.3326462209224701,
+        "mean_flux_ratio": 1.0008869171142578
+      }
+    },
+    "heldout_fixed_source_loss": 0.37148725241422653,
+    "outer": 13,
+    "k_updated": 0.8170454502105713,
+    "balance_defect_updated": 0.027593556350875126
+  },
+  {
+    "k": 0.8170454502105713,
+    "k_balance": 0.8581939386336335,
+    "balance_defect": 0.04794777330701781,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.2872753441333771,
+    "production": 3387.46334778234,
+    "absorption": 2630.6827112278847,
+    "leakage": 1316.5175605144934,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.3709796369075775,
+        "mean_flux_ratio": 1.3143963813781738
+      },
+      "FUEL_A": {
+        "relative_l2": 0.28346285223960876,
+        "mean_flux_ratio": 0.8597858548164368
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2501847743988037,
+        "mean_flux_ratio": 1.0987164974212646
+      },
+      "ROD": {
+        "relative_l2": 0.32063865661621094,
+        "mean_flux_ratio": 1.0000178813934326
+      }
+    },
+    "heldout_fixed_source_loss": 0.3488352745771408,
+    "outer": 14,
+    "k_updated": 0.8376197218894958,
+    "balance_defect_updated": 0.023973854647464266
+  },
+  {
+    "k": 0.8376197218894958,
+    "k_balance": 0.8741463701556212,
+    "balance_defect": 0.041785505852552716,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.27017107605934143,
+    "production": 3411.854725321658,
+    "absorption": 2637.930058612058,
+    "leakage": 1265.1402300791337,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.3499409556388855,
+        "mean_flux_ratio": 1.2899713516235352
+      },
+      "FUEL_A": {
+        "relative_l2": 0.2662389874458313,
+        "mean_flux_ratio": 0.8701657056808472
+      },
+      "FUEL_B": {
+        "relative_l2": 0.23763874173164368,
+        "mean_flux_ratio": 1.0931097269058228
+      },
+      "ROD": {
+        "relative_l2": 0.3027276396751404,
+        "mean_flux_ratio": 1.0006743669509888
+      }
+    },
+    "heldout_fixed_source_loss": 0.33441589772701263,
+    "outer": 15,
+    "k_updated": 0.8558830618858337,
+    "balance_defect_updated": 0.02089273477911502
+  },
+  {
+    "k": 0.8558830618858337,
+    "k_balance": 0.8880165983990922,
+    "balance_defect": 0.03618573861253103,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.25408241152763367,
+    "production": 3433.7744966110095,
+    "absorption": 2646.1364538955895,
+    "leakage": 1220.6544403302448,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.3306504189968109,
+        "mean_flux_ratio": 1.2681962251663208
+      },
+      "FUEL_A": {
+        "relative_l2": 0.2500106990337372,
+        "mean_flux_ratio": 0.8794620037078857
+      },
+      "FUEL_B": {
+        "relative_l2": 0.22563695907592773,
+        "mean_flux_ratio": 1.0877896547317505
+      },
+      "ROD": {
+        "relative_l2": 0.281950980424881,
+        "mean_flux_ratio": 1.0065317153930664
+      }
+    },
+    "heldout_fixed_source_loss": 0.31658661365509033,
+    "outer": 16,
+    "k_updated": 0.8719498515129089,
+    "balance_defect_updated": 0.018092845240897826
+  },
+  {
+    "k": 0.8719498515129089,
+    "k_balance": 0.9007781660005592,
+    "balance_defect": 0.03200378914116829,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.23919017612934113,
+    "production": 3453.4914700544846,
+    "absorption": 2651.8220776775297,
+    "leakage": 1182.0757679906578,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.31285789608955383,
+        "mean_flux_ratio": 1.2487090826034546
+      },
+      "FUEL_A": {
+        "relative_l2": 0.23499377071857452,
+        "mean_flux_ratio": 0.8878487348556519
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2142699658870697,
+        "mean_flux_ratio": 1.0829206705093384
+      },
+      "ROD": {
+        "relative_l2": 0.26838093996047974,
+        "mean_flux_ratio": 1.0059430599212646
+      }
+    },
+    "heldout_fixed_source_loss": 0.30000428296625614,
+    "outer": 17,
+    "k_updated": 0.8863639831542969,
+    "balance_defect_updated": 0.01600192299316161
+  },
+  {
+    "k": 0.8863639831542969,
+    "k_balance": 0.9118825706913802,
+    "balance_defect": 0.027984510678535517,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.2251633256673813,
+    "production": 3472.128196228546,
+    "absorption": 2659.18677053659,
+    "leakage": 1148.4616129564881,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.296286940574646,
+        "mean_flux_ratio": 1.2310270071029663
+      },
+      "FUEL_A": {
+        "relative_l2": 0.22085945308208466,
+        "mean_flux_ratio": 0.895458459854126
+      },
+      "FUEL_B": {
+        "relative_l2": 0.2032981812953949,
+        "mean_flux_ratio": 1.078352689743042
+      },
+      "ROD": {
+        "relative_l2": 0.2528553903102875,
+        "mean_flux_ratio": 1.010722279548645
+      }
+    },
+    "heldout_fixed_source_loss": 0.2884494215250015,
+    "outer": 18,
+    "k_updated": 0.8991232514381409,
+    "balance_defect_updated": 0.013992283286613727
+  },
+  {
+    "k": 0.8991232514381409,
+    "k_balance": 0.9227186428908637,
+    "balance_defect": 0.02557159935427205,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.21209195256233215,
+    "production": 3487.4078863115287,
+    "absorption": 2660.4607684100706,
+    "leakage": 1119.0314020152846,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.2808762192726135,
+        "mean_flux_ratio": 1.2154088020324707
+      },
+      "FUEL_A": {
+        "relative_l2": 0.20769314467906952,
+        "mean_flux_ratio": 0.9022419452667236
+      },
+      "FUEL_B": {
+        "relative_l2": 0.1928892582654953,
+        "mean_flux_ratio": 1.0744675397872925
+      },
+      "ROD": {
+        "relative_l2": 0.24204476177692413,
+        "mean_flux_ratio": 1.0008145570755005
+      }
+    },
+    "heldout_fixed_source_loss": 0.27077493257820606,
+    "outer": 19,
+    "k_updated": 0.9109209179878235,
+    "balance_defect_updated": 0.01278583129747779
+  },
+  {
+    "k": 0.9109209179878235,
+    "k_balance": 0.9316045603192851,
+    "balance_defect": 0.022202169474538354,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.19965118169784546,
+    "production": 3503.8156547646663,
+    "absorption": 2667.76978322219,
+    "leakage": 1093.2848573474287,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.26623860001564026,
+        "mean_flux_ratio": 1.2007535696029663
+      },
+      "FUEL_A": {
+        "relative_l2": 0.19516900181770325,
+        "mean_flux_ratio": 0.9086094498634338
+      },
+      "FUEL_B": {
+        "relative_l2": 0.182901531457901,
+        "mean_flux_ratio": 1.0703954696655273
+      },
+      "ROD": {
+        "relative_l2": 0.2295120358467102,
+        "mean_flux_ratio": 1.0062183141708374
+      }
+    },
+    "heldout_fixed_source_loss": 0.2613481190055609,
+    "outer": 20,
+    "k_updated": 0.9212627410888672,
+    "balance_defect_updated": 0.011101082659871753
+  },
+  {
+    "k": 0.9212627410888672,
+    "k_balance": 0.9400881519697748,
+    "balance_defect": 0.02002515491920905,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.1881212443113327,
+    "production": 3517.3992777668204,
+    "absorption": 2670.870423846346,
+    "leakage": 1070.6928225330316,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.252533882856369,
+        "mean_flux_ratio": 1.1876351833343506
+      },
+      "FUEL_A": {
+        "relative_l2": 0.1835884153842926,
+        "mean_flux_ratio": 0.9143495559692383
+      },
+      "FUEL_B": {
+        "relative_l2": 0.1734429895877838,
+        "mean_flux_ratio": 1.0668303966522217
+      },
+      "ROD": {
+        "relative_l2": 0.2211255580186844,
+        "mean_flux_ratio": 1.0024770498275757
+      }
+    },
+    "heldout_fixed_source_loss": 0.24836263246834278,
+    "outer": 21,
+    "k_updated": 0.9306754469871521,
+    "balance_defect_updated": 0.010012576972595832
+  },
+  {
+    "k": 0.9306754469871521,
+    "k_balance": 0.9471847290316752,
+    "balance_defect": 0.017429843977109817,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.17702198028564453,
+    "production": 3531.2837213149114,
+    "absorption": 2677.205243007169,
+    "leakage": 1050.9837924358003,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.23948714137077332,
+        "mean_flux_ratio": 1.1753875017166138
+      },
+      "FUEL_A": {
+        "relative_l2": 0.1724339872598648,
+        "mean_flux_ratio": 0.919707715511322
+      },
+      "FUEL_B": {
+        "relative_l2": 0.16441234946250916,
+        "mean_flux_ratio": 1.0632699728012085
+      },
+      "ROD": {
+        "relative_l2": 0.2036847621202469,
+        "mean_flux_ratio": 1.0073133707046509
+      }
+    },
+    "heldout_fixed_source_loss": 0.23765655234456062,
+    "outer": 22,
+    "k_updated": 0.938930094242096,
+    "balance_defect_updated": 0.008714915408336577
+  },
+  {
+    "k": 0.938930094242096,
+    "k_balance": 0.9540390205689586,
+    "balance_defect": 0.015836801222084317,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.16658757627010345,
+    "production": 3543.9161488504324,
+    "absorption": 2681.1770781105415,
+    "leakage": 1033.4677869778416,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.22715246677398682,
+        "mean_flux_ratio": 1.164190411567688
+      },
+      "FUEL_A": {
+        "relative_l2": 0.16195659339427948,
+        "mean_flux_ratio": 0.9246628284454346
+      },
+      "FUEL_B": {
+        "relative_l2": 0.15576814115047455,
+        "mean_flux_ratio": 1.0599493980407715
+      },
+      "ROD": {
+        "relative_l2": 0.19299548864364624,
+        "mean_flux_ratio": 1.00592839717865
+      }
+    },
+    "heldout_fixed_source_loss": 0.228690629824996,
+    "outer": 23,
+    "k_updated": 0.9464845657348633,
+    "balance_defect_updated": 0.00791839188043908
+  },
+  {
+    "k": 0.9464845657348633,
+    "k_balance": 0.9598907343724092,
+    "balance_defect": 0.013966348624368309,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.1568642556667328,
+    "production": 3554.942655114488,
+    "absorption": 2684.98258313979,
+    "leakage": 1018.5042074049293,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.2155037522315979,
+        "mean_flux_ratio": 1.1540673971176147
+      },
+      "FUEL_A": {
+        "relative_l2": 0.15223324298858643,
+        "mean_flux_ratio": 0.9291172623634338
+      },
+      "FUEL_B": {
+        "relative_l2": 0.14756949245929718,
+        "mean_flux_ratio": 1.0570051670074463
+      },
+      "ROD": {
+        "relative_l2": 0.17842544615268707,
+        "mean_flux_ratio": 1.0062763690948486
+      }
+    },
+    "heldout_fixed_source_loss": 0.2166173243895173,
+    "outer": 24,
+    "k_updated": 0.9531876444816589,
+    "balance_defect_updated": 0.006983180116987842
+  },
+  {
+    "k": 0.9531876444816589,
+    "k_balance": 0.9656967934471198,
+    "balance_defect": 0.012953495393526858,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.14782147109508514,
+    "production": 3564.712670847591,
+    "absorption": 2686.004659408436,
+    "leakage": 1005.3327200221293,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.2044399231672287,
+        "mean_flux_ratio": 1.144941806793213
+      },
+      "FUEL_A": {
+        "relative_l2": 0.14321599900722504,
+        "mean_flux_ratio": 0.9331876039505005
+      },
+      "FUEL_B": {
+        "relative_l2": 0.13972556591033936,
+        "mean_flux_ratio": 1.0543427467346191
+      },
+      "ROD": {
+        "relative_l2": 0.1750756800174713,
+        "mean_flux_ratio": 0.9990686774253845
+      }
+    },
+    "heldout_fixed_source_loss": 0.2025082316249609,
+    "outer": 25,
+    "k_updated": 0.9594421982765198,
+    "balance_defect_updated": 0.006476769119501569
+  },
+  {
+    "k": 0.9594421982765198,
+    "k_balance": 0.9705011275976088,
+    "balance_defect": 0.011395071068556471,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.13916802406311035,
+    "production": 3575.464781340261,
+    "absorption": 2690.3437321429083,
+    "leakage": 993.7991087737362,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.19390422105789185,
+        "mean_flux_ratio": 1.1362512111663818
+      },
+      "FUEL_A": {
+        "relative_l2": 0.13459108769893646,
+        "mean_flux_ratio": 0.9370832443237305
+      },
+      "FUEL_B": {
+        "relative_l2": 0.13224899768829346,
+        "mean_flux_ratio": 1.051513910293579
+      },
+      "ROD": {
+        "relative_l2": 0.16495384275913239,
+        "mean_flux_ratio": 0.9997396469116211
+      }
+    },
+    "heldout_fixed_source_loss": 0.19786052778363228,
+    "outer": 26,
+    "k_updated": 0.964971661567688,
+    "balance_defect_updated": 0.005697536945277415
+  },
+  {
+    "k": 0.964971661567688,
+    "k_balance": 0.9746835505246199,
+    "balance_defect": 0.009964145749360906,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.13111278414726257,
+    "production": 3583.8041456468686,
+    "absorption": 2692.9305288604473,
+    "leakage": 983.9594152838844,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.18392015993595123,
+        "mean_flux_ratio": 1.1284856796264648
+      },
+      "FUEL_A": {
+        "relative_l2": 0.12659980356693268,
+        "mean_flux_ratio": 0.940575897693634
+      },
+      "FUEL_B": {
+        "relative_l2": 0.12509867548942566,
+        "mean_flux_ratio": 1.0489728450775146
+      },
+      "ROD": {
+        "relative_l2": 0.15648195147514343,
+        "mean_flux_ratio": 0.9991975426673889
+      }
+    },
+    "heldout_fixed_source_loss": 0.18564330972731113,
+    "outer": 27,
+    "k_updated": 0.9698275923728943,
+    "balance_defect_updated": 0.004982086903089544
+  },
+  {
+    "k": 0.9698275923728943,
+    "k_balance": 0.9789565965887114,
+    "balance_defect": 0.009325238981613805,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.12373363971710205,
+    "production": 3591.823944615277,
+    "absorption": 2693.59806637622,
+    "leakage": 975.4348173403896,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.17439396679401398,
+        "mean_flux_ratio": 1.1213868856430054
+      },
+      "FUEL_A": {
+        "relative_l2": 0.11932570487260818,
+        "mean_flux_ratio": 0.9438009858131409
+      },
+      "FUEL_B": {
+        "relative_l2": 0.11835536360740662,
+        "mean_flux_ratio": 1.046701192855835
+      },
+      "ROD": {
+        "relative_l2": 0.15638530254364014,
+        "mean_flux_ratio": 0.9922090768814087
+      }
+    },
+    "heldout_fixed_source_loss": 0.18060851655900478,
+    "outer": 28,
+    "k_updated": 0.9743921160697937,
+    "balance_defect_updated": 0.004662597437744553
+  },
+  {
+    "k": 0.9743921160697937,
+    "k_balance": 0.9826357984107064,
+    "balance_defect": 0.00838935682400925,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.11666881293058395,
+    "production": 3599.312063579673,
+    "absorption": 2694.726701114798,
+    "leakage": 968.1889685576502,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.16531619429588318,
+        "mean_flux_ratio": 1.114880919456482
+      },
+      "FUEL_A": {
+        "relative_l2": 0.11237925291061401,
+        "mean_flux_ratio": 0.9467542171478271
+      },
+      "FUEL_B": {
+        "relative_l2": 0.1118551716208458,
+        "mean_flux_ratio": 1.0445958375930786
+      },
+      "ROD": {
+        "relative_l2": 0.14825968444347382,
+        "mean_flux_ratio": 0.9870493412017822
+      }
+    },
+    "heldout_fixed_source_loss": 0.17354116402566433,
+    "outer": 29,
+    "k_updated": 0.9785139560699463,
+    "balance_defect_updated": 0.0041946796029889155
+  },
+  {
+    "k": 0.9785139560699463,
+    "k_balance": 0.9857803892859863,
+    "balance_defect": 0.007371249514613841,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.11001134663820267,
+    "production": 3606.778004541863,
+    "absorption": 2696.768136848637,
+    "leakage": 962.0366474038673,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.15659725666046143,
+        "mean_flux_ratio": 1.1088626384735107
+      },
+      "FUEL_A": {
+        "relative_l2": 0.10584850609302521,
+        "mean_flux_ratio": 0.9495126008987427
+      },
+      "FUEL_B": {
+        "relative_l2": 0.1057819277048111,
+        "mean_flux_ratio": 1.0424845218658447
+      },
+      "ROD": {
+        "relative_l2": 0.13958239555358887,
+        "mean_flux_ratio": 0.9842471480369568
+      }
+    },
+    "heldout_fixed_source_loss": 0.1656904499977827,
+    "outer": 30,
+    "k_updated": 0.9821471571922302,
+    "balance_defect_updated": 0.0036856404664203923
+  },
+  {
+    "k": 0.9821471571922302,
+    "k_balance": 0.987933770694551,
+    "balance_defect": 0.005857288893214612,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.10364685207605362,
+    "production": 3614.560721226064,
+    "absorption": 2701.9046467548537,
+    "leakage": 956.8028784316823,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.14830346405506134,
+        "mean_flux_ratio": 1.1029654741287231
+      },
+      "FUEL_A": {
+        "relative_l2": 0.09961489588022232,
+        "mean_flux_ratio": 0.9521821737289429
+      },
+      "FUEL_B": {
+        "relative_l2": 0.09987466037273407,
+        "mean_flux_ratio": 1.0402896404266357
+      },
+      "ROD": {
+        "relative_l2": 0.12966546416282654,
+        "mean_flux_ratio": 0.9906794428825378
+      }
+    },
+    "heldout_fixed_source_loss": 0.15591014549136162,
+    "outer": 31,
+    "k_updated": 0.9850404858589172,
+    "balance_defect_updated": 0.002928622263413172
+  },
+  {
+    "k": 0.9850404858589172,
+    "k_balance": 0.990421988267921,
+    "balance_defect": 0.005433544966439159,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.09765616804361343,
+    "production": 3621.0927326095916,
+    "absorption": 2703.740317405773,
+    "leakage": 952.3706893200213,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.1404224932193756,
+        "mean_flux_ratio": 1.0975972414016724
+      },
+      "FUEL_A": {
+        "relative_l2": 0.09374528378248215,
+        "mean_flux_ratio": 0.9546734094619751
+      },
+      "FUEL_B": {
+        "relative_l2": 0.09433554857969284,
+        "mean_flux_ratio": 1.0382699966430664
+      },
+      "ROD": {
+        "relative_l2": 0.12365006655454636,
+        "mean_flux_ratio": 0.9885846376419067
+      }
+    },
+    "heldout_fixed_source_loss": 0.1531986789777875,
+    "outer": 32,
+    "k_updated": 0.9877312183380127,
+    "balance_defect_updated": 0.0027167913897125917
+  },
+  {
+    "k": 0.9877312183380127,
+    "k_balance": 0.993170148188769,
+    "balance_defect": 0.005476332389445266,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.09219454228878021,
+    "production": 3626.123934665973,
+    "absorption": 2702.6375272432947,
+    "leakage": 948.4226070940958,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.13296648859977722,
+        "mean_flux_ratio": 1.092931866645813
+      },
+      "FUEL_A": {
+        "relative_l2": 0.08844022452831268,
+        "mean_flux_ratio": 0.9568536281585693
+      },
+      "FUEL_B": {
+        "relative_l2": 0.08901556581258774,
+        "mean_flux_ratio": 1.0366584062576294
+      },
+      "ROD": {
+        "relative_l2": 0.12466888129711151,
+        "mean_flux_ratio": 0.9795267581939697
+      }
+    },
+    "heldout_fixed_source_loss": 0.1437520245090127,
+    "outer": 33,
+    "k_updated": 0.9904506802558899,
+    "balance_defect_updated": 0.0027381692229057064
+  },
+  {
+    "k": 0.9904506802558899,
+    "k_balance": 0.994827098323812,
+    "balance_defect": 0.004399174565405434,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.08695556968450546,
+    "production": 3632.193779795909,
+    "absorption": 2705.5772051125014,
+    "leakage": 945.5032549149809,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.12587058544158936,
+        "mean_flux_ratio": 1.0884045362472534
+      },
+      "FUEL_A": {
+        "relative_l2": 0.08334887027740479,
+        "mean_flux_ratio": 0.9589369297027588
+      },
+      "FUEL_B": {
+        "relative_l2": 0.08401612937450409,
+        "mean_flux_ratio": 1.034938931465149
+      },
+      "ROD": {
+        "relative_l2": 0.11909366399049759,
+        "mean_flux_ratio": 0.980827271938324
+      }
+    },
+    "heldout_fixed_source_loss": 0.13727200962603092,
+    "outer": 34,
+    "k_updated": 0.992638885974884,
+    "balance_defect_updated": 0.00219959061490671
+  },
+  {
+    "k": 0.992638885974884,
+    "k_balance": 0.9964567849441398,
+    "balance_defect": 0.0038314747081276243,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.08181227743625641,
+    "production": 3637.2199388544386,
+    "absorption": 2707.464012542283,
+    "leakage": 942.6892041457215,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.11913876980543137,
+        "mean_flux_ratio": 1.084273099899292
+      },
+      "FUEL_A": {
+        "relative_l2": 0.07832726091146469,
+        "mean_flux_ratio": 0.9608805775642395
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0791701227426529,
+        "mean_flux_ratio": 1.033234715461731
+      },
+      "ROD": {
+        "relative_l2": 0.1087961494922638,
+        "mean_flux_ratio": 0.980773389339447
+      }
+    },
+    "heldout_fixed_source_loss": 0.1307370401918888,
+    "outer": 35,
+    "k_updated": 0.9945478439331055,
+    "balance_defect_updated": 0.0019157288503398595
+  },
+  {
+    "k": 0.9945478439331055,
+    "k_balance": 0.9981017809899577,
+    "balance_defect": 0.003560696037760091,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.07712967693805695,
+    "production": 3642.841508992052,
+    "absorption": 2709.1763143388653,
+    "leakage": 940.593256635083,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.11269421130418777,
+        "mean_flux_ratio": 1.0803207159042358
+      },
+      "FUEL_A": {
+        "relative_l2": 0.07380099594593048,
+        "mean_flux_ratio": 0.9627763628959656
+      },
+      "FUEL_B": {
+        "relative_l2": 0.07455366849899292,
+        "mean_flux_ratio": 1.0315194129943848
+      },
+      "ROD": {
+        "relative_l2": 0.10546083003282547,
+        "mean_flux_ratio": 0.9784457087516785
+      }
+    },
+    "heldout_fixed_source_loss": 0.12533098552376032,
+    "outer": 36,
+    "k_updated": 0.9963248372077942,
+    "balance_defect_updated": 0.0017803232255543255
+  },
+  {
+    "k": 0.9963248372077942,
+    "k_balance": 1.0000037099858108,
+    "balance_defect": 0.003678859129501532,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.07291287928819656,
+    "production": 3646.328538429327,
+    "absorption": 2707.688883227289,
+    "leakage": 938.6261274250869,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.10664329677820206,
+        "mean_flux_ratio": 1.0769129991531372
+      },
+      "FUEL_A": {
+        "relative_l2": 0.06976889818906784,
+        "mean_flux_ratio": 0.964422881603241
+      },
+      "FUEL_B": {
+        "relative_l2": 0.07014024257659912,
+        "mean_flux_ratio": 1.030174970626831
+      },
+      "ROD": {
+        "relative_l2": 0.10787204653024673,
+        "mean_flux_ratio": 0.9700160026550293
+      }
+    },
+    "heldout_fixed_source_loss": 0.12208470609039068,
+    "outer": 37,
+    "k_updated": 0.9981642961502075,
+    "balance_defect_updated": 0.0018394070114293726
+  },
+  {
+    "k": 0.9981642961502075,
+    "k_balance": 1.0005284684979727,
+    "balance_defect": 0.0023629236170703565,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.06875487416982651,
+    "production": 3652.2191901239453,
+    "absorption": 2712.8502669004097,
+    "leakage": 937.4398598830699,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.10083112865686417,
+        "mean_flux_ratio": 1.0732718706130981
+      },
+      "FUEL_A": {
+        "relative_l2": 0.06578176468610764,
+        "mean_flux_ratio": 0.9661243557929993
+      },
+      "FUEL_B": {
+        "relative_l2": 0.06598642468452454,
+        "mean_flux_ratio": 1.0284918546676636
+      },
+      "ROD": {
+        "relative_l2": 0.09921158850193024,
+        "mean_flux_ratio": 0.9779362678527832
+      }
+    },
+    "heldout_fixed_source_loss": 0.1168974582105875,
+    "outer": 38,
+    "k_updated": 0.9993463754653931,
+    "balance_defect_updated": 0.001181468663609575
+  },
+  {
+    "k": 0.9993463754653931,
+    "k_balance": 1.0020666080618996,
+    "balance_defect": 0.002714622535689358,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.06504891812801361,
+    "production": 3655.544042334907,
+    "absorption": 2712.1830952482615,
+    "leakage": 935.8219504493558,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.09538987278938293,
+        "mean_flux_ratio": 1.0701959133148193
+      },
+      "FUEL_A": {
+        "relative_l2": 0.06225868687033653,
+        "mean_flux_ratio": 0.9676283597946167
+      },
+      "FUEL_B": {
+        "relative_l2": 0.06205318123102188,
+        "mean_flux_ratio": 1.0271525382995605
+      },
+      "ROD": {
+        "relative_l2": 0.10105621069669724,
+        "mean_flux_ratio": 0.9722002148628235
+      }
+    },
+    "heldout_fixed_source_loss": 0.11097865737974644,
+    "outer": 39,
+    "k_updated": 1.000706434249878,
+    "balance_defect_updated": 0.0013573686629997361
+  },
+  {
+    "k": 1.000706434249878,
+    "k_balance": 1.0026844305839882,
+    "balance_defect": 0.0019727007558681116,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.061442114412784576,
+    "production": 3660.038001098483,
+    "absorption": 2715.045590210966,
+    "leakage": 935.1935971740286,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0902068242430687,
+        "mean_flux_ratio": 1.067136287689209
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0588158555328846,
+        "mean_flux_ratio": 0.969050943851471
+      },
+      "FUEL_B": {
+        "relative_l2": 0.05840422958135605,
+        "mean_flux_ratio": 1.0258768796920776
+      },
+      "ROD": {
+        "relative_l2": 0.09583184868097305,
+        "mean_flux_ratio": 0.9750159978866577
+      }
+    },
+    "heldout_fixed_source_loss": 0.11248154425993562,
+    "outer": 40,
+    "k_updated": 1.0016953945159912,
+    "balance_defect_updated": 0.000986388177405817
+  },
+  {
+    "k": 1.0016953945159912,
+    "k_balance": 1.0034938350437923,
+    "balance_defect": 0.0017921789501801073,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.058084093034267426,
+    "production": 3663.4847859095257,
+    "absorption": 2716.097031684123,
+    "leakage": 934.6327067299172,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.08538937568664551,
+        "mean_flux_ratio": 1.0643566846847534
+      },
+      "FUEL_A": {
+        "relative_l2": 0.055617716163396835,
+        "mean_flux_ratio": 0.9704219698905945
+      },
+      "FUEL_B": {
+        "relative_l2": 0.054876163601875305,
+        "mean_flux_ratio": 1.0244945287704468
+      },
+      "ROD": {
+        "relative_l2": 0.09303227066993713,
+        "mean_flux_ratio": 0.9741831421852112
+      }
+    },
+    "heldout_fixed_source_loss": 0.10255397204309702,
+    "outer": 41,
+    "k_updated": 1.0025945901870728,
+    "balance_defect_updated": 0.0008961139822850628
+  },
+  {
+    "k": 1.0025945901870728,
+    "k_balance": 1.0043661215301987,
+    "balance_defect": 0.0017638302459135082,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.05493270605802536,
+    "production": 3667.596746114254,
+    "absorption": 2717.699244200946,
+    "leakage": 933.9539403235377,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.08071883022785187,
+        "mean_flux_ratio": 1.061586618423462
+      },
+      "FUEL_A": {
+        "relative_l2": 0.05262913927435875,
+        "mean_flux_ratio": 0.971724808216095
+      },
+      "FUEL_B": {
+        "relative_l2": 0.05162237584590912,
+        "mean_flux_ratio": 1.023374080657959
+      },
+      "ROD": {
+        "relative_l2": 0.0900004655122757,
+        "mean_flux_ratio": 0.97336745262146
+      }
+    },
+    "heldout_fixed_source_loss": 0.09604572830721736,
+    "outer": 42,
+    "k_updated": 1.003480315208435,
+    "balance_defect_updated": 0.0008819555964453274
+  },
+  {
+    "k": 1.003480315208435,
+    "k_balance": 1.0050624449424148,
+    "balance_defect": 0.0015741606324475978,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.05184017866849899,
+    "production": 3671.376188171725,
+    "absorption": 2719.0748789493146,
+    "leakage": 933.8087867835909,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0763736367225647,
+        "mean_flux_ratio": 1.0589814186096191
+      },
+      "FUEL_A": {
+        "relative_l2": 0.049669299274683,
+        "mean_flux_ratio": 0.9729791879653931
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0484997034072876,
+        "mean_flux_ratio": 1.0222127437591553
+      },
+      "ROD": {
+        "relative_l2": 0.08381237834692001,
+        "mean_flux_ratio": 0.9722872376441956
+      }
+    },
+    "heldout_fixed_source_loss": 0.0956676909700036,
+    "outer": 43,
+    "k_updated": 1.004271388053894,
+    "balance_defect_updated": 0.0007870723779417332
+  },
+  {
+    "k": 1.004271388053894,
+    "k_balance": 1.0052209182480578,
+    "balance_defect": 0.0009445985225005594,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.04906868189573288,
+    "production": 3674.0180424941786,
+    "absorption": 2720.9221015362946,
+    "leakage": 934.0138193132386,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.07230376452207565,
+        "mean_flux_ratio": 1.056687831878662
+      },
+      "FUEL_A": {
+        "relative_l2": 0.047045234590768814,
+        "mean_flux_ratio": 0.9740578532218933
+      },
+      "FUEL_B": {
+        "relative_l2": 0.04557519778609276,
+        "mean_flux_ratio": 1.0211838483810425
+      },
+      "ROD": {
+        "relative_l2": 0.08040115237236023,
+        "mean_flux_ratio": 0.975185751914978
+      }
+    },
+    "heldout_fixed_source_loss": 0.09160286234691739,
+    "outer": 44,
+    "k_updated": 1.0047461986541748,
+    "balance_defect_updated": 0.000472253994385996
+  },
+  {
+    "k": 1.0047461986541748,
+    "k_balance": 1.0065015455790505,
+    "balance_defect": 0.0017440081762276067,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.04659710079431534,
+    "production": 3676.272669252331,
+    "absorption": 2718.6896534270645,
+    "leakage": 933.8359541092207,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.06848239153623581,
+        "mean_flux_ratio": 1.0546694993972778
+      },
+      "FUEL_A": {
+        "relative_l2": 0.04471416398882866,
+        "mean_flux_ratio": 0.9750798940658569
+      },
+      "FUEL_B": {
+        "relative_l2": 0.04278883337974548,
+        "mean_flux_ratio": 1.0203348398208618
+      },
+      "ROD": {
+        "relative_l2": 0.08728925883769989,
+        "mean_flux_ratio": 0.9653655290603638
+      }
+    },
+    "heldout_fixed_source_loss": 0.0878010387532413,
+    "outer": 45,
+    "k_updated": 1.0056238174438477,
+    "balance_defect_updated": 0.0008720584077174243
+  },
+  {
+    "k": 1.0056238174438477,
+    "k_balance": 1.006899315207469,
+    "balance_defect": 0.001266758000881668,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.043770190328359604,
+    "production": 3680.428971902332,
+    "absorption": 2721.4440674475136,
+    "leakage": 933.7664549114064,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.06485588848590851,
+        "mean_flux_ratio": 1.052399754524231
+      },
+      "FUEL_A": {
+        "relative_l2": 0.041957493871450424,
+        "mean_flux_ratio": 0.9761632084846497
+      },
+      "FUEL_B": {
+        "relative_l2": 0.040143612772226334,
+        "mean_flux_ratio": 1.0192710161209106
+      },
+      "ROD": {
+        "relative_l2": 0.0775674507021904,
+        "mean_flux_ratio": 0.9675719141960144
+      }
+    },
+    "heldout_fixed_source_loss": 0.08359583374112844,
+    "outer": 46,
+    "k_updated": 1.0062615871429443,
+    "balance_defect_updated": 0.0006333583257956965
+  },
+  {
+    "k": 1.0062615871429443,
+    "k_balance": 1.007008546644178,
+    "balance_defect": 0.0007417608358170406,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.04147225245833397,
+    "production": 3682.695155680827,
+    "absorption": 2722.9567627470624,
+    "leakage": 934.1076861628147,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.06145038083195686,
+        "mean_flux_ratio": 1.0504175424575806
+      },
+      "FUEL_A": {
+        "relative_l2": 0.03979101404547691,
+        "mean_flux_ratio": 0.9771127700805664
+      },
+      "FUEL_B": {
+        "relative_l2": 0.03765173628926277,
+        "mean_flux_ratio": 1.0183156728744507
+      },
+      "ROD": {
+        "relative_l2": 0.07494726777076721,
+        "mean_flux_ratio": 0.9699364900588989
+      }
+    },
+    "heldout_fixed_source_loss": 0.08209572825580835,
+    "outer": 47,
+    "k_updated": 1.006635069847107,
+    "balance_defect_updated": 0.000370877484918819
+  },
+  {
+    "k": 1.006635069847107,
+    "k_balance": 1.0075047080530692,
+    "balance_defect": 0.0008631604388656986,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0394572988152504,
+    "production": 3685.3198337776985,
+    "absorption": 2723.6247815974307,
+    "leakage": 934.2438162568814,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0582323893904686,
+        "mean_flux_ratio": 1.0484862327575684
+      },
+      "FUEL_A": {
+        "relative_l2": 0.03792291879653931,
+        "mean_flux_ratio": 0.9780471920967102
+      },
+      "FUEL_B": {
+        "relative_l2": 0.035278331488370895,
+        "mean_flux_ratio": 1.017454743385315
+      },
+      "ROD": {
+        "relative_l2": 0.07711607962846756,
+        "mean_flux_ratio": 0.9684579372406006
+      }
+    },
+    "heldout_fixed_source_loss": 0.07768999319523573,
+    "outer": 48,
+    "k_updated": 1.0070699453353882,
+    "balance_defect_updated": 0.00043152425413595097
+  },
+  {
+    "k": 1.0070699453353882,
+    "k_balance": 1.0077794565184561,
+    "balance_defect": 0.0007040341797787926,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.03747987747192383,
+    "production": 3688.0334971701463,
+    "absorption": 2724.675730963343,
+    "leakage": 934.8883465889811,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.05519316345453262,
+        "mean_flux_ratio": 1.046667456626892
+      },
+      "FUEL_A": {
+        "relative_l2": 0.036060821264982224,
+        "mean_flux_ratio": 0.978916585445404
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0331704244017601,
+        "mean_flux_ratio": 1.0166651010513306
+      },
+      "ROD": {
+        "relative_l2": 0.07634451240301132,
+        "mean_flux_ratio": 0.9678406715393066
+      }
+    },
+    "heldout_fixed_source_loss": 0.07477972004562616,
+    "outer": 49,
+    "k_updated": 1.0074247121810913,
+    "balance_defect_updated": 0.00035200592259576613
+  },
+  {
+    "k": 1.0074247121810913,
+    "k_balance": 1.0085979975323836,
+    "balance_defect": 0.0011632834431187867,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.03569306433200836,
+    "production": 3689.7775911387494,
+    "absorption": 2723.220568592405,
+    "leakage": 935.1027675297053,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.05243850126862526,
+        "mean_flux_ratio": 1.0450440645217896
+      },
+      "FUEL_A": {
+        "relative_l2": 0.03438865393400192,
+        "mean_flux_ratio": 0.9797216057777405
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0310760997235775,
+        "mean_flux_ratio": 1.016018271446228
+      },
+      "ROD": {
+        "relative_l2": 0.07787474244832993,
+        "mean_flux_ratio": 0.9610965251922607
+      }
+    },
+    "heldout_fixed_source_loss": 0.07246230263262987,
+    "outer": 50,
+    "k_updated": 1.0080113410949707,
+    "balance_defect_updated": 0.0005816553660111801
+  },
+  {
+    "k": 1.0080113410949707,
+    "k_balance": 1.0082389076234022,
+    "balance_defect": 0.00022570694972261232,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.03370548412203789,
+    "production": 3693.111062535356,
+    "absorption": 2727.547774642791,
+    "leakage": 935.3847253940045,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.04971497878432274,
+        "mean_flux_ratio": 1.0432795286178589
+      },
+      "FUEL_A": {
+        "relative_l2": 0.032497383654117584,
+        "mean_flux_ratio": 0.9805548787117004
+      },
+      "FUEL_B": {
+        "relative_l2": 0.028992215171456337,
+        "mean_flux_ratio": 1.0150283575057983
+      },
+      "ROD": {
+        "relative_l2": 0.07060812413692474,
+        "mean_flux_ratio": 0.9698139429092407
+      }
+    },
+    "heldout_fixed_source_loss": 0.06945259124040604,
+    "outer": 51,
+    "k_updated": 1.0081250667572021,
+    "balance_defect_updated": 0.00011291060614626591
+  },
+  {
+    "k": 1.0081250667572021,
+    "k_balance": 1.0083838916675654,
+    "balance_defect": 0.00025667299180588964,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.031980499625205994,
+    "production": 3695.0569371803545,
+    "absorption": 2728.726148026976,
+    "leakage": 935.6093969110098,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.04722656309604645,
+        "mean_flux_ratio": 1.041700005531311
+      },
+      "FUEL_A": {
+        "relative_l2": 0.030855368822813034,
+        "mean_flux_ratio": 0.9813241958618164
+      },
+      "FUEL_B": {
+        "relative_l2": 0.027110163122415543,
+        "mean_flux_ratio": 1.014227032661438
+      },
+      "ROD": {
+        "relative_l2": 0.0698978453874588,
+        "mean_flux_ratio": 0.9713311791419983
+      }
+    },
+    "heldout_fixed_source_loss": 0.06681450549513102,
+    "outer": 52,
+    "k_updated": 1.0082545280456543,
+    "balance_defect_updated": 0.00012828806864129128
+  },
+  {
+    "k": 1.0082545280456543,
+    "k_balance": 1.0091000857511978,
+    "balance_defect": 0.0008379324484093575,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.030497392639517784,
+    "production": 3696.737139034393,
+    "absorption": 2727.3138662673296,
+    "leakage": 936.0860196641582,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.04492688924074173,
+        "mean_flux_ratio": 1.0403646230697632
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0294702909886837,
+        "mean_flux_ratio": 0.9820250272750854
+      },
+      "FUEL_B": {
+        "relative_l2": 0.025365615263581276,
+        "mean_flux_ratio": 1.013574242591858
+      },
+      "ROD": {
+        "relative_l2": 0.07023366540670395,
+        "mean_flux_ratio": 0.9645372629165649
+      }
+    },
+    "heldout_fixed_source_loss": 0.06580501096323133,
+    "outer": 53,
+    "k_updated": 1.008677363395691,
+    "balance_defect_updated": 0.0004189102364332564
+  },
+  {
+    "k": 1.008677363395691,
+    "k_balance": 1.0095722990424723,
+    "balance_defect": 0.0008864502796183822,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.028904328122735023,
+    "production": 3698.9494707143995,
+    "absorption": 2726.878860848567,
+    "leakage": 936.9988765087917,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.04277815297245979,
+        "mean_flux_ratio": 1.038957953453064
+      },
+      "FUEL_A": {
+        "relative_l2": 0.027918286621570587,
+        "mean_flux_ratio": 0.9827137589454651
+      },
+      "FUEL_B": {
+        "relative_l2": 0.023807760328054428,
+        "mean_flux_ratio": 1.0130228996276855
+      },
+      "ROD": {
+        "relative_l2": 0.06904333084821701,
+        "mean_flux_ratio": 0.9596049189567566
+      }
+    },
+    "heldout_fixed_source_loss": 0.060520843137055635,
+    "outer": 54,
+    "k_updated": 1.0091248750686646,
+    "balance_defect_updated": 0.00044318170598778295
+  },
+  {
+    "k": 1.0091248750686646,
+    "k_balance": 1.0096662349533945,
+    "balance_defect": 0.0005361770711832533,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.027578694745898247,
+    "production": 3700.622524323868,
+    "absorption": 2727.829446694408,
+    "leakage": 937.3644522524917,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.04079174995422363,
+        "mean_flux_ratio": 1.0376174449920654
+      },
+      "FUEL_A": {
+        "relative_l2": 0.026681505143642426,
+        "mean_flux_ratio": 0.9833806753158569
+      },
+      "FUEL_B": {
+        "relative_l2": 0.02216312661767006,
+        "mean_flux_ratio": 1.0122915506362915
+      },
+      "ROD": {
+        "relative_l2": 0.06842763721942902,
+        "mean_flux_ratio": 0.9606597423553467
+      }
+    },
+    "heldout_fixed_source_loss": 0.05984864477068186,
+    "outer": 55,
+    "k_updated": 1.0093955993652344,
+    "balance_defect_updated": 0.00026804460602036784
+  },
+  {
+    "k": 1.0093955993652344,
+    "k_balance": 1.0098621969812576,
+    "balance_defect": 0.0004620408778723532,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.026317715644836426,
+    "production": 3702.5155014012776,
+    "absorption": 2728.4836874564385,
+    "leakage": 937.8734773815612,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.03889959678053856,
+        "mean_flux_ratio": 1.0363198518753052
+      },
+      "FUEL_A": {
+        "relative_l2": 0.02548762783408165,
+        "mean_flux_ratio": 0.984021008014679
+      },
+      "FUEL_B": {
+        "relative_l2": 0.020766185596585274,
+        "mean_flux_ratio": 1.0116513967514038
+      },
+      "ROD": {
+        "relative_l2": 0.06796818971633911,
+        "mean_flux_ratio": 0.9600687623023987
+      }
+    },
+    "heldout_fixed_source_loss": 0.05728071229532361,
+    "outer": 56,
+    "k_updated": 1.0096288919448853,
+    "balance_defect_updated": 0.00023102660647134066
+  },
+  {
+    "k": 1.0096288919448853,
+    "k_balance": 1.0094111472644152,
+    "balance_defect": -0.00021571455898826373,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.024837732315063477,
+    "production": 3705.2892122485123,
+    "absorption": 2732.397896774338,
+    "leakage": 938.3454096475714,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.03705302253365517,
+        "mean_flux_ratio": 1.0348659753799438
+      },
+      "FUEL_A": {
+        "relative_l2": 0.024043243378400803,
+        "mean_flux_ratio": 0.984700620174408
+      },
+      "FUEL_B": {
+        "relative_l2": 0.019389888271689415,
+        "mean_flux_ratio": 1.0108379125595093
+      },
+      "ROD": {
+        "relative_l2": 0.06173669919371605,
+        "mean_flux_ratio": 0.9681723117828369
+      }
+    },
+    "heldout_fixed_source_loss": 0.05543633038178086,
+    "outer": 57,
+    "k_updated": 1.0095200538635254,
+    "balance_defect_updated": -0.00010789121896004339
+  },
+  {
+    "k": 1.0095200538635254,
+    "k_balance": 1.0103147877827845,
+    "balance_defect": 0.0007866200998633418,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.024121057242155075,
+    "production": 3705.657267782692,
+    "absorption": 2729.104127022705,
+    "leakage": 938.7203100668968,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.03547852486371994,
+        "mean_flux_ratio": 1.033820390701294
+      },
+      "FUEL_A": {
+        "relative_l2": 0.023414259776473045,
+        "mean_flux_ratio": 0.9852497577667236
+      },
+      "FUEL_B": {
+        "relative_l2": 0.018194785341620445,
+        "mean_flux_ratio": 1.0104628801345825
+      },
+      "ROD": {
+        "relative_l2": 0.07044465094804764,
+        "mean_flux_ratio": 0.9580115675926208
+      }
+    },
+    "heldout_fixed_source_loss": 0.05611529853194952,
+    "outer": 58,
+    "k_updated": 1.0099173784255981,
+    "balance_defect_updated": 0.0003933520146315317
+  },
+  {
+    "k": 1.0099173784255981,
+    "k_balance": 1.00987994644213,
+    "balance_defect": -3.706577559062755e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.022863538935780525,
+    "production": 3707.8674320422506,
+    "absorption": 2732.336851850686,
+    "leakage": 939.2554449419171,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.03396999090909958,
+        "mean_flux_ratio": 1.0326859951019287
+      },
+      "FUEL_A": {
+        "relative_l2": 0.02219492755830288,
+        "mean_flux_ratio": 0.9857726693153381
+      },
+      "FUEL_B": {
+        "relative_l2": 0.01702008955180645,
+        "mean_flux_ratio": 1.0098470449447632
+      },
+      "ROD": {
+        "relative_l2": 0.06243336573243141,
+        "mean_flux_ratio": 0.9647102952003479
+      }
+    },
+    "heldout_fixed_source_loss": 0.05344572034664452,
+    "outer": 59,
+    "k_updated": 1.0098986625671387,
+    "balance_defect_updated": -1.8533019765953895e-05
+  },
+  {
+    "k": 1.0098986625671387,
+    "k_balance": 1.009625764726232,
+    "balance_defect": -0.0002702960348687884,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.02181720733642578,
+    "production": 3709.902706928831,
+    "absorption": 2734.7374627406966,
+    "leakage": 939.7950586582607,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.032543957233428955,
+        "mean_flux_ratio": 1.0314115285873413
+      },
+      "FUEL_A": {
+        "relative_l2": 0.02119426056742668,
+        "mean_flux_ratio": 0.9863736629486084
+      },
+      "FUEL_B": {
+        "relative_l2": 0.015943702310323715,
+        "mean_flux_ratio": 1.0091772079467773
+      },
+      "ROD": {
+        "relative_l2": 0.05852942913770676,
+        "mean_flux_ratio": 0.9695547223091125
+      }
+    },
+    "heldout_fixed_source_loss": 0.05382086802273989,
+    "outer": 60,
+    "k_updated": 1.009762167930603,
+    "balance_defect_updated": -0.0001351027372089586
+  },
+  {
+    "k": 1.009762167930603,
+    "k_balance": 1.0099008597323913,
+    "balance_defect": 0.00013733209596939147,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.02093910612165928,
+    "production": 3711.200199103551,
+    "absorption": 2734.540337631403,
+    "leakage": 940.2760201712467,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.031204191967844963,
+        "mean_flux_ratio": 1.030310869216919
+      },
+      "FUEL_A": {
+        "relative_l2": 0.020365223288536072,
+        "mean_flux_ratio": 0.9868839383125305
+      },
+      "FUEL_B": {
+        "relative_l2": 0.014939707703888416,
+        "mean_flux_ratio": 1.0088187456130981
+      },
+      "ROD": {
+        "relative_l2": 0.05811890959739685,
+        "mean_flux_ratio": 0.9672361016273499
+      }
+    },
+    "heldout_fixed_source_loss": 0.04902537143789232,
+    "outer": 61,
+    "k_updated": 1.0098315477371216,
+    "balance_defect_updated": 6.863247476396328e-05
+  },
+  {
+    "k": 1.0098315477371216,
+    "k_balance": 1.0102823336807587,
+    "balance_defect": 0.0004461979870464918,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.02026294358074665,
+    "production": 3712.5154560315095,
+    "absorption": 2733.9774914406325,
+    "leakage": 940.7531578677773,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02997692860662937,
+        "mean_flux_ratio": 1.0293457508087158
+      },
+      "FUEL_A": {
+        "relative_l2": 0.019743744283914566,
+        "mean_flux_ratio": 0.9873660206794739
+      },
+      "FUEL_B": {
+        "relative_l2": 0.014011852443218231,
+        "mean_flux_ratio": 1.0084117650985718
+      },
+      "ROD": {
+        "relative_l2": 0.06115967035293579,
+        "mean_flux_ratio": 0.9635260105133057
+      }
+    },
+    "heldout_fixed_source_loss": 0.04700033483095467,
+    "outer": 62,
+    "k_updated": 1.010056972503662,
+    "balance_defect_updated": 0.00022306752239797945
+  },
+  {
+    "k": 1.010056972503662,
+    "k_balance": 1.0103106204813033,
+    "balance_defect": 0.0002510593994551489,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.019428854808211327,
+    "production": 3714.2530096115524,
+    "absorption": 2735.226238668629,
+    "leakage": 941.1213462375996,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02880568988621235,
+        "mean_flux_ratio": 1.0283843278884888
+      },
+      "FUEL_A": {
+        "relative_l2": 0.018939869478344917,
+        "mean_flux_ratio": 0.9878585934638977
+      },
+      "FUEL_B": {
+        "relative_l2": 0.013045966625213623,
+        "mean_flux_ratio": 1.007814884185791
+      },
+      "ROD": {
+        "relative_l2": 0.061106953769922256,
+        "mean_flux_ratio": 0.9648115634918213
+      }
+    },
+    "heldout_fixed_source_loss": 0.047026123153045774,
+    "outer": 63,
+    "k_updated": 1.0101838111877441,
+    "balance_defect_updated": 0.0001255151544370392
+  },
+  {
+    "k": 1.0101838111877441,
+    "k_balance": 1.0101439977895135,
+    "balance_defect": -3.941358689245034e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01887248456478119,
+    "production": 3714.9330563915696,
+    "absorption": 2736.0810840108416,
+    "leakage": 941.5461300506341,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.027800245210528374,
+        "mean_flux_ratio": 1.0275323390960693
+      },
+      "FUEL_A": {
+        "relative_l2": 0.018441345542669296,
+        "mean_flux_ratio": 0.9882493019104004
+      },
+      "FUEL_B": {
+        "relative_l2": 0.012279514223337173,
+        "mean_flux_ratio": 1.0074385404586792
+      },
+      "ROD": {
+        "relative_l2": 0.06067895144224167,
+        "mean_flux_ratio": 0.9670842885971069
+      }
+    },
+    "heldout_fixed_source_loss": 0.04551288555376232,
+    "outer": 64,
+    "k_updated": 1.0101639032363892,
+    "balance_defect_updated": -1.970555378161265e-05
+  },
+  {
+    "k": 1.0101639032363892,
+    "k_balance": 1.0104222630803603,
+    "balance_defect": 0.00025569492420285763,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.018456507474184036,
+    "production": 3715.6166664105176,
+    "absorption": 2735.2203997645925,
+    "leakage": 942.0705727077839,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02701123245060444,
+        "mean_flux_ratio": 1.0267877578735352
+      },
+      "FUEL_A": {
+        "relative_l2": 0.018061170354485512,
+        "mean_flux_ratio": 0.9886258840560913
+      },
+      "FUEL_B": {
+        "relative_l2": 0.011725620366632938,
+        "mean_flux_ratio": 1.0071202516555786
+      },
+      "ROD": {
+        "relative_l2": 0.0619082935154438,
+        "mean_flux_ratio": 0.9636984467506409
+      }
+    },
+    "heldout_fixed_source_loss": 0.04656189726665616,
+    "outer": 65,
+    "k_updated": 1.0102931261062622,
+    "balance_defect_updated": 0.0001278049572110973
+  },
+  {
+    "k": 1.0102931261062622,
+    "k_balance": 1.0106740194876822,
+    "balance_defect": 0.0003768706566863182,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.018054373562335968,
+    "production": 3716.823718975105,
+    "absorption": 2735.109959923789,
+    "leakage": 942.4593129651971,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02615628018975258,
+        "mean_flux_ratio": 1.026050090789795
+      },
+      "FUEL_A": {
+        "relative_l2": 0.017716774716973305,
+        "mean_flux_ratio": 0.9889556765556335
+      },
+      "FUEL_B": {
+        "relative_l2": 0.011170676909387112,
+        "mean_flux_ratio": 1.0069503784179688
+      },
+      "ROD": {
+        "relative_l2": 0.061185628175735474,
+        "mean_flux_ratio": 0.9614070653915405
+      }
+    },
+    "heldout_fixed_source_loss": 0.04459436284378171,
+    "outer": 66,
+    "k_updated": 1.0104836225509644,
+    "balance_defect_updated": 0.0001883860998171949
+  },
+  {
+    "k": 1.0104836225509644,
+    "k_balance": 1.0104730865388578,
+    "balance_defect": -1.0426811210450867e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.017613453790545464,
+    "production": 3718.2695805446447,
+    "absorption": 2736.666852329021,
+    "leakage": 943.06458245933,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.025306425988674164,
+        "mean_flux_ratio": 1.0252759456634521
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01732363924384117,
+        "mean_flux_ratio": 0.98929762840271
+      },
+      "FUEL_B": {
+        "relative_l2": 0.010473400354385376,
+        "mean_flux_ratio": 1.0066477060317993
+      },
+      "ROD": {
+        "relative_l2": 0.061972662806510925,
+        "mean_flux_ratio": 0.9639875888824463
+      }
+    },
+    "heldout_fixed_source_loss": 0.0470842260401696,
+    "outer": 67,
+    "k_updated": 1.0104783773422241,
+    "balance_defect_updated": -5.235966634709044e-06
+  },
+  {
+    "k": 1.0104783773422241,
+    "k_balance": 1.010400512438453,
+    "balance_defect": -7.706340487018232e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.016826273873448372,
+    "production": 3720.1425196964096,
+    "absorption": 2738.145615234909,
+    "leakage": 943.7037839883678,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.024555908516049385,
+        "mean_flux_ratio": 1.0243852138519287
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01652073860168457,
+        "mean_flux_ratio": 0.9897326827049255
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00990706030279398,
+        "mean_flux_ratio": 1.006168246269226
+      },
+      "ROD": {
+        "relative_l2": 0.057765644043684006,
+        "mean_flux_ratio": 0.9656224250793457
+      }
+    },
+    "heldout_fixed_source_loss": 0.040536390617489815,
+    "outer": 68,
+    "k_updated": 1.010439395904541,
+    "balance_defect_updated": -3.848322087063316e-05
+  },
+  {
+    "k": 1.010439395904541,
+    "k_balance": 1.0107007907159204,
+    "balance_defect": 0.00025862729482420025,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0163836982101202,
+    "production": 3720.8613541954087,
+    "absorption": 2737.4674704383788,
+    "leakage": 943.9992785485009,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02391642890870571,
+        "mean_flux_ratio": 1.0236761569976807
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01608235016465187,
+        "mean_flux_ratio": 0.9900631904602051
+      },
+      "FUEL_B": {
+        "relative_l2": 0.009370519779622555,
+        "mean_flux_ratio": 1.0059736967086792
+      },
+      "ROD": {
+        "relative_l2": 0.05951833352446556,
+        "mean_flux_ratio": 0.9625940918922424
+      }
+    },
+    "heldout_fixed_source_loss": 0.040813428116962314,
+    "outer": 69,
+    "k_updated": 1.0105700492858887,
+    "balance_defect_updated": 0.00012935720564655195
+  },
+  {
+    "k": 1.0105700492858887,
+    "k_balance": 1.0103938679983744,
+    "balance_defect": -0.00017436891997698668,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01580691523849964,
+    "production": 3721.478434331963,
+    "absorption": 2738.855549342246,
+    "leakage": 944.3402342033747,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.023268606513738632,
+        "mean_flux_ratio": 1.0230491161346436
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01553159486502409,
+        "mean_flux_ratio": 0.9903546571731567
+      },
+      "FUEL_B": {
+        "relative_l2": 0.008889502845704556,
+        "mean_flux_ratio": 1.0056208372116089
+      },
+      "ROD": {
+        "relative_l2": 0.053002022206783295,
+        "mean_flux_ratio": 0.9664126038551331
+      }
+    },
+    "heldout_fixed_source_loss": 0.04094785149209201,
+    "outer": 70,
+    "k_updated": 1.0104819536209106,
+    "balance_defect_updated": -8.717949042069684e-05
+  },
+  {
+    "k": 1.0104819536209106,
+    "k_balance": 1.0103657369625472,
+    "balance_defect": -0.00011502434624613127,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.015397623181343079,
+    "production": 3722.4882101795806,
+    "absorption": 2739.2029284303026,
+    "leakage": 945.0948203932686,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02269548363983631,
+        "mean_flux_ratio": 1.0223867893218994
+      },
+      "FUEL_A": {
+        "relative_l2": 0.015124956145882607,
+        "mean_flux_ratio": 0.9906890392303467
+      },
+      "FUEL_B": {
+        "relative_l2": 0.008451772853732109,
+        "mean_flux_ratio": 1.0052632093429565
+      },
+      "ROD": {
+        "relative_l2": 0.053862180560827255,
+        "mean_flux_ratio": 0.9660987854003906
+      }
+    },
+    "heldout_fixed_source_loss": 0.0360185073222965,
+    "outer": 71,
+    "k_updated": 1.0104238986968994,
+    "balance_defect_updated": -5.7565030388895266e-05
+  },
+  {
+    "k": 1.0104238986968994,
+    "k_balance": 1.0102969524434475,
+    "balance_defect": -0.00012565241649471908,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.015002552419900894,
+    "production": 3723.8397053274775,
+    "absorption": 2740.4230796075594,
+    "leakage": 945.4632296812168,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.022110646590590477,
+        "mean_flux_ratio": 1.021652340888977
+      },
+      "FUEL_A": {
+        "relative_l2": 0.014742136932909489,
+        "mean_flux_ratio": 0.9910075068473816
+      },
+      "FUEL_B": {
+        "relative_l2": 0.008092260919511318,
+        "mean_flux_ratio": 1.005021095275879
+      },
+      "ROD": {
+        "relative_l2": 0.05308375135064125,
+        "mean_flux_ratio": 0.967810869216919
+      }
+    },
+    "heldout_fixed_source_loss": 0.03655349789187312,
+    "outer": 72,
+    "k_updated": 1.0103604793548584,
+    "balance_defect_updated": -6.287944475857898e-05
+  },
+  {
+    "k": 1.0103604793548584,
+    "k_balance": 1.0100183948635895,
+    "balance_defect": -0.00033869134761164293,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.014533644542098045,
+    "production": 3724.6296930945778,
+    "absorption": 2741.731243110139,
+    "leakage": 945.9537654362811,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.021526698023080826,
+        "mean_flux_ratio": 1.0210785865783691
+      },
+      "FUEL_A": {
+        "relative_l2": 0.014279134571552277,
+        "mean_flux_ratio": 0.9913029074668884
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0077056498266756535,
+        "mean_flux_ratio": 1.0045908689498901
+      },
+      "ROD": {
+        "relative_l2": 0.051059070974588394,
+        "mean_flux_ratio": 0.9709538221359253
+      }
+    },
+    "heldout_fixed_source_loss": 0.036945769330486655,
+    "outer": 73,
+    "k_updated": 1.010189414024353,
+    "balance_defect_updated": -0.00016932281791426362
+  },
+  {
+    "k": 1.010189414024353,
+    "k_balance": 1.0104668457177073,
+    "balance_defect": 0.00027455793777907193,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.014289732091128826,
+    "production": 3725.1881645225194,
+    "absorption": 2740.336597304124,
+    "leakage": 946.2644824934208,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0211498886346817,
+        "mean_flux_ratio": 1.020519495010376
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0140254907310009,
+        "mean_flux_ratio": 0.9915971159934998
+      },
+      "FUEL_B": {
+        "relative_l2": 0.007502816617488861,
+        "mean_flux_ratio": 1.0043810606002808
+      },
+      "ROD": {
+        "relative_l2": 0.05322675406932831,
+        "mean_flux_ratio": 0.9657964706420898
+      }
+    },
+    "heldout_fixed_source_loss": 0.034468249417841434,
+    "outer": 74,
+    "k_updated": 1.0103281736373901,
+    "balance_defect_updated": 0.0001372356558800858
+  },
+  {
+    "k": 1.0103281736373901,
+    "k_balance": 1.0102223430878141,
+    "balance_defect": -0.00010475966038580807,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01387410331517458,
+    "production": 3726.2635257129887,
+    "absorption": 2741.7821231120392,
+    "leakage": 946.7756990436338,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.02061566524207592,
+        "mean_flux_ratio": 1.0198899507522583
+      },
+      "FUEL_A": {
+        "relative_l2": 0.013613312505185604,
+        "mean_flux_ratio": 0.9919149279594421
+      },
+      "FUEL_B": {
+        "relative_l2": 0.007306599989533424,
+        "mean_flux_ratio": 1.003947138786316
+      },
+      "ROD": {
+        "relative_l2": 0.05068286508321762,
+        "mean_flux_ratio": 0.9687932729721069
+      }
+    },
+    "heldout_fixed_source_loss": 0.03431483497843146,
+    "outer": 75,
+    "k_updated": 1.0102752447128296,
+    "balance_defect_updated": -5.236631854099727e-05
+  },
+  {
+    "k": 1.0102752447128296,
+    "k_balance": 1.0106986668739015,
+    "balance_defect": 0.0004189400609201014,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.013759829103946686,
+    "production": 3726.2761439737565,
+    "absorption": 2739.649979838528,
+    "leakage": 947.1819772067464,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.020320208743214607,
+        "mean_flux_ratio": 1.0194908380508423
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0134878009557724,
+        "mean_flux_ratio": 0.9921337366104126
+      },
+      "FUEL_B": {
+        "relative_l2": 0.007222190033644438,
+        "mean_flux_ratio": 1.0038411617279053
+      },
+      "ROD": {
+        "relative_l2": 0.0544993132352829,
+        "mean_flux_ratio": 0.9622976779937744
+      }
+    },
+    "heldout_fixed_source_loss": 0.03349611395969987,
+    "outer": 76,
+    "k_updated": 1.0104869604110718,
+    "balance_defect_updated": 0.0002094654616341396
+  },
+  {
+    "k": 1.0104869604110718,
+    "k_balance": 1.0104344279773203,
+    "balance_defect": -5.198994837951534e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.013253619894385338,
+    "production": 3727.9469512930427,
+    "absorption": 2741.8569038592805,
+    "leakage": 947.5927507369287,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01998102106153965,
+        "mean_flux_ratio": 1.0188727378845215
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012944461777806282,
+        "mean_flux_ratio": 0.9924038648605347
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0070183477364480495,
+        "mean_flux_ratio": 1.0035573244094849
+      },
+      "ROD": {
+        "relative_l2": 0.05165427178144455,
+        "mean_flux_ratio": 0.9662305116653442
+      }
+    },
+    "heldout_fixed_source_loss": 0.032024036976508796,
+    "outer": 77,
+    "k_updated": 1.0104607343673706,
+    "balance_defect_updated": -2.6034732508950498e-05
+  },
+  {
+    "k": 1.0104607343673706,
+    "k_balance": 1.0104214538438783,
+    "balance_defect": -3.8875385457066144e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.013506500981748104,
+    "production": 3727.3744489711025,
+    "absorption": 2741.0977167761826,
+    "leakage": 947.8327139775419,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.019721534103155136,
+        "mean_flux_ratio": 1.018561601638794
+      },
+      "FUEL_A": {
+        "relative_l2": 0.013261510990560055,
+        "mean_flux_ratio": 0.9925300478935242
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00699206069111824,
+        "mean_flux_ratio": 1.0035314559936523
+      },
+      "ROD": {
+        "relative_l2": 0.0549066960811615,
+        "mean_flux_ratio": 0.9654958844184875
+      }
+    },
+    "heldout_fixed_source_loss": 0.03254275652579963,
+    "outer": 78,
+    "k_updated": 1.0104410648345947,
+    "balance_defect_updated": -1.9408723599401156e-05
+  },
+  {
+    "k": 1.0104410648345947,
+    "k_balance": 1.0101532988064998,
+    "balance_defect": -0.0002848736210977518,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.013171489350497723,
+    "production": 3729.1702775350595,
+    "absorption": 2743.3878532179506,
+    "leakage": 948.2996183183885,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.019451972097158432,
+        "mean_flux_ratio": 1.0179134607315063
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012909981422126293,
+        "mean_flux_ratio": 0.992792546749115
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006827057804912329,
+        "mean_flux_ratio": 1.0033180713653564
+      },
+      "ROD": {
+        "relative_l2": 0.05300569161772728,
+        "mean_flux_ratio": 0.9696319699287415
+      }
+    },
+    "heldout_fixed_source_loss": 0.031543630408123136,
+    "outer": 79,
+    "k_updated": 1.010297179222107,
+    "balance_defect_updated": -0.0001424342382261301
+  },
+  {
+    "k": 1.010297179222107,
+    "k_balance": 1.0103634828184112,
+    "balance_defect": 6.562350820427301e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.012868644669651985,
+    "production": 3729.9889302808638,
+    "absorption": 2742.9940569593846,
+    "leakage": 948.7356954620429,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.019041409716010094,
+        "mean_flux_ratio": 1.0173234939575195
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012608046643435955,
+        "mean_flux_ratio": 0.9930580258369446
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006705730687826872,
+        "mean_flux_ratio": 1.0031954050064087
+      },
+      "ROD": {
+        "relative_l2": 0.05159587413072586,
+        "mean_flux_ratio": 0.9670827984809875
+      }
+    },
+    "heldout_fixed_source_loss": 0.030237694387324154,
+    "outer": 80,
+    "k_updated": 1.010330319404602,
+    "balance_defect_updated": 3.282325061526592e-05
+  },
+  {
+    "k": 1.010330319404602,
+    "k_balance": 1.0106632728667249,
+    "balance_defect": 0.0003294405476695927,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.012640741653740406,
+    "production": 3730.2460506828197,
+    "absorption": 2741.7730600004115,
+    "leakage": 949.1160331612075,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.018770629540085793,
+        "mean_flux_ratio": 1.016992211341858
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012362825684249401,
+        "mean_flux_ratio": 0.9932687282562256
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006623619236052036,
+        "mean_flux_ratio": 1.0029544830322266
+      },
+      "ROD": {
+        "relative_l2": 0.05223027616739273,
+        "mean_flux_ratio": 0.9629548192024231
+      }
+    },
+    "heldout_fixed_source_loss": 0.029794277739711106,
+    "outer": 81,
+    "k_updated": 1.0104968547821045,
+    "balance_defect_updated": 0.00016466224615874214
+  },
+  {
+    "k": 1.0104968547821045,
+    "k_balance": 1.010126308088644,
+    "balance_defect": -0.00036683203921462833,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.012345580384135246,
+    "production": 3731.659003659632,
+    "absorption": 2744.692310435111,
+    "leakage": 949.557580670744,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01832544058561325,
+        "mean_flux_ratio": 1.0164841413497925
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012087562121450901,
+        "mean_flux_ratio": 0.9934716820716858
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006525591015815735,
+        "mean_flux_ratio": 1.0026984214782715
+      },
+      "ROD": {
+        "relative_l2": 0.048886124044656754,
+        "mean_flux_ratio": 0.9696812629699707
+      }
+    },
+    "heldout_fixed_source_loss": 0.027280051144771278,
+    "outer": 82,
+    "k_updated": 1.0103116035461426,
+    "balance_defect_updated": -0.0001834379087197746
+  },
+  {
+    "k": 1.0103116035461426,
+    "k_balance": 1.0102045056307833,
+    "balance_defect": -0.000106016073737917,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.012338043190538883,
+    "production": 3731.5622385548186,
+    "absorption": 2744.1453678932235,
+    "leakage": 949.7227724243534,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01820644736289978,
+        "mean_flux_ratio": 1.0160702466964722
+      },
+      "FUEL_A": {
+        "relative_l2": 0.012076103128492832,
+        "mean_flux_ratio": 0.993645966053009
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006515439134091139,
+        "mean_flux_ratio": 1.002641201019287
+      },
+      "ROD": {
+        "relative_l2": 0.05116500332951546,
+        "mean_flux_ratio": 0.9686036109924316
+      }
+    },
+    "heldout_fixed_source_loss": 0.027836665278300643,
+    "outer": 83,
+    "k_updated": 1.0102580785751343,
+    "balance_defect_updated": -5.303178124060892e-05
+  },
+  {
+    "k": 1.0102580785751343,
+    "k_balance": 1.0101316115388255,
+    "balance_defect": -0.00012519857300185376,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01185209397226572,
+    "production": 3732.5524272087805,
+    "absorption": 2744.868407601153,
+    "leakage": 950.2465502632416,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.017624476924538612,
+        "mean_flux_ratio": 1.0156805515289307
+      },
+      "FUEL_A": {
+        "relative_l2": 0.011584441177546978,
+        "mean_flux_ratio": 0.9938631653785706
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006469078361988068,
+        "mean_flux_ratio": 1.0023303031921387
+      },
+      "ROD": {
+        "relative_l2": 0.047405555844306946,
+        "mean_flux_ratio": 0.9690650105476379
+      }
+    },
+    "heldout_fixed_source_loss": 0.02533805149141699,
+    "outer": 84,
+    "k_updated": 1.0101948976516724,
+    "balance_defect_updated": -6.265135366922969e-05
+  },
+  {
+    "k": 1.0101948976516724,
+    "k_balance": 1.0098679752230588,
+    "balance_defect": -0.00032372788981781324,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.011639433912932873,
+    "production": 3733.252940715882,
+    "absorption": 2746.2127039636043,
+    "leakage": 950.5605696826699,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.017407361418008804,
+        "mean_flux_ratio": 1.01532781124115
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01135820522904396,
+        "mean_flux_ratio": 0.9940283298492432
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006417674012482166,
+        "mean_flux_ratio": 1.0020934343338013
+      },
+      "ROD": {
+        "relative_l2": 0.04685565084218979,
+        "mean_flux_ratio": 0.9723758697509766
+      }
+    },
+    "heldout_fixed_source_loss": 0.028939333045855165,
+    "outer": 85,
+    "k_updated": 1.0100314617156982,
+    "balance_defect_updated": -0.0001618889762331488
+  },
+  {
+    "k": 1.0100314617156982,
+    "k_balance": 1.0101298438809772,
+    "balance_defect": 9.739556342669545e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.011421224102377892,
+    "production": 3733.5061480444256,
+    "absorption": 2744.9628165964928,
+    "leakage": 951.1027641412068,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01704961434006691,
+        "mean_flux_ratio": 1.0149680376052856
+      },
+      "FUEL_A": {
+        "relative_l2": 0.011130930855870247,
+        "mean_flux_ratio": 0.994251549243927
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006429341621696949,
+        "mean_flux_ratio": 1.0018490552902222
+      },
+      "ROD": {
+        "relative_l2": 0.04724671691656113,
+        "mean_flux_ratio": 0.9680406451225281
+      }
+    },
+    "heldout_fixed_source_loss": 0.02772446791641414,
+    "outer": 86,
+    "k_updated": 1.0100806951522827,
+    "balance_defect_updated": 4.8655852504686514e-05
+  },
+  {
+    "k": 1.0100806951522827,
+    "k_balance": 1.0099848124577782,
+    "balance_defect": -9.493478844622706e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.011376277543604374,
+    "production": 3733.910907125508,
+    "absorption": 2745.513164663764,
+    "leakage": 951.4839199152698,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.016803881153464317,
+        "mean_flux_ratio": 1.0146121978759766
+      },
+      "FUEL_A": {
+        "relative_l2": 0.011107627302408218,
+        "mean_flux_ratio": 0.9943813681602478
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006389311049133539,
+        "mean_flux_ratio": 1.001818060874939
+      },
+      "ROD": {
+        "relative_l2": 0.04732971638441086,
+        "mean_flux_ratio": 0.9693206548690796
+      }
+    },
+    "heldout_fixed_source_loss": 0.027124540880322456,
+    "outer": 87,
+    "k_updated": 1.0100327730178833,
+    "balance_defect_updated": -4.7486417135811365e-05
+  },
+  {
+    "k": 1.0100327730178833,
+    "k_balance": 1.009715983713458,
+    "balance_defect": -0.00031374100196015467,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01119425892829895,
+    "production": 3734.69216188867,
+    "absorption": 2746.872772879795,
+    "leakage": 951.8823445280711,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.016717568039894104,
+        "mean_flux_ratio": 1.014150619506836
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010886121541261673,
+        "mean_flux_ratio": 0.9945699572563171
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006395671050995588,
+        "mean_flux_ratio": 1.0016506910324097
+      },
+      "ROD": {
+        "relative_l2": 0.0484066866338253,
+        "mean_flux_ratio": 0.9725833535194397
+      }
+    },
+    "heldout_fixed_source_loss": 0.026644847239367664,
+    "outer": 88,
+    "k_updated": 1.0098743438720703,
+    "balance_defect_updated": -0.00015683633929408636
+  },
+  {
+    "k": 1.0098743438720703,
+    "k_balance": 1.0098735881253953,
+    "balance_defect": -7.483576993170022e-07,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010921800509095192,
+    "production": 3734.8767368909203,
+    "absorption": 2746.2256687534705,
+    "leakage": 952.1349783685961,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.016493968665599823,
+        "mean_flux_ratio": 1.013864517211914
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010607566684484482,
+        "mean_flux_ratio": 0.994713306427002
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006352094933390617,
+        "mean_flux_ratio": 1.0015619993209839
+      },
+      "ROD": {
+        "relative_l2": 0.04515845701098442,
+        "mean_flux_ratio": 0.970278799533844
+      }
+    },
+    "heldout_fixed_source_loss": 0.02644011820666492,
+    "outer": 89,
+    "k_updated": 1.0098739862442017,
+    "balance_defect_updated": -3.942263775424948e-07
+  },
+  {
+    "k": 1.0098739862442017,
+    "k_balance": 1.0099930489487783,
+    "balance_defect": 0.00011788467722676754,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01102261058986187,
+    "production": 3734.9704989899933,
+    "absorption": 2745.3027295208326,
+    "leakage": 952.7133141315746,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.016336724162101746,
+        "mean_flux_ratio": 1.0136563777923584
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01072913408279419,
+        "mean_flux_ratio": 0.9948254823684692
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00636958098039031,
+        "mean_flux_ratio": 1.001504898071289
+      },
+      "ROD": {
+        "relative_l2": 0.04771684482693672,
+        "mean_flux_ratio": 0.9672245979309082
+      }
+    },
+    "heldout_fixed_source_loss": 0.02377885882742703,
+    "outer": 90,
+    "k_updated": 1.0099334716796875,
+    "balance_defect_updated": 5.8987801106913373e-05
+  },
+  {
+    "k": 1.0099334716796875,
+    "k_balance": 1.009974874765573,
+    "balance_defect": 4.099417413246298e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.01081086229532957,
+    "production": 3735.909888032908,
+    "absorption": 2745.899892833453,
+    "leakage": 953.112806764699,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.015965400263667107,
+        "mean_flux_ratio": 1.013336181640625
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010516565293073654,
+        "mean_flux_ratio": 0.9949703812599182
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006322110071778297,
+        "mean_flux_ratio": 1.0013917684555054
+      },
+      "ROD": {
+        "relative_l2": 0.04782220348715782,
+        "mean_flux_ratio": 0.9673799276351929
+      }
+    },
+    "heldout_fixed_source_loss": 0.026479837601073086,
+    "outer": 91,
+    "k_updated": 1.0099542140960693,
+    "balance_defect_updated": 2.0456617307873515e-05
+  },
+  {
+    "k": 1.0099542140960693,
+    "k_balance": 1.009926148234557,
+    "balance_defect": -2.77900137167392e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010813286527991295,
+    "production": 3735.9806238522888,
+    "absorption": 2745.999020050744,
+    "leakage": 953.2621886852843,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0157542172819376,
+        "mean_flux_ratio": 1.0131328105926514
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010529653169214725,
+        "mean_flux_ratio": 0.9950774312019348
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0063122850842773914,
+        "mean_flux_ratio": 1.0012519359588623
+      },
+      "ROD": {
+        "relative_l2": 0.04970122128725052,
+        "mean_flux_ratio": 0.9677497148513794
+      }
+    },
+    "heldout_fixed_source_loss": 0.02754819463007152,
+    "outer": 92,
+    "k_updated": 1.0099401473999023,
+    "balance_defect_updated": -1.3861573313844744e-05
+  },
+  {
+    "k": 1.0099401473999023,
+    "k_balance": 1.0096811358387054,
+    "balance_defect": -0.00025652807802706355,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010593976825475693,
+    "production": 3736.4640433780805,
+    "absorption": 2746.903679866454,
+    "leakage": 953.7339875634079,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01571306586265564,
+        "mean_flux_ratio": 1.0128642320632935
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010284525342285633,
+        "mean_flux_ratio": 0.9951832890510559
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006476751063019037,
+        "mean_flux_ratio": 1.001159906387329
+      },
+      "ROD": {
+        "relative_l2": 0.04605177417397499,
+        "mean_flux_ratio": 0.969957172870636
+      }
+    },
+    "heldout_fixed_source_loss": 0.02298909646924585,
+    "outer": 93,
+    "k_updated": 1.0098106861114502,
+    "balance_defect_updated": -0.00012830810455533026
+  },
+  {
+    "k": 1.0098106861114502,
+    "k_balance": 1.0091543528286742,
+    "balance_defect": -0.0006503794795478018,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010599581524729729,
+    "production": 3736.9766837613297,
+    "absorption": 2748.532568520657,
+    "leakage": 954.5448381084976,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.015576803125441074,
+        "mean_flux_ratio": 1.0125999450683594
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010284006595611572,
+        "mean_flux_ratio": 0.9953029155731201
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006619510240852833,
+        "mean_flux_ratio": 1.0009446144104004
+      },
+      "ROD": {
+        "relative_l2": 0.047698065638542175,
+        "mean_flux_ratio": 0.9743738770484924
+      }
+    },
+    "heldout_fixed_source_loss": 0.023204449098557234,
+    "outer": 94,
+    "k_updated": 1.009482502937317,
+    "balance_defect_updated": -0.0003251733570022175
+  },
+  {
+    "k": 1.009482502937317,
+    "k_balance": 1.009739988925308,
+    "balance_defect": 0.0002550022687179134,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010707656852900982,
+    "production": 3736.368715064636,
+    "absorption": 2745.509621512557,
+    "leakage": 954.8179440435507,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01553089264780283,
+        "mean_flux_ratio": 1.0125195980072021
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010416458360850811,
+        "mean_flux_ratio": 0.995341956615448
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006485388148576021,
+        "mean_flux_ratio": 1.0011467933654785
+      },
+      "ROD": {
+        "relative_l2": 0.049498673528432846,
+        "mean_flux_ratio": 0.9659422039985657
+      }
+    },
+    "heldout_fixed_source_loss": 0.023402134072966874,
+    "outer": 95,
+    "k_updated": 1.0096112489700317,
+    "balance_defect_updated": 0.00012749812495127522
+  },
+  {
+    "k": 1.0096112489700317,
+    "k_balance": 1.0091183330138283,
+    "balance_defect": -0.0004884619970497556,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010492915287613869,
+    "production": 3737.43181814863,
+    "absorption": 2748.472241809726,
+    "leakage": 955.1883655507935,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.015330439433455467,
+        "mean_flux_ratio": 1.0121400356292725
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010204082354903221,
+        "mean_flux_ratio": 0.995474636554718
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006481476128101349,
+        "mean_flux_ratio": 1.000962257385254
+      },
+      "ROD": {
+        "relative_l2": 0.04629967734217644,
+        "mean_flux_ratio": 0.973422646522522
+      }
+    },
+    "heldout_fixed_source_loss": 0.020970023819245398,
+    "outer": 96,
+    "k_updated": 1.0093648433685303,
+    "balance_defect_updated": -0.00024428290185340984
+  },
+  {
+    "k": 1.0093648433685303,
+    "k_balance": 1.009124803633029,
+    "balance_defect": -0.0002378692255280923,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010478219948709011,
+    "production": 3737.3729350884546,
+    "absorption": 2748.1278804379563,
+    "leakage": 955.4506280213018,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.015134063549339771,
+        "mean_flux_ratio": 1.0119175910949707
+      },
+      "FUEL_A": {
+        "relative_l2": 0.01021183468401432,
+        "mean_flux_ratio": 0.995538592338562
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00655388506129384,
+        "mean_flux_ratio": 1.0010589361190796
+      },
+      "ROD": {
+        "relative_l2": 0.04536201432347298,
+        "mean_flux_ratio": 0.9726355671882629
+      }
+    },
+    "heldout_fixed_source_loss": 0.02260378934442997,
+    "outer": 97,
+    "k_updated": 1.0092447996139526,
+    "balance_defect_updated": -0.00011891094192884033
+  },
+  {
+    "k": 1.0092447996139526,
+    "k_balance": 1.0091748399313882,
+    "balance_defect": -6.93236491795855e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010335627943277359,
+    "production": 3737.8937563706763,
+    "absorption": 2748.1656853118743,
+    "leakage": 955.7452808243879,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.014761806465685368,
+        "mean_flux_ratio": 1.0117064714431763
+      },
+      "FUEL_A": {
+        "relative_l2": 0.010078306309878826,
+        "mean_flux_ratio": 0.9956296682357788
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0065314555540680885,
+        "mean_flux_ratio": 1.0010277032852173
+      },
+      "ROD": {
+        "relative_l2": 0.04586836323142052,
+        "mean_flux_ratio": 0.9718130826950073
+      }
+    },
+    "heldout_fixed_source_loss": 0.021838480955921113,
+    "outer": 98,
+    "k_updated": 1.0092098712921143,
+    "balance_defect_updated": -3.471287564837944e-05
+  },
+  {
+    "k": 1.0092098712921143,
+    "k_balance": 1.0088299230571702,
+    "balance_defect": -0.0003766226856084768,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009930872358381748,
+    "production": 3739.198678186155,
+    "absorption": 2750.3712756894347,
+    "leakage": 956.0995502896784,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01436097826808691,
+        "mean_flux_ratio": 1.0114229917526245
+      },
+      "FUEL_A": {
+        "relative_l2": 0.009648184292018414,
+        "mean_flux_ratio": 0.9957963824272156
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006589028984308243,
+        "mean_flux_ratio": 1.0006495714187622
+      },
+      "ROD": {
+        "relative_l2": 0.042994655668735504,
+        "mean_flux_ratio": 0.9762386083602905
+      }
+    },
+    "heldout_fixed_source_loss": 0.02042647625785321,
+    "outer": 99,
+    "k_updated": 1.0090198516845703,
+    "balance_defect_updated": -0.00018826625089052307
+  },
+  {
+    "k": 1.0090198516845703,
+    "k_balance": 1.0088364726927586,
+    "balance_defect": -0.00018177276176606995,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009809369221329689,
+    "production": 3739.1522335416294,
+    "absorption": 2750.2783249183053,
+    "leakage": 956.1223998306591,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.014114947989583015,
+        "mean_flux_ratio": 1.0111912488937378
+      },
+      "FUEL_A": {
+        "relative_l2": 0.009540719911456108,
+        "mean_flux_ratio": 0.9959000945091248
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00643837358802557,
+        "mean_flux_ratio": 1.0005725622177124
+      },
+      "ROD": {
+        "relative_l2": 0.04284533113241196,
+        "mean_flux_ratio": 0.9763461351394653
+      }
+    },
+    "heldout_fixed_source_loss": 0.021286114933900535,
+    "outer": 100,
+    "k_updated": 1.0089281797409058,
+    "balance_defect_updated": -9.090377938303362e-05
+  },
+  {
+    "k": 1.0089281797409058,
+    "k_balance": 1.0091340435808338,
+    "balance_defect": 0.00020400049055663803,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.010142834857106209,
+    "production": 3738.685670033401,
+    "absorption": 2748.5397069209803,
+    "leakage": 956.3057433097598,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.014096632599830627,
+        "mean_flux_ratio": 1.0109732151031494
+      },
+      "FUEL_A": {
+        "relative_l2": 0.009902602061629295,
+        "mean_flux_ratio": 0.9959602355957031
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006554205436259508,
+        "mean_flux_ratio": 1.0007760524749756
+      },
+      "ROD": {
+        "relative_l2": 0.04757383465766907,
+        "mean_flux_ratio": 0.9720700979232788
+      }
+    },
+    "heldout_fixed_source_loss": 0.02091948559973389,
+    "outer": 101,
+    "k_updated": 1.009031057357788,
+    "balance_defect_updated": 0.00010205405684293734
+  },
+  {
+    "k": 1.009031057357788,
+    "k_balance": 1.0091329076814095,
+    "balance_defect": 0.00010092855246936262,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00972882378846407,
+    "production": 3740.103615345951,
+    "absorption": 2749.6224000977872,
+    "leakage": 956.632332927655,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01374848559498787,
+        "mean_flux_ratio": 1.01085364818573
+      },
+      "FUEL_A": {
+        "relative_l2": 0.009484291076660156,
+        "mean_flux_ratio": 0.9960787296295166
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006302804686129093,
+        "mean_flux_ratio": 1.0004676580429077
+      },
+      "ROD": {
+        "relative_l2": 0.04411545395851135,
+        "mean_flux_ratio": 0.9723143577575684
+      }
+    },
+    "heldout_fixed_source_loss": 0.026772083016112447,
+    "outer": 102,
+    "k_updated": 1.0090819597244263,
+    "balance_defect_updated": 5.048686510511491e-05
+  },
+  {
+    "k": 1.0090819597244263,
+    "k_balance": 1.0085615830252879,
+    "balance_defect": -0.0005159592710018949,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00970534235239029,
+    "production": 3740.6068289151076,
+    "absorption": 2751.9337409787863,
+    "leakage": 956.9194335539562,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.013401173986494541,
+        "mean_flux_ratio": 1.010453224182129
+      },
+      "FUEL_A": {
+        "relative_l2": 0.009449264034628868,
+        "mean_flux_ratio": 0.996286153793335
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006536790169775486,
+        "mean_flux_ratio": 1.0000293254852295
+      },
+      "ROD": {
+        "relative_l2": 0.047299232333898544,
+        "mean_flux_ratio": 0.979145884513855
+      }
+    },
+    "heldout_fixed_source_loss": 0.023670329712331295,
+    "outer": 103,
+    "k_updated": 1.008821725845337,
+    "balance_defect_updated": -0.00025793449247668576
+  },
+  {
+    "k": 1.008821725845337,
+    "k_balance": 1.0086964819719149,
+    "balance_defect": -0.00012416408271521693,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009272961877286434,
+    "production": 3740.5819829144116,
+    "absorption": 2750.9788826501617,
+    "leakage": 957.3536532201881,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.013287234120070934,
+        "mean_flux_ratio": 1.0101460218429565
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0089919064193964,
+        "mean_flux_ratio": 0.9963996410369873
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0063103726133704185,
+        "mean_flux_ratio": 1.0001064538955688
+      },
+      "ROD": {
+        "relative_l2": 0.04244618862867355,
+        "mean_flux_ratio": 0.9764402508735657
+      }
+    },
+    "heldout_fixed_source_loss": 0.019081032718531787,
+    "outer": 104,
+    "k_updated": 1.0087591409683228,
+    "balance_defect_updated": -6.211878154416262e-05
+  },
+  {
+    "k": 1.0087591409683228,
+    "k_balance": 1.009034225941647,
+    "balance_defect": 0.0002726220441803618,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009238671511411667,
+    "production": 3740.7793128903563,
+    "absorption": 2750.1927911769258,
+    "leakage": 957.094054717128,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.013051106594502926,
+        "mean_flux_ratio": 1.0099077224731445
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008971218019723892,
+        "mean_flux_ratio": 0.9964392185211182
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006268806755542755,
+        "mean_flux_ratio": 1.0003832578659058
+      },
+      "ROD": {
+        "relative_l2": 0.043514225631952286,
+        "mean_flux_ratio": 0.9735663533210754
+      }
+    },
+    "heldout_fixed_source_loss": 0.020301157026551664,
+    "outer": 105,
+    "k_updated": 1.0088967084884644,
+    "balance_defect_updated": 0.00013628621274386354
+  },
+  {
+    "k": 1.0088967084884644,
+    "k_balance": 1.0091292667538474,
+    "balance_defect": 0.00023045438582029154,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009059479460120201,
+    "production": 3740.7528234559204,
+    "absorption": 2749.618328840482,
+    "leakage": 957.2931112460005,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.013025936670601368,
+        "mean_flux_ratio": 1.0097683668136597
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008776716887950897,
+        "mean_flux_ratio": 0.9965150952339172
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006116595584899187,
+        "mean_flux_ratio": 1.0003308057785034
+      },
+      "ROD": {
+        "relative_l2": 0.04224518686532974,
+        "mean_flux_ratio": 0.9719054698944092
+      }
+    },
+    "heldout_fixed_source_loss": 0.018405148410238326,
+    "outer": 106,
+    "k_updated": 1.0090129375457764,
+    "balance_defect_updated": 0.00011527681527390143
+  },
+  {
+    "k": 1.0090129375457764,
+    "k_balance": 1.008886362319421,
+    "balance_defect": -0.0001254603403144864,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008984876796603203,
+    "production": 3741.383476673977,
+    "absorption": 2751.046713211847,
+    "leakage": 957.3823194421066,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.012766581028699875,
+        "mean_flux_ratio": 1.0095380544662476
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00869219470769167,
+        "mean_flux_ratio": 0.9965856075286865
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00620134174823761,
+        "mean_flux_ratio": 1.000292420387268
+      },
+      "ROD": {
+        "relative_l2": 0.04405108094215393,
+        "mean_flux_ratio": 0.9753203988075256
+      }
+    },
+    "heldout_fixed_source_loss": 0.018199827638454735,
+    "outer": 107,
+    "k_updated": 1.008949637413025,
+    "balance_defect_updated": -6.271776085697844e-05
+  },
+  {
+    "k": 1.008949637413025,
+    "k_balance": 1.0087585839390032,
+    "balance_defect": -0.00018939464512475327,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00897731352597475,
+    "production": 3740.2617453961443,
+    "absorption": 2749.9901378968607,
+    "leakage": 957.7966457269874,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.012785469181835651,
+        "mean_flux_ratio": 1.009578824043274
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008707732893526554,
+        "mean_flux_ratio": 0.9965521097183228
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006109067238867283,
+        "mean_flux_ratio": 1.0003939867019653
+      },
+      "ROD": {
+        "relative_l2": 0.04185904189944267,
+        "mean_flux_ratio": 0.9743814468383789
+      }
+    },
+    "heldout_fixed_source_loss": 0.01858834840822965,
+    "outer": 108,
+    "k_updated": 1.0088541507720947,
+    "balance_defect_updated": -9.47370705073336e-05
+  },
+  {
+    "k": 1.0088541507720947,
+    "k_balance": 1.008742104814203,
+    "balance_defect": -0.00011107492921835902,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.009015976451337337,
+    "production": 3741.0824078955316,
+    "absorption": 2750.5950079786016,
+    "leakage": 958.0658975603714,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.012549405917525291,
+        "mean_flux_ratio": 1.009414553642273
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008779462426900864,
+        "mean_flux_ratio": 0.9966234564781189
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005997793283313513,
+        "mean_flux_ratio": 1.0003430843353271
+      },
+      "ROD": {
+        "relative_l2": 0.043172601610422134,
+        "mean_flux_ratio": 0.9746281504631042
+      }
+    },
+    "heldout_fixed_source_loss": 0.01908688637195155,
+    "outer": 109,
+    "k_updated": 1.0087981224060059,
+    "balance_defect_updated": -5.553212415310149e-05
+  },
+  {
+    "k": 1.0087981224060059,
+    "k_balance": 1.0086558438424604,
+    "balance_defect": -0.00014105759106433684,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008904987014830112,
+    "production": 3741.8063201460013,
+    "absorption": 2751.3600354233567,
+    "leakage": 958.3357374099638,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.012429852038621902,
+        "mean_flux_ratio": 1.00920832157135
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008661022409796715,
+        "mean_flux_ratio": 0.996701180934906
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005896154325455427,
+        "mean_flux_ratio": 1.0003100633621216
+      },
+      "ROD": {
+        "relative_l2": 0.04358069598674774,
+        "mean_flux_ratio": 0.9755620360374451
+      }
+    },
+    "heldout_fixed_source_loss": 0.017775344313122332,
+    "outer": 110,
+    "k_updated": 1.008726954460144,
+    "balance_defect_updated": -7.050037742573068e-05
+  },
+  {
+    "k": 1.008726954460144,
+    "k_balance": 1.0085928541762994,
+    "balance_defect": -0.00013295779688444887,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008851464837789536,
+    "production": 3742.053124967575,
+    "absorption": 2752.0298129598286,
+    "leakage": 958.1423436966313,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0120907723903656,
+        "mean_flux_ratio": 1.0089749097824097
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008633041754364967,
+        "mean_flux_ratio": 0.996776282787323
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006095861084759235,
+        "mean_flux_ratio": 1.0003044605255127
+      },
+      "ROD": {
+        "relative_l2": 0.0419183075428009,
+        "mean_flux_ratio": 0.9773064255714417
+      }
+    },
+    "heldout_fixed_source_loss": 0.01800633769016713,
+    "outer": 111,
+    "k_updated": 1.0086599588394165,
+    "balance_defect_updated": -6.653295513570079e-05
+  },
+  {
+    "k": 1.0086599588394165,
+    "k_balance": 1.0084556582386666,
+    "balance_defect": -0.00020258758933113525,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00867373961955309,
+    "production": 3742.0159361505503,
+    "absorption": 2752.2294541403926,
+    "leakage": 958.4105780512305,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011970887891948223,
+        "mean_flux_ratio": 1.0088263750076294
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0084559116512537,
+        "mean_flux_ratio": 0.9968229532241821
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006127079948782921,
+        "mean_flux_ratio": 1.0003095865249634
+      },
+      "ROD": {
+        "relative_l2": 0.03846943378448486,
+        "mean_flux_ratio": 0.9782922267913818
+      }
+    },
+    "heldout_fixed_source_loss": 0.0169837242574431,
+    "outer": 112,
+    "k_updated": 1.0085577964782715,
+    "balance_defect_updated": -0.00010128183502211563
+  },
+  {
+    "k": 1.0085577964782715,
+    "k_balance": 1.008565445476085,
+    "balance_defect": 7.5840371568854995e-06,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008690308779478073,
+    "production": 3742.7429133616547,
+    "absorption": 2752.170379013749,
+    "leakage": 958.7865352348088,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011912357062101364,
+        "mean_flux_ratio": 1.0085841417312622
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008451559580862522,
+        "mean_flux_ratio": 0.9969556331634521
+      },
+      "FUEL_B": {
+        "relative_l2": 0.006114249583333731,
+        "mean_flux_ratio": 1.0001800060272217
+      },
+      "ROD": {
+        "relative_l2": 0.04218459874391556,
+        "mean_flux_ratio": 0.9766368269920349
+      }
+    },
+    "heldout_fixed_source_loss": 0.01708223670721054,
+    "outer": 113,
+    "k_updated": 1.008561611175537,
+    "balance_defect_updated": 3.8017369771159437e-06
+  },
+  {
+    "k": 1.008561611175537,
+    "k_balance": 1.0086659221446985,
+    "balance_defect": 0.00010341478468868532,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008462886326014996,
+    "production": 3743.425198764874,
+    "absorption": 2752.504973559097,
+    "leakage": 958.7587031251837,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011532235890626907,
+        "mean_flux_ratio": 1.0083163976669312
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008232886902987957,
+        "mean_flux_ratio": 0.9971012473106384
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005967071745544672,
+        "mean_flux_ratio": 0.9999960064888
+      },
+      "ROD": {
+        "relative_l2": 0.04152846708893776,
+        "mean_flux_ratio": 0.9764047265052795
+      }
+    },
+    "heldout_fixed_source_loss": 0.01955156947951764,
+    "outer": 114,
+    "k_updated": 1.0086138248443604,
+    "balance_defect_updated": 5.1649707989986915e-05
+  },
+  {
+    "k": 1.0086138248443604,
+    "k_balance": 1.0082412179675881,
+    "balance_defect": -0.0003695612420243293,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008265392854809761,
+    "production": 3743.389110364944,
+    "absorption": 2753.8846750123907,
+    "leakage": 958.9065138966133,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011359629221260548,
+        "mean_flux_ratio": 1.0081521272659302
+      },
+      "FUEL_A": {
+        "relative_l2": 0.008030347526073456,
+        "mean_flux_ratio": 0.9971492886543274
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005952960345894098,
+        "mean_flux_ratio": 0.9999125599861145
+      },
+      "ROD": {
+        "relative_l2": 0.039376962929964066,
+        "mean_flux_ratio": 0.9811339974403381
+      }
+    },
+    "heldout_fixed_source_loss": 0.017619206104427576,
+    "outer": 115,
+    "k_updated": 1.0084275007247925,
+    "balance_defect_updated": -0.0001847601088753592
+  },
+  {
+    "k": 1.0084275007247925,
+    "k_balance": 1.0086937782561554,
+    "balance_defect": 0.0002639825258198818,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008266661316156387,
+    "production": 3742.8916663903324,
+    "absorption": 2751.823988657991,
+    "leakage": 958.8082637398566,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.01133258268237114,
+        "mean_flux_ratio": 1.0081591606140137
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00803244300186634,
+        "mean_flux_ratio": 0.9971731901168823
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005900121293962002,
+        "mean_flux_ratio": 0.9999645352363586
+      },
+      "ROD": {
+        "relative_l2": 0.04014092683792114,
+        "mean_flux_ratio": 0.9755356907844543
+      }
+    },
+    "heldout_fixed_source_loss": 0.016032758459914476,
+    "outer": 116,
+    "k_updated": 1.0085606575012207,
+    "balance_defect_updated": 0.00013197340739501406
+  },
+  {
+    "k": 1.0085606575012207,
+    "k_balance": 1.0085531881953256,
+    "balance_defect": -7.405961314204266e-06,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.008075852878391743,
+    "production": 3744.0610431943905,
+    "absorption": 2753.0895863686283,
+    "leakage": 959.2193796006326,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011212301440536976,
+        "mean_flux_ratio": 1.007828712463379
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007813007570803165,
+        "mean_flux_ratio": 0.9973323941230774
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005993819795548916,
+        "mean_flux_ratio": 0.9997607469558716
+      },
+      "ROD": {
+        "relative_l2": 0.03906261920928955,
+        "mean_flux_ratio": 0.9773627519607544
+      }
+    },
+    "heldout_fixed_source_loss": 0.015916436503175646,
+    "outer": 117,
+    "k_updated": 1.0085569620132446,
+    "balance_defect_updated": -3.7418134841704642e-06
+  },
+  {
+    "k": 1.0085569620132446,
+    "k_balance": 1.0084302275025192,
+    "balance_defect": -0.00012567504153396326,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007958541624248028,
+    "production": 3744.01507582692,
+    "absorption": 2753.4598922564983,
+    "leakage": 959.2561427431242,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.011052187532186508,
+        "mean_flux_ratio": 1.007602334022522
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007690151687711477,
+        "mean_flux_ratio": 0.9974004030227661
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00596458138898015,
+        "mean_flux_ratio": 0.9997802972793579
+      },
+      "ROD": {
+        "relative_l2": 0.03893454372882843,
+        "mean_flux_ratio": 0.978868305683136
+      }
+    },
+    "heldout_fixed_source_loss": 0.016270776803139597,
+    "outer": 118,
+    "k_updated": 1.0084935426712036,
+    "balance_defect_updated": -6.278586952035425e-05
+  },
+  {
+    "k": 1.0084935426712036,
+    "k_balance": 1.0080710832965092,
+    "balance_defect": -0.0004190769695652851,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007779358420521021,
+    "production": 3744.3335310120237,
+    "absorption": 2754.9425506480443,
+    "leakage": 959.4121144690415,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010973811149597168,
+        "mean_flux_ratio": 1.0073647499084473
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007510436698794365,
+        "mean_flux_ratio": 0.9974862933158875
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00594707764685154,
+        "mean_flux_ratio": 0.9996647834777832
+      },
+      "ROD": {
+        "relative_l2": 0.03543488681316376,
+        "mean_flux_ratio": 0.9831894636154175
+      }
+    },
+    "heldout_fixed_source_loss": 0.015237029816489667,
+    "outer": 119,
+    "k_updated": 1.0082823038101196,
+    "balance_defect_updated": -0.000209529384495033
+  },
+  {
+    "k": 1.0082823038101196,
+    "k_balance": 1.008452189549505,
+    "balance_defect": 0.00016846186774733247,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00782670360058546,
+    "production": 3744.2388034989876,
+    "absorption": 2753.4322120689258,
+    "leakage": 959.4248200245947,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010770042426884174,
+        "mean_flux_ratio": 1.007288932800293
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007574602495878935,
+        "mean_flux_ratio": 0.9974901676177979
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005761125590652227,
+        "mean_flux_ratio": 0.999895453453064
+      },
+      "ROD": {
+        "relative_l2": 0.0391974151134491,
+        "mean_flux_ratio": 0.9784998297691345
+      }
+    },
+    "heldout_fixed_source_loss": 0.014877197099849582,
+    "outer": 120,
+    "k_updated": 1.0083673000335693,
+    "balance_defect_updated": 8.417802729321355e-05
+  },
+  {
+    "k": 1.0083673000335693,
+    "k_balance": 1.0083305524136115,
+    "balance_defect": -3.6444021129708496e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007731723599135876,
+    "production": 3744.8993682934624,
+    "absorption": 2754.3765942215687,
+    "leakage": 959.5834353832131,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010489297099411488,
+        "mean_flux_ratio": 1.007112979888916
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007502338849008083,
+        "mean_flux_ratio": 0.9975573420524597
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005678344052284956,
+        "mean_flux_ratio": 0.999838650226593
+      },
+      "ROD": {
+        "relative_l2": 0.038537412881851196,
+        "mean_flux_ratio": 0.9801445007324219
+      }
+    },
+    "heldout_fixed_source_loss": 0.016264025412965566,
+    "outer": 121,
+    "k_updated": 1.0083489418029785,
+    "balance_defect_updated": -1.8237461240300235e-05
+  },
+  {
+    "k": 1.0083489418029785,
+    "k_balance": 1.008566886619434,
+    "balance_defect": 0.00021609356736467024,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007767281960695982,
+    "production": 3744.1398249115273,
+    "absorption": 2752.84200354872,
+    "leakage": 959.4946541233617,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010502916760742664,
+        "mean_flux_ratio": 1.0073399543762207
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007503937929868698,
+        "mean_flux_ratio": 0.9974887371063232
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005853863898664713,
+        "mean_flux_ratio": 0.9998804926872253
+      },
+      "ROD": {
+        "relative_l2": 0.04117746651172638,
+        "mean_flux_ratio": 0.9765371680259705
+      }
+    },
+    "heldout_fixed_source_loss": 0.015613815397955477,
+    "outer": 122,
+    "k_updated": 1.008457899093628,
+    "balance_defect_updated": 0.00010806177285016538
+  },
+  {
+    "k": 1.008457899093628,
+    "k_balance": 1.0081413582322902,
+    "balance_defect": -0.0003139846002279454,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007454381324350834,
+    "production": 3745.254663822904,
+    "absorption": 2755.5379583668428,
+    "leakage": 959.4714827595117,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010389663279056549,
+        "mean_flux_ratio": 1.0068578720092773
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0071747456677258015,
+        "mean_flux_ratio": 0.9977019429206848
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00582700502127409,
+        "mean_flux_ratio": 0.999539852142334
+      },
+      "ROD": {
+        "relative_l2": 0.03673413768410683,
+        "mean_flux_ratio": 0.9834377765655518
+      }
+    },
+    "heldout_fixed_source_loss": 0.015399650437757373,
+    "outer": 123,
+    "k_updated": 1.0082995891571045,
+    "balance_defect_updated": -0.00015695311329322337
+  },
+  {
+    "k": 1.0082995891571045,
+    "k_balance": 1.008373494202185,
+    "balance_defect": 7.32913404658095e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007441472262144089,
+    "production": 3745.1780062496678,
+    "absorption": 2754.845073226084,
+    "leakage": 959.23312079945,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010035204701125622,
+        "mean_flux_ratio": 1.0067018270492554
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007191357668489218,
+        "mean_flux_ratio": 0.9977883696556091
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005736609920859337,
+        "mean_flux_ratio": 0.9994791746139526
+      },
+      "ROD": {
+        "relative_l2": 0.038379963487386703,
+        "mean_flux_ratio": 0.9814668893814087
+      }
+    },
+    "heldout_fixed_source_loss": 0.01518670964287594,
+    "outer": 124,
+    "k_updated": 1.0083365440368652,
+    "balance_defect_updated": 3.6643332586683286e-05
+  },
+  {
+    "k": 1.0083365440368652,
+    "k_balance": 1.008509838912022,
+    "balance_defect": 0.00017183260734830236,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007449795491993427,
+    "production": 3745.0493039346866,
+    "absorption": 2754.094285943326,
+    "leakage": 959.354169824678,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.010078120976686478,
+        "mean_flux_ratio": 1.0065838098526
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007227321621030569,
+        "mean_flux_ratio": 0.9978228807449341
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005486724898219109,
+        "mean_flux_ratio": 0.9995717406272888
+      },
+      "ROD": {
+        "relative_l2": 0.03748555853962898,
+        "mean_flux_ratio": 0.9794756770133972
+      }
+    },
+    "heldout_fixed_source_loss": 0.015879458165727556,
+    "outer": 125,
+    "k_updated": 1.0084232091903687,
+    "balance_defect_updated": 8.589873723663377e-05
+  },
+  {
+    "k": 1.0084232091903687,
+    "k_balance": 1.0086295925953102,
+    "balance_defect": 0.00020461763808696836,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007620757911354303,
+    "production": 3744.8455518332585,
+    "absorption": 2753.1375076636896,
+    "leakage": 959.6680448656354,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009997118264436722,
+        "mean_flux_ratio": 1.0066581964492798
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0074039422906935215,
+        "mean_flux_ratio": 0.9977847337722778
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005515547469258308,
+        "mean_flux_ratio": 0.9996940493583679
+      },
+      "ROD": {
+        "relative_l2": 0.041551727801561356,
+        "mean_flux_ratio": 0.9767168164253235
+      }
+    },
+    "heldout_fixed_source_loss": 0.014724633190780878,
+    "outer": 126,
+    "k_updated": 1.0085264444351196,
+    "balance_defect_updated": 0.00010226564930060356
+  },
+  {
+    "k": 1.0085264444351196,
+    "k_balance": 1.0082821106446747,
+    "balance_defect": -0.00024232681296777487,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007329321466386318,
+    "production": 3746.109273418437,
+    "absorption": 2755.7473514937446,
+    "leakage": 959.5910779694664,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009823326021432877,
+        "mean_flux_ratio": 1.0063166618347168
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007120946887880564,
+        "mean_flux_ratio": 0.9978792667388916
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005389757454395294,
+        "mean_flux_ratio": 0.9996573328971863
+      },
+      "ROD": {
+        "relative_l2": 0.03691425174474716,
+        "mean_flux_ratio": 0.9824821352958679
+      }
+    },
+    "heldout_fixed_source_loss": 0.015134668268729001,
+    "outer": 127,
+    "k_updated": 1.00840425491333,
+    "balance_defect_updated": -0.00012114096577331424
+  },
+  {
+    "k": 1.00840425491333,
+    "k_balance": 1.0083506715111383,
+    "balance_defect": -5.31396504267895e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007552557159215212,
+    "production": 3744.9994545843983,
+    "absorption": 2754.185052776697,
+    "leakage": 959.8001315362692,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009815088473260403,
+        "mean_flux_ratio": 1.0064033269882202
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007387659512460232,
+        "mean_flux_ratio": 0.9978128671646118
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005363042000681162,
+        "mean_flux_ratio": 0.9998742938041687
+      },
+      "ROD": {
+        "relative_l2": 0.037954408675432205,
+        "mean_flux_ratio": 0.9797829389572144
+      }
+    },
+    "heldout_fixed_source_loss": 0.015738694462925196,
+    "outer": 128,
+    "k_updated": 1.0083774328231812,
+    "balance_defect_updated": -2.653968782784233e-05
+  },
+  {
+    "k": 1.0083774328231812,
+    "k_balance": 1.0084569108245014,
+    "balance_defect": 7.881149949710748e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007419026456773281,
+    "production": 3745.189387577065,
+    "absorption": 2753.8491254793366,
+    "leakage": 959.9331366849896,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00969389546662569,
+        "mean_flux_ratio": 1.006623387336731
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0072412570007145405,
+        "mean_flux_ratio": 0.9977300763130188
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005220748949795961,
+        "mean_flux_ratio": 0.9999333024024963
+      },
+      "ROD": {
+        "relative_l2": 0.03875894844532013,
+        "mean_flux_ratio": 0.9779354333877563
+      }
+    },
+    "heldout_fixed_source_loss": 0.014430995099246502,
+    "outer": 129,
+    "k_updated": 1.0084171295166016,
+    "balance_defect_updated": 3.944770220010163e-05
+  },
+  {
+    "k": 1.0084171295166016,
+    "k_balance": 1.0085199920495556,
+    "balance_defect": 0.00010199354872981298,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0073957196436822414,
+    "production": 3745.04216392333,
+    "absorption": 2753.464302271801,
+    "leakage": 959.9396891676765,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009652909822762012,
+        "mean_flux_ratio": 1.0064945220947266
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007210173178464174,
+        "mean_flux_ratio": 0.9977812767028809
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005130371544510126,
+        "mean_flux_ratio": 0.9999386072158813
+      },
+      "ROD": {
+        "relative_l2": 0.040186379104852676,
+        "mean_flux_ratio": 0.9771726131439209
+      }
+    },
+    "heldout_fixed_source_loss": 0.014103023335337639,
+    "outer": 130,
+    "k_updated": 1.008468508720398,
+    "balance_defect_updated": 5.104839721914445e-05
+  },
+  {
+    "k": 1.008468508720398,
+    "k_balance": 1.008330039117596,
+    "balance_defect": -0.00013732567456103872,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007165745832026005,
+    "production": 3745.751383306277,
+    "absorption": 2754.278541036799,
+    "leakage": 960.5283555069533,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009587530978024006,
+        "mean_flux_ratio": 1.0063657760620117
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00697254529222846,
+        "mean_flux_ratio": 0.9978485107421875
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004995616152882576,
+        "mean_flux_ratio": 0.9998309016227722
+      },
+      "ROD": {
+        "relative_l2": 0.03754381835460663,
+        "mean_flux_ratio": 0.9782108664512634
+      }
+    },
+    "heldout_fixed_source_loss": 0.01345767080783844,
+    "outer": 131,
+    "k_updated": 1.008399248123169,
+    "balance_defect_updated": -6.863725455752423e-05
+  },
+  {
+    "k": 1.008399248123169,
+    "k_balance": 1.0078936465391992,
+    "balance_defect": -0.0005016418009042359,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0071457247249782085,
+    "production": 3745.5030144575207,
+    "absorption": 2755.4125657123336,
+    "leakage": 960.756325041608,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009506435133516788,
+        "mean_flux_ratio": 1.00630784034729
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006948263384401798,
+        "mean_flux_ratio": 0.9978945255279541
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005060315132141113,
+        "mean_flux_ratio": 0.9996053576469421
+      },
+      "ROD": {
+        "relative_l2": 0.037877731025218964,
+        "mean_flux_ratio": 0.9825988411903381
+      }
+    },
+    "heldout_fixed_source_loss": 0.014654498896561563,
+    "outer": 132,
+    "k_updated": 1.0081464052200317,
+    "balance_defect_updated": -0.0002507791191068698
+  },
+  {
+    "k": 1.0081464052200317,
+    "k_balance": 1.0086247858886863,
+    "balance_defect": 0.0004742900187931885,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007365383207798004,
+    "production": 3744.5351571607907,
+    "absorption": 2752.586527955544,
+    "leakage": 959.9289778591672,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009438720531761646,
+        "mean_flux_ratio": 1.006335973739624
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0072077116928994656,
+        "mean_flux_ratio": 0.9978369474411011
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0050246501341462135,
+        "mean_flux_ratio": 0.9999988675117493
+      },
+      "ROD": {
+        "relative_l2": 0.0398222878575325,
+        "mean_flux_ratio": 0.9755021333694458
+      }
+    },
+    "heldout_fixed_source_loss": 0.013460417976602912,
+    "outer": 133,
+    "k_updated": 1.0083855390548706,
+    "balance_defect_updated": 0.00023720102575597313
+  },
+  {
+    "k": 1.0083855390548706,
+    "k_balance": 1.0086779023042312,
+    "balance_defect": 0.00028984797693364973,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007398723624646664,
+    "production": 3745.04149147982,
+    "absorption": 2752.2461921619106,
+    "leakage": 960.5757928588969,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.009402246214449406,
+        "mean_flux_ratio": 1.0062167644500732
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007239727769047022,
+        "mean_flux_ratio": 0.9978761076927185
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005090016406029463,
+        "mean_flux_ratio": 1.0000791549682617
+      },
+      "ROD": {
+        "relative_l2": 0.04054207354784012,
+        "mean_flux_ratio": 0.9733152985572815
+      }
+    },
+    "heldout_fixed_source_loss": 0.014699656632728875,
+    "outer": 134,
+    "k_updated": 1.0085316896438599,
+    "balance_defect_updated": 0.00014495475715026185
+  },
+  {
+    "k": 1.0085316896438599,
+    "k_balance": 1.0086062212679263,
+    "balance_defect": 7.389566165155772e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00749835604801774,
+    "production": 3745.0592681130106,
+    "absorption": 2752.665671946704,
+    "leakage": 960.4378060440115,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0093153091147542,
+        "mean_flux_ratio": 1.0062459707260132
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007354945410043001,
+        "mean_flux_ratio": 0.9978569746017456
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005234740674495697,
+        "mean_flux_ratio": 1.0000792741775513
+      },
+      "ROD": {
+        "relative_l2": 0.0408906489610672,
+        "mean_flux_ratio": 0.9745407700538635
+      }
+    },
+    "heldout_fixed_source_loss": 0.013176725304219872,
+    "outer": 135,
+    "k_updated": 1.0085690021514893,
+    "balance_defect_updated": 3.690153367319482e-05
+  },
+  {
+    "k": 1.0085690021514893,
+    "k_balance": 1.0087635684222427,
+    "balance_defect": 0.00019287598882826806,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007463438902050257,
+    "production": 3745.2268079368478,
+    "absorption": 2752.06301143688,
+    "leakage": 960.6273802220619,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00914789829403162,
+        "mean_flux_ratio": 1.0061687231063843
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0073125967755913734,
+        "mean_flux_ratio": 0.9978753328323364
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005311756860464811,
+        "mean_flux_ratio": 1.000184178352356
+      },
+      "ROD": {
+        "relative_l2": 0.04189751297235489,
+        "mean_flux_ratio": 0.9722667932510376
+      }
+    },
+    "heldout_fixed_source_loss": 0.013291769777424634,
+    "outer": 136,
+    "k_updated": 1.0086662769317627,
+    "balance_defect_updated": 9.644627693305985e-05
+  },
+  {
+    "k": 1.0086662769317627,
+    "k_balance": 1.0086180978770731,
+    "balance_defect": -4.7767390641740545e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0075478204526007175,
+    "production": 3746.0470117988507,
+    "absorption": 2753.4225587152723,
+    "leakage": 960.6165009481267,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00892871618270874,
+        "mean_flux_ratio": 1.0060431957244873
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007431351579725742,
+        "mean_flux_ratio": 0.9979278445243835
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005237891338765621,
+        "mean_flux_ratio": 1.0000866651535034
+      },
+      "ROD": {
+        "relative_l2": 0.042959488928318024,
+        "mean_flux_ratio": 0.9748082756996155
+      }
+    },
+    "heldout_fixed_source_loss": 0.014480000245384872,
+    "outer": 137,
+    "k_updated": 1.0086421966552734,
+    "balance_defect_updated": -2.3892867132779827e-05
+  },
+  {
+    "k": 1.0086421966552734,
+    "k_balance": 1.0086414392324303,
+    "balance_defect": -7.509336952067618e-07,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007535352371633053,
+    "production": 3745.5935873880585,
+    "absorption": 2752.8451424614354,
+    "leakage": 960.6584294703613,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008868956007063389,
+        "mean_flux_ratio": 1.0060774087905884
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007422790862619877,
+        "mean_flux_ratio": 0.9979145526885986
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005213672760874033,
+        "mean_flux_ratio": 1.0001155138015747
+      },
+      "ROD": {
+        "relative_l2": 0.04305977374315262,
+        "mean_flux_ratio": 0.973930835723877
+      }
+    },
+    "heldout_fixed_source_loss": 0.01321226853178814,
+    "outer": 138,
+    "k_updated": 1.0086418390274048,
+    "balance_defect_updated": -3.963697692288548e-07
+  },
+  {
+    "k": 1.0086418390274048,
+    "k_balance": 1.0084954286126577,
+    "balance_defect": -0.0001451770732846839,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0075258733704686165,
+    "production": 3745.3639846683295,
+    "absorption": 2752.9246861026745,
+    "leakage": 960.8888606980875,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008961967192590237,
+        "mean_flux_ratio": 1.0060707330703735
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007400038186460733,
+        "mean_flux_ratio": 0.9978740811347961
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00537629472091794,
+        "mean_flux_ratio": 1.0002684593200684
+      },
+      "ROD": {
+        "relative_l2": 0.04203484207391739,
+        "mean_flux_ratio": 0.9746688604354858
+      }
+    },
+    "heldout_fixed_source_loss": 0.013948680891189724,
+    "outer": 139,
+    "k_updated": 1.0085686445236206,
+    "balance_defect_updated": -7.25991500660772e-05
+  },
+  {
+    "k": 1.0085686445236206,
+    "k_balance": 1.008223130874882,
+    "balance_defect": -0.00034269561782309803,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007322131190448999,
+    "production": 3746.0531475226608,
+    "absorption": 2754.541462958052,
+    "leakage": 960.9586409445805,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008801553398370743,
+        "mean_flux_ratio": 1.0059577226638794
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007195672485977411,
+        "mean_flux_ratio": 0.997873067855835
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005430060438811779,
+        "mean_flux_ratio": 1.0003352165222168
+      },
+      "ROD": {
+        "relative_l2": 0.03886227309703827,
+        "mean_flux_ratio": 0.9783697128295898
+      }
+    },
+    "heldout_fixed_source_loss": 0.013554385106544942,
+    "outer": 140,
+    "k_updated": 1.0083959102630615,
+    "balance_defect_updated": -0.0001713701886900676
+  },
+  {
+    "k": 1.0083959102630615,
+    "k_balance": 1.0080282352003367,
+    "balance_defect": -0.0003647467897085374,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0072569758631289005,
+    "production": 3746.252370429766,
+    "absorption": 2755.5615353669896,
+    "leakage": 960.8545724469267,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008827717043459415,
+        "mean_flux_ratio": 1.0059312582015991
+      },
+      "FUEL_A": {
+        "relative_l2": 0.007112134248018265,
+        "mean_flux_ratio": 0.9979036450386047
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005614141002297401,
+        "mean_flux_ratio": 1.000169038772583
+      },
+      "ROD": {
+        "relative_l2": 0.03739159181714058,
+        "mean_flux_ratio": 0.9812545776367188
+      }
+    },
+    "heldout_fixed_source_loss": 0.01354370458284393,
+    "outer": 141,
+    "k_updated": 1.0082120895385742,
+    "balance_defect_updated": -0.00018239006787434953
+  },
+  {
+    "k": 1.0082120895385742,
+    "k_balance": 1.007978364034576,
+    "balance_defect": -0.00023187551671514976,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.007177635561674833,
+    "production": 3746.3236011584722,
+    "absorption": 2755.35292168096,
+    "leakage": 961.3177280374343,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008671369403600693,
+        "mean_flux_ratio": 1.0057963132858276
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0070266118273139,
+        "mean_flux_ratio": 0.997960090637207
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00549336476251483,
+        "mean_flux_ratio": 1.0001626014709473
+      },
+      "ROD": {
+        "relative_l2": 0.038905590772628784,
+        "mean_flux_ratio": 0.9805399179458618
+      }
+    },
+    "heldout_fixed_source_loss": 0.01345928612863645,
+    "outer": 142,
+    "k_updated": 1.0080952644348145,
+    "balance_defect_updated": -0.00011597510860306137
+  },
+  {
+    "k": 1.0080952644348145,
+    "k_balance": 1.0081704565397371,
+    "balance_defect": 7.458272996882605e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006847384851425886,
+    "production": 3747.0772969042137,
+    "absorption": 2755.7927623461323,
+    "leakage": 960.9173163889731,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00864742323756218,
+        "mean_flux_ratio": 1.005491018295288
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006667298264801502,
+        "mean_flux_ratio": 0.998106837272644
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005381952039897442,
+        "mean_flux_ratio": 1.000023603439331
+      },
+      "ROD": {
+        "relative_l2": 0.0356663279235363,
+        "mean_flux_ratio": 0.9805428981781006
+      }
+    },
+    "heldout_fixed_source_loss": 0.012355069862678647,
+    "outer": 143,
+    "k_updated": 1.008132815361023,
+    "balance_defect_updated": 3.733612552325738e-05
+  },
+  {
+    "k": 1.008132815361023,
+    "k_balance": 1.0081503475206197,
+    "balance_defect": 1.7390421617041607e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006854280363768339,
+    "production": 3746.7742785908636,
+    "absorption": 2755.874219670733,
+    "leakage": 960.609425656018,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00841552671045065,
+        "mean_flux_ratio": 1.005348801612854
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006695424672216177,
+        "mean_flux_ratio": 0.9981485605239868
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005356684792786837,
+        "mean_flux_ratio": 1.000037670135498
+      },
+      "ROD": {
+        "relative_l2": 0.036293335258960724,
+        "mean_flux_ratio": 0.9816010594367981
+      }
+    },
+    "heldout_fixed_source_loss": 0.01226588652934879,
+    "outer": 144,
+    "k_updated": 1.0081416368484497,
+    "balance_defect_updated": 8.640251120684006e-06
+  },
+  {
+    "k": 1.0081416368484497,
+    "k_balance": 1.0078735335771292,
+    "balance_defect": -0.00026600884177298875,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006505806930363178,
+    "production": 3747.24751261659,
+    "absorption": 2757.3828588772726,
+    "leakage": 960.5910612403806,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008302725851535797,
+        "mean_flux_ratio": 1.0053013563156128
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006303447764366865,
+        "mean_flux_ratio": 0.998184859752655
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005302789621055126,
+        "mean_flux_ratio": 0.9998504519462585
+      },
+      "ROD": {
+        "relative_l2": 0.034363530576229095,
+        "mean_flux_ratio": 0.9854872226715088
+      }
+    },
+    "heldout_fixed_source_loss": 0.012762428319547325,
+    "outer": 145,
+    "k_updated": 1.008007526397705,
+    "balance_defect_updated": -0.00013294606526703667
+  },
+  {
+    "k": 1.008007526397705,
+    "k_balance": 1.0079577789045986,
+    "balance_defect": -4.935473900547474e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00644785026088357,
+    "production": 3747.540917718743,
+    "absorption": 2757.5380077426753,
+    "leakage": 960.4162519996275,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008072225376963615,
+        "mean_flux_ratio": 1.0051336288452148
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006258971523493528,
+        "mean_flux_ratio": 0.9982519745826721
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005204076878726482,
+        "mean_flux_ratio": 0.999829888343811
+      },
+      "ROD": {
+        "relative_l2": 0.03499126806855202,
+        "mean_flux_ratio": 0.9854333400726318
+      }
+    },
+    "heldout_fixed_source_loss": 0.013174131338018924,
+    "outer": 146,
+    "k_updated": 1.007982611656189,
+    "balance_defect_updated": -2.4636698193303275e-05
+  },
+  {
+    "k": 1.007982611656189,
+    "k_balance": 1.0079849179937306,
+    "balance_defect": 2.2880675102452553e-06,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006609342992305756,
+    "production": 3746.480042382643,
+    "absorption": 2756.232109326402,
+    "leakage": 960.5695763967817,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008074543438851833,
+        "mean_flux_ratio": 1.0052508115768433
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006434442475438118,
+        "mean_flux_ratio": 0.9982517957687378
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005287090316414833,
+        "mean_flux_ratio": 0.9997108578681946
+      },
+      "ROD": {
+        "relative_l2": 0.036444906145334244,
+        "mean_flux_ratio": 0.9835246801376343
+      }
+    },
+    "heldout_fixed_source_loss": 0.01214029494440183,
+    "outer": 147,
+    "k_updated": 1.0079838037490845,
+    "balance_defect_updated": 1.105417974267553e-06
+  },
+  {
+    "k": 1.0079838037490845,
+    "k_balance": 1.0078658264122664,
+    "balance_defect": -0.00011705659000078168,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006393228191882372,
+    "production": 3747.561213259802,
+    "absorption": 2757.571986132451,
+    "leakage": 960.7416177726649,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00809184554964304,
+        "mean_flux_ratio": 1.0050737857818604
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006194221321493387,
+        "mean_flux_ratio": 0.9982759356498718
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005150279961526394,
+        "mean_flux_ratio": 0.9998189210891724
+      },
+      "ROD": {
+        "relative_l2": 0.035041507333517075,
+        "mean_flux_ratio": 0.9855279326438904
+      }
+    },
+    "heldout_fixed_source_loss": 0.012396939215250313,
+    "outer": 148,
+    "k_updated": 1.0079247951507568,
+    "balance_defect_updated": -5.8508520623501425e-05
+  },
+  {
+    "k": 1.0079247951507568,
+    "k_balance": 1.0083870310806176,
+    "balance_defect": 0.0004583913870504543,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006736461538821459,
+    "production": 3746.031089717353,
+    "absorption": 2754.0378178625538,
+    "leakage": 960.8365054446338,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008091024123132229,
+        "mean_flux_ratio": 1.005256175994873
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006559447385370731,
+        "mean_flux_ratio": 0.9981832504272461
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005090521648526192,
+        "mean_flux_ratio": 1.0001548528671265
+      },
+      "ROD": {
+        "relative_l2": 0.04077709838747978,
+        "mean_flux_ratio": 0.9773435592651367
+      }
+    },
+    "heldout_fixed_source_loss": 0.0121589825139381,
+    "outer": 149,
+    "k_updated": 1.0081559419631958,
+    "balance_defect_updated": 0.0002291670859492223
+  },
+  {
+    "k": 1.0081559419631958,
+    "k_balance": 1.0082811008899417,
+    "balance_defect": 0.00012413098553110913,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006424041464924812,
+    "production": 3747.2765150957157,
+    "absorption": 2755.9043897167726,
+    "leakage": 960.5954155342112,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.008039627224206924,
+        "mean_flux_ratio": 1.0050464868545532
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006218250375241041,
+        "mean_flux_ratio": 0.9982812404632568
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005202967207878828,
+        "mean_flux_ratio": 0.9999738335609436
+      },
+      "ROD": {
+        "relative_l2": 0.03641541302204132,
+        "mean_flux_ratio": 0.9807892441749573
+      }
+    },
+    "heldout_fixed_source_loss": 0.011672760418150574,
+    "outer": 150,
+    "k_updated": 1.00821852684021,
+    "balance_defect_updated": 6.206012358711543e-05
+  },
+  {
+    "k": 1.00821852684021,
+    "k_balance": 1.0082822590336855,
+    "balance_defect": 6.320868279135885e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006264372728765011,
+    "production": 3747.1303338827074,
+    "absorption": 2755.6952140767653,
+    "leakage": 960.6553418418434,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007838877849280834,
+        "mean_flux_ratio": 1.0049655437469482
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0060560558922588825,
+        "mean_flux_ratio": 0.9983044862747192
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00517710717394948,
+        "mean_flux_ratio": 1.0000091791152954
+      },
+      "ROD": {
+        "relative_l2": 0.03531200811266899,
+        "mean_flux_ratio": 0.9804674983024597
+      }
+    },
+    "heldout_fixed_source_loss": 0.012074912840034813,
+    "outer": 151,
+    "k_updated": 1.00825035572052,
+    "balance_defect_updated": 3.164125211929658e-05
+  },
+  {
+    "k": 1.00825035572052,
+    "k_balance": 1.0082183545392667,
+    "balance_defect": -3.174032798490417e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006250699982047081,
+    "production": 3747.2637876607073,
+    "absorption": 2756.0863256062676,
+    "leakage": 960.6321518837833,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00778095843270421,
+        "mean_flux_ratio": 1.0049498081207275
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00602562353014946,
+        "mean_flux_ratio": 0.9983579516410828
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005248459056019783,
+        "mean_flux_ratio": 0.9997895956039429
+      },
+      "ROD": {
+        "relative_l2": 0.03647124394774437,
+        "mean_flux_ratio": 0.9814121723175049
+      }
+    },
+    "heldout_fixed_source_loss": 0.011864828818943352,
+    "outer": 152,
+    "k_updated": 1.0082343816757202,
+    "balance_defect_updated": -1.589649343447519e-05
+  },
+  {
+    "k": 1.0082343816757202,
+    "k_balance": 1.0083144050584527,
+    "balance_defect": 7.936352226155096e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006350663490593433,
+    "production": 3746.604233496524,
+    "absorption": 2754.93759080543,
+    "leakage": 960.772722069978,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007909251376986504,
+        "mean_flux_ratio": 1.0047986507415771
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006125491112470627,
+        "mean_flux_ratio": 0.9984102249145508
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005144653841853142,
+        "mean_flux_ratio": 0.9998630285263062
+      },
+      "ROD": {
+        "relative_l2": 0.03831874579191208,
+        "mean_flux_ratio": 0.9793328046798706
+      }
+    },
+    "heldout_fixed_source_loss": 0.01189796783728525,
+    "outer": 153,
+    "k_updated": 1.0082744359970093,
+    "balance_defect_updated": 3.9639482727782394e-05
+  },
+  {
+    "k": 1.0082744359970093,
+    "k_balance": 1.0084019139036704,
+    "balance_defect": 0.00012641577222675376,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006235193461179733,
+    "production": 3747.291622015234,
+    "absorption": 2755.919849972005,
+    "leakage": 960.1496758274093,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007733299862593412,
+        "mean_flux_ratio": 1.0047852993011475
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006033944897353649,
+        "mean_flux_ratio": 0.9984139204025269
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005045144818723202,
+        "mean_flux_ratio": 0.9998190999031067
+      },
+      "ROD": {
+        "relative_l2": 0.03619050979614258,
+        "mean_flux_ratio": 0.981019139289856
+      }
+    },
+    "heldout_fixed_source_loss": 0.010632284684106708,
+    "outer": 154,
+    "k_updated": 1.008338212966919,
+    "balance_defect_updated": 6.317018628498872e-05
+  },
+  {
+    "k": 1.008338212966919,
+    "k_balance": 1.0080417219739808,
+    "balance_defect": -0.0002941257157069655,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006117055658251047,
+    "production": 3747.8439185633247,
+    "absorption": 2757.0848391170603,
+    "leakage": 960.860397538593,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007415729109197855,
+        "mean_flux_ratio": 1.0047377347946167
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00592441949993372,
+        "mean_flux_ratio": 0.9984457492828369
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005127970594912767,
+        "mean_flux_ratio": 0.9996917247772217
+      },
+      "ROD": {
+        "relative_l2": 0.035076458007097244,
+        "mean_flux_ratio": 0.983454167842865
+      }
+    },
+    "heldout_fixed_source_loss": 0.011168444936629385,
+    "outer": 155,
+    "k_updated": 1.0081899166107178,
+    "balance_defect_updated": -0.00014701240385850411
+  },
+  {
+    "k": 1.0081899166107178,
+    "k_balance": 1.00827560647693,
+    "balance_defect": 8.498655096075131e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006177483592182398,
+    "production": 3747.123431746478,
+    "absorption": 2755.530434628106,
+    "leakage": 960.8377961173578,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007364042568951845,
+        "mean_flux_ratio": 1.0047426223754883
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006004694849252701,
+        "mean_flux_ratio": 0.9983657002449036
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004921543411910534,
+        "mean_flux_ratio": 1.000109314918518
+      },
+      "ROD": {
+        "relative_l2": 0.036784134805202484,
+        "mean_flux_ratio": 0.9799291491508484
+      }
+    },
+    "heldout_fixed_source_loss": 0.010610230674501508,
+    "outer": 156,
+    "k_updated": 1.0082327127456665,
+    "balance_defect_updated": 4.25416731179018e-05
+  },
+  {
+    "k": 1.0082327127456665,
+    "k_balance": 1.0085379684434244,
+    "balance_defect": 0.0003026714980587588,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006410503759980202,
+    "production": 3746.688206607025,
+    "absorption": 2754.3614207660657,
+    "leakage": 960.6084899747831,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0074937595054507256,
+        "mean_flux_ratio": 1.0048680305480957
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006250953767448664,
+        "mean_flux_ratio": 0.9983137845993042
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005091946106404066,
+        "mean_flux_ratio": 1.000217080116272
+      },
+      "ROD": {
+        "relative_l2": 0.037804242223501205,
+        "mean_flux_ratio": 0.9769871830940247
+      }
+    },
+    "heldout_fixed_source_loss": 0.011603202321566641,
+    "outer": 157,
+    "k_updated": 1.0083853006362915,
+    "balance_defect_updated": 0.0001513753690091102
+  },
+  {
+    "k": 1.0083853006362915,
+    "k_balance": 1.0085973492624278,
+    "balance_defect": 0.00021024110988528122,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006716532167047262,
+    "production": 3747.038733149288,
+    "absorption": 2754.6373273123518,
+    "leakage": 960.4614044951842,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007567281369119883,
+        "mean_flux_ratio": 1.0048513412475586
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006572909653186798,
+        "mean_flux_ratio": 0.9983031749725342
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005170671734958887,
+        "mean_flux_ratio": 1.0002835988998413
+      },
+      "ROD": {
+        "relative_l2": 0.04119778051972389,
+        "mean_flux_ratio": 0.9770339727401733
+      }
+    },
+    "heldout_fixed_source_loss": 0.011248100316151977,
+    "outer": 158,
+    "k_updated": 1.0084912776947021,
+    "balance_defect_updated": 0.00010516740679844538
+  },
+  {
+    "k": 1.0084912776947021,
+    "k_balance": 1.008287950311004,
+    "balance_defect": -0.00020165606822475693,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006397143471986055,
+    "production": 3747.674659528415,
+    "absorption": 2756.2375248078097,
+    "leakage": 960.6319055691512,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007515483070164919,
+        "mean_flux_ratio": 1.0045911073684692
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006254034582525492,
+        "mean_flux_ratio": 0.9983844757080078
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004915281198918819,
+        "mean_flux_ratio": 1.0002293586730957
+      },
+      "ROD": {
+        "relative_l2": 0.037294115871191025,
+        "mean_flux_ratio": 0.9810291528701782
+      }
+    },
+    "heldout_fixed_source_loss": 0.011573649186175317,
+    "outer": 159,
+    "k_updated": 1.0083895921707153,
+    "balance_defect_updated": -0.00010080638143095122
+  },
+  {
+    "k": 1.0083895921707153,
+    "k_balance": 1.008371500959245,
+    "balance_defect": -1.7941018218918066e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006280910223722458,
+    "production": 3747.7084873440303,
+    "absorption": 2756.2712503546563,
+    "leakage": 960.3237583092185,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007445299532264471,
+        "mean_flux_ratio": 1.0045533180236816
+      },
+      "FUEL_A": {
+        "relative_l2": 0.006121092475950718,
+        "mean_flux_ratio": 0.9983988404273987
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004899744875729084,
+        "mean_flux_ratio": 1.0002248287200928
+      },
+      "ROD": {
+        "relative_l2": 0.037194717675447464,
+        "mean_flux_ratio": 0.9811202883720398
+      }
+    },
+    "heldout_fixed_source_loss": 0.012652994482778013,
+    "outer": 160,
+    "k_updated": 1.0083805322647095,
+    "balance_defect_updated": -8.956327559594968e-06
+  },
+  {
+    "k": 1.0083805322647095,
+    "k_balance": 1.0083855607954626,
+    "balance_defect": 4.986714356719869e-06,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006145535968244076,
+    "production": 3747.5794282120796,
+    "absorption": 2755.989554417042,
+    "leakage": 960.4256481725412,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007381248287856579,
+        "mean_flux_ratio": 1.0045101642608643
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005969620309770107,
+        "mean_flux_ratio": 0.9984477162361145
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0049886745400726795,
+        "mean_flux_ratio": 1.0001088380813599
+      },
+      "ROD": {
+        "relative_l2": 0.03568534180521965,
+        "mean_flux_ratio": 0.9804927706718445
+      }
+    },
+    "heldout_fixed_source_loss": 0.011713859450537711,
+    "outer": 161,
+    "k_updated": 1.00838303565979,
+    "balance_defect_updated": 2.504137078807034e-06
+  },
+  {
+    "k": 1.00838303565979,
+    "k_balance": 1.008412374892143,
+    "balance_defect": 2.9094478690838432e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.006015397142618895,
+    "production": 3748.0745015479765,
+    "absorption": 2756.234539753326,
+    "leakage": 960.5727851754866,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007286462001502514,
+        "mean_flux_ratio": 1.004331111907959
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005813918076455593,
+        "mean_flux_ratio": 0.9984957575798035
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004916137084364891,
+        "mean_flux_ratio": 1.0001879930496216
+      },
+      "ROD": {
+        "relative_l2": 0.036721423268318176,
+        "mean_flux_ratio": 0.9802749752998352
+      }
+    },
+    "heldout_fixed_source_loss": 0.0101705685374327,
+    "outer": 162,
+    "k_updated": 1.0083976984024048,
+    "balance_defect_updated": 1.4554055566606827e-05
+  },
+  {
+    "k": 1.0083976984024048,
+    "k_balance": 1.0082986626453683,
+    "balance_defect": -9.822065693972216e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0060738916508853436,
+    "production": 3748.349808390012,
+    "absorption": 2756.987403509306,
+    "leakage": 960.512130364771,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007251417264342308,
+        "mean_flux_ratio": 1.0043271780014038
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005874911323189735,
+        "mean_flux_ratio": 0.9985175132751465
+      },
+      "FUEL_B": {
+        "relative_l2": 0.005029019899666309,
+        "mean_flux_ratio": 1.0000526905059814
+      },
+      "ROD": {
+        "relative_l2": 0.03706006705760956,
+        "mean_flux_ratio": 0.9820946455001831
+      }
+    },
+    "heldout_fixed_source_loss": 0.01096367317950353,
+    "outer": 163,
+    "k_updated": 1.0083482265472412,
+    "balance_defect_updated": -4.9155973035786005e-05
+  },
+  {
+    "k": 1.0083482265472412,
+    "k_balance": 1.0081965809097246,
+    "balance_defect": -0.00015041276710124455,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005849780514836311,
+    "production": 3748.282937528221,
+    "absorption": 2757.6892487876503,
+    "leakage": 960.1203614631979,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007292032241821289,
+        "mean_flux_ratio": 1.0042104721069336
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005650637671351433,
+        "mean_flux_ratio": 0.998503565788269
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004736141301691532,
+        "mean_flux_ratio": 1.00021231174469
+      },
+      "ROD": {
+        "relative_l2": 0.03452524542808533,
+        "mean_flux_ratio": 0.9846479892730713
+      }
+    },
+    "heldout_fixed_source_loss": 0.010989829781465232,
+    "outer": 164,
+    "k_updated": 1.008272409439087,
+    "balance_defect_updated": -7.521204772764634e-05
+  },
+  {
+    "k": 1.008272409439087,
+    "k_balance": 1.008355710511057,
+    "balance_defect": 8.261080003981881e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005739429499953985,
+    "production": 3748.042757339627,
+    "absorption": 2756.551499001567,
+    "leakage": 960.4332101344935,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007145216688513756,
+        "mean_flux_ratio": 1.0041255950927734
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005535087548196316,
+        "mean_flux_ratio": 0.9985501170158386
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004520885646343231,
+        "mean_flux_ratio": 1.0002387762069702
+      },
+      "ROD": {
+        "relative_l2": 0.035762861371040344,
+        "mean_flux_ratio": 0.9815201163291931
+      }
+    },
+    "heldout_fixed_source_loss": 0.010420048667583615,
+    "outer": 165,
+    "k_updated": 1.0083140134811401,
+    "balance_defect_updated": 4.135150868112003e-05
+  },
+  {
+    "k": 1.0083140134811401,
+    "k_balance": 1.008415147006024,
+    "balance_defect": 0.00010028957338076874,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005793143529444933,
+    "production": 3747.9797855688203,
+    "absorption": 2756.031278655238,
+    "leakage": 960.6719032600081,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.007056118454784155,
+        "mean_flux_ratio": 1.0041868686676025
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0055884369648993015,
+        "mean_flux_ratio": 0.9985038638114929
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004501849878579378,
+        "mean_flux_ratio": 1.0003820657730103
+      },
+      "ROD": {
+        "relative_l2": 0.037749674171209335,
+        "mean_flux_ratio": 0.9798657298088074
+      }
+    },
+    "heldout_fixed_source_loss": 0.009999507572501898,
+    "outer": 166,
+    "k_updated": 1.0083645582199097,
+    "balance_defect_updated": 5.0166626576975126e-05
+  },
+  {
+    "k": 1.0083645582199097,
+    "k_balance": 1.007896081118614,
+    "balance_defect": -0.00046480694793038356,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005808176938444376,
+    "production": 3748.799103970624,
+    "absorption": 2758.8153369041606,
+    "leakage": 960.6148446379858,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0070326440036296844,
+        "mean_flux_ratio": 1.004026174545288
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005632484797388315,
+        "mean_flux_ratio": 0.9985870718955994
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004491067491471767,
+        "mean_flux_ratio": 1.0000749826431274
+      },
+      "ROD": {
+        "relative_l2": 0.035895317792892456,
+        "mean_flux_ratio": 0.987263023853302
+      }
+    },
+    "heldout_fixed_source_loss": 0.012071700533851981,
+    "outer": 167,
+    "k_updated": 1.0081303119659424,
+    "balance_defect_updated": -0.00023239583099532446
+  },
+  {
+    "k": 1.0081303119659424,
+    "k_balance": 1.0081776410418912,
+    "balance_defect": 4.69451751577534e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0056548467837274075,
+    "production": 3747.821955711944,
+    "absorption": 2756.7129300515867,
+    "leakage": 960.7092812154618,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0068776593543589115,
+        "mean_flux_ratio": 1.0039561986923218
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00546620599925518,
+        "mean_flux_ratio": 0.9986470341682434
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004335575271397829,
+        "mean_flux_ratio": 1.0000624656677246
+      },
+      "ROD": {
+        "relative_l2": 0.03644896671175957,
+        "mean_flux_ratio": 0.982766330242157
+      }
+    },
+    "heldout_fixed_source_loss": 0.009728537144837901,
+    "outer": 168,
+    "k_updated": 1.008154034614563,
+    "balance_defect_updated": 2.341494828617119e-05
+  },
+  {
+    "k": 1.008154034614563,
+    "k_balance": 1.0086064603624945,
+    "balance_defect": 0.00044856518940880055,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005723085254430771,
+    "production": 3748.236730812323,
+    "absorption": 2756.0093029210566,
+    "leakage": 960.2436442048244,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0068322946317493916,
+        "mean_flux_ratio": 1.0040336847305298
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005519682541489601,
+        "mean_flux_ratio": 0.99861741065979
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004394005052745342,
+        "mean_flux_ratio": 1.0001646280288696
+      },
+      "ROD": {
+        "relative_l2": 0.038865040987730026,
+        "mean_flux_ratio": 0.9793517589569092
+      }
+    },
+    "heldout_fixed_source_loss": 0.010922290326561779,
+    "outer": 169,
+    "k_updated": 1.0083802938461304,
+    "balance_defect_updated": 0.00022423663267312488
+  },
+  {
+    "k": 1.0083802938461304,
+    "k_balance": 1.0086300151352503,
+    "balance_defect": 0.0002475846300157078,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0058127157390117645,
+    "production": 3747.731499151807,
+    "absorption": 2755.0282152377813,
+    "leakage": 960.6370365535425,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006753256544470787,
+        "mean_flux_ratio": 1.0042295455932617
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0056466455571353436,
+        "mean_flux_ratio": 0.9985421299934387
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004275620449334383,
+        "mean_flux_ratio": 1.0002444982528687
+      },
+      "ROD": {
+        "relative_l2": 0.0389893501996994,
+        "mean_flux_ratio": 0.9769871830940247
+      }
+    },
+    "heldout_fixed_source_loss": 0.01027446991065517,
+    "outer": 170,
+    "k_updated": 1.00850510597229,
+    "balance_defect_updated": 0.00012384041827617764
+  },
+  {
+    "k": 1.00850510597229,
+    "k_balance": 1.0083959477096118,
+    "balance_defect": -0.00010824940632299358,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005641712807118893,
+    "production": 3748.0836065019093,
+    "absorption": 2756.319969092963,
+    "leakage": 960.5569332934454,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006657455116510391,
+        "mean_flux_ratio": 1.0041499137878418
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005481002852320671,
+        "mean_flux_ratio": 0.9985468983650208
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004183912184089422,
+        "mean_flux_ratio": 1.0002444982528687
+      },
+      "ROD": {
+        "relative_l2": 0.036773864179849625,
+        "mean_flux_ratio": 0.9804797768592834
+      }
+    },
+    "heldout_fixed_source_loss": 0.01024645083816722,
+    "outer": 171,
+    "k_updated": 1.0084505081176758,
+    "balance_defect_updated": -5.410613577727652e-05
+  },
+  {
+    "k": 1.0084505081176758,
+    "k_balance": 1.0085164899568377,
+    "balance_defect": 6.542465078071414e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0055448985658586025,
+    "production": 3747.9757499493767,
+    "absorption": 2755.895807960825,
+    "leakage": 960.4298914928166,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006727803032845259,
+        "mean_flux_ratio": 1.0041447877883911
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005351693369448185,
+        "mean_flux_ratio": 0.9985340237617493
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004249836318194866,
+        "mean_flux_ratio": 1.000335693359375
+      },
+      "ROD": {
+        "relative_l2": 0.03655145317316055,
+        "mean_flux_ratio": 0.9793898463249207
+      }
+    },
+    "heldout_fixed_source_loss": 0.009063535719178617,
+    "outer": 172,
+    "k_updated": 1.0084835290908813,
+    "balance_defect_updated": 3.268252555577167e-05
+  },
+  {
+    "k": 1.0084835290908813,
+    "k_balance": 1.0085096355473613,
+    "balance_defect": 2.588617456863184e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005463968496769667,
+    "production": 3748.432126134628,
+    "absorption": 2756.6949153384803,
+    "leakage": 960.1085677538688,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006495489273220301,
+        "mean_flux_ratio": 1.0040366649627686
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005284508224576712,
+        "mean_flux_ratio": 0.9985931515693665
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004197427537292242,
+        "mean_flux_ratio": 1.0002127885818481
+      },
+      "ROD": {
+        "relative_l2": 0.03613653779029846,
+        "mean_flux_ratio": 0.9809731841087341
+      }
+    },
+    "heldout_fixed_source_loss": 0.008995364012662321,
+    "outer": 173,
+    "k_updated": 1.0084965229034424,
+    "balance_defect_updated": 1.3002001623685366e-05
+  },
+  {
+    "k": 1.0084965229034424,
+    "k_balance": 1.008083389023365,
+    "balance_defect": -0.0004098211364017775,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005467409733682871,
+    "production": 3748.812540457266,
+    "absorption": 2758.030379807901,
+    "leakage": 960.7220381732438,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006438165903091431,
+        "mean_flux_ratio": 1.0039758682250977
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005311243701726198,
+        "mean_flux_ratio": 0.9986088275909424
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0041175587102770805,
+        "mean_flux_ratio": 1.0001389980316162
+      },
+      "ROD": {
+        "relative_l2": 0.03533271700143814,
+        "mean_flux_ratio": 0.984521210193634
+      }
+    },
+    "heldout_fixed_source_loss": 0.009219985164236277,
+    "outer": 174,
+    "k_updated": 1.0082899332046509,
+    "balance_defect_updated": -0.00020488799194096075
+  },
+  {
+    "k": 1.0082899332046509,
+    "k_balance": 1.0081965210825716,
+    "balance_defect": -9.265269233311394e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005204095505177975,
+    "production": 3748.8158888754447,
+    "absorption": 2757.9321141983824,
+    "leakage": 960.4063351845582,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006329359021037817,
+        "mean_flux_ratio": 1.0039644241333008
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0050193616189062595,
+        "mean_flux_ratio": 0.9986429214477539
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004101748112589121,
+        "mean_flux_ratio": 1.0000295639038086
+      },
+      "ROD": {
+        "relative_l2": 0.03362658992409706,
+        "mean_flux_ratio": 0.9841349720954895
+      }
+    },
+    "heldout_fixed_source_loss": 0.009470911580137908,
+    "outer": 175,
+    "k_updated": 1.008243203163147,
+    "balance_defect_updated": -4.6302560660738123e-05
+  },
+  {
+    "k": 1.008243203163147,
+    "k_balance": 1.0085428095661213,
+    "balance_defect": 0.00029706860247537416,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005468123126775026,
+    "production": 3747.8689107837386,
+    "absorption": 2755.905402258051,
+    "leakage": 960.2173792786942,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006482596043497324,
+        "mean_flux_ratio": 1.0039803981781006
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005274386145174503,
+        "mean_flux_ratio": 0.9986443519592285
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004204457625746727,
+        "mean_flux_ratio": 1.0001224279403687
+      },
+      "ROD": {
+        "relative_l2": 0.037388887256383896,
+        "mean_flux_ratio": 0.9797989130020142
+      }
+    },
+    "heldout_fixed_source_loss": 0.009744447888806462,
+    "outer": 176,
+    "k_updated": 1.0083930492401123,
+    "balance_defect_updated": 0.00014849178893394654
+  },
+  {
+    "k": 1.0083930492401123,
+    "k_balance": 1.0080824938341502,
+    "balance_defect": -0.00030806546871076155,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00536320311948657,
+    "production": 3749.1838665597966,
+    "absorption": 2758.8957316967594,
+    "leakage": 960.2283375052724,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006215346045792103,
+        "mean_flux_ratio": 1.0037604570388794
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005204258486628532,
+        "mean_flux_ratio": 0.998741090297699
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004055200144648552,
+        "mean_flux_ratio": 0.9998634457588196
+      },
+      "ROD": {
+        "relative_l2": 0.03578922525048256,
+        "mean_flux_ratio": 0.9866768717765808
+      }
+    },
+    "heldout_fixed_source_loss": 0.009472276171436533,
+    "outer": 177,
+    "k_updated": 1.0082377195358276,
+    "balance_defect_updated": -0.00015398114998221857
+  },
+  {
+    "k": 1.0082377195358276,
+    "k_balance": 1.0081831377132948,
+    "balance_defect": -5.413879729894284e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005084068514406681,
+    "production": 3749.4768281089146,
+    "absorption": 2759.065175718338,
+    "leakage": 959.9782082181066,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006126961205154657,
+        "mean_flux_ratio": 1.0034031867980957
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004892158787697554,
+        "mean_flux_ratio": 0.9988855123519897
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004073695745319128,
+        "mean_flux_ratio": 0.9998030066490173
+      },
+      "ROD": {
+        "relative_l2": 0.033731039613485336,
+        "mean_flux_ratio": 0.987000584602356
+      }
+    },
+    "heldout_fixed_source_loss": 0.010299971792846918,
+    "outer": 178,
+    "k_updated": 1.0082104206085205,
+    "balance_defect_updated": -2.7061447672727112e-05
+  },
+  {
+    "k": 1.0082104206085205,
+    "k_balance": 1.0082151442363179,
+    "balance_defect": 4.685138707067654e-06,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0049660177901387215,
+    "production": 3749.4111890853337,
+    "absorption": 2759.4827551185203,
+    "leakage": 959.3774608975374,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006055629346519709,
+        "mean_flux_ratio": 1.0033423900604248
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004769477527588606,
+        "mean_flux_ratio": 0.998905599117279
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004056510049849749,
+        "mean_flux_ratio": 0.9997667074203491
+      },
+      "ROD": {
+        "relative_l2": 0.03251881152391434,
+        "mean_flux_ratio": 0.988598644733429
+      }
+    },
+    "heldout_fixed_source_loss": 0.00972753978567198,
+    "outer": 179,
+    "k_updated": 1.0082128047943115,
+    "balance_defect_updated": 2.3203797520077174e-06
+  },
+  {
+    "k": 1.0082128047943115,
+    "k_balance": 1.0085312421168093,
+    "balance_defect": 0.0003157436370829075,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005014362744987011,
+    "production": 3748.7049427857655,
+    "absorption": 2757.0063757939515,
+    "leakage": 959.9879881263944,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005996605381369591,
+        "mean_flux_ratio": 1.0035176277160645
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004791761748492718,
+        "mean_flux_ratio": 0.9988701939582825
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004019029904156923,
+        "mean_flux_ratio": 0.999836266040802
+      },
+      "ROD": {
+        "relative_l2": 0.03614487871527672,
+        "mean_flux_ratio": 0.9819755554199219
+      }
+    },
+    "heldout_fixed_source_loss": 0.009373230073833838,
+    "outer": 180,
+    "k_updated": 1.0083720684051514,
+    "balance_defect_updated": 0.00015782724918256275
+  },
+  {
+    "k": 1.0083720684051514,
+    "k_balance": 1.0084804937403844,
+    "balance_defect": 0.00010751356710013038,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005128807388246059,
+    "production": 3748.8638856885023,
+    "absorption": 2757.3587545490336,
+    "leakage": 959.980260888167,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006199351511895657,
+        "mean_flux_ratio": 1.0035524368286133
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00490045640617609,
+        "mean_flux_ratio": 0.9988500475883484
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004234661813825369,
+        "mean_flux_ratio": 0.9998469352722168
+      },
+      "ROD": {
+        "relative_l2": 0.035651542246341705,
+        "mean_flux_ratio": 0.9826549291610718
+      }
+    },
+    "heldout_fixed_source_loss": 0.008702232094947249,
+    "outer": 181,
+    "k_updated": 1.008426308631897,
+    "balance_defect_updated": 5.372945617065916e-05
+  },
+  {
+    "k": 1.008426308631897,
+    "k_balance": 1.0087573670353005,
+    "balance_defect": 0.0003281843723992287,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005103277042508125,
+    "production": 3748.6103197247653,
+    "absorption": 2756.4195646412677,
+    "leakage": 959.6477893368135,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006191411055624485,
+        "mean_flux_ratio": 1.0036181211471558
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004876402672380209,
+        "mean_flux_ratio": 0.9988110065460205
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004133468493819237,
+        "mean_flux_ratio": 0.9999819397926331
+      },
+      "ROD": {
+        "relative_l2": 0.035854242742061615,
+        "mean_flux_ratio": 0.9800314903259277
+      }
+    },
+    "heldout_fixed_source_loss": 0.010224679455859587,
+    "outer": 182,
+    "k_updated": 1.008591890335083,
+    "balance_defect_updated": 0.00016404014049864468
+  },
+  {
+    "k": 1.008591890335083,
+    "k_balance": 1.0086913746067356,
+    "balance_defect": 9.862706686808166e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005272251088172197,
+    "production": 3748.214968936298,
+    "absorption": 2756.0140759574015,
+    "leakage": 959.9044530353113,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0061909714713692665,
+        "mean_flux_ratio": 1.0037016868591309
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005039321258664131,
+        "mean_flux_ratio": 0.9987350106239319
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00416290108114481,
+        "mean_flux_ratio": 1.0001757144927979
+      },
+      "ROD": {
+        "relative_l2": 0.039151761680841446,
+        "mean_flux_ratio": 0.9796395897865295
+      }
+    },
+    "heldout_fixed_source_loss": 0.009768169693415985,
+    "outer": 183,
+    "k_updated": 1.0086416006088257,
+    "balance_defect_updated": 4.934512097853894e-05
+  },
+  {
+    "k": 1.0086416006088257,
+    "k_balance": 1.0085517124301535,
+    "balance_defect": -8.912599876079268e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005231063812971115,
+    "production": 3748.396074381631,
+    "absorption": 2756.6941422082723,
+    "leakage": 959.9185293915725,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006236444693058729,
+        "mean_flux_ratio": 1.0037336349487305
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005022132769227028,
+        "mean_flux_ratio": 0.9987280964851379
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004145550075918436,
+        "mean_flux_ratio": 1.000111699104309
+      },
+      "ROD": {
+        "relative_l2": 0.036449164152145386,
+        "mean_flux_ratio": 0.9812268614768982
+      }
+    },
+    "heldout_fixed_source_loss": 0.009649596235249192,
+    "outer": 184,
+    "k_updated": 1.008596658706665,
+    "balance_defect_updated": -4.4565168010324285e-05
+  },
+  {
+    "k": 1.008596658706665,
+    "k_balance": 1.0083061287258148,
+    "balance_defect": -0.0002881366804913838,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005029740277677774,
+    "production": 3748.9148389109696,
+    "absorption": 2758.5208556102643,
+    "leakage": 959.5115277180322,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006006504409015179,
+        "mean_flux_ratio": 1.0036544799804688
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004842618014663458,
+        "mean_flux_ratio": 0.9987470507621765
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0040983036160469055,
+        "mean_flux_ratio": 1.0000144243240356
+      },
+      "ROD": {
+        "relative_l2": 0.03307275474071503,
+        "mean_flux_ratio": 0.9860883355140686
+      }
+    },
+    "heldout_fixed_source_loss": 0.009617477073334157,
+    "outer": 185,
+    "k_updated": 1.0084513425827026,
+    "balance_defect_updated": -0.00014401762793148087
+  },
+  {
+    "k": 1.0084513425827026,
+    "k_balance": 1.0086031114925855,
+    "balance_defect": 0.00015047436216851376,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005369334481656551,
+    "production": 3747.996225301168,
+    "absorption": 2755.9013170114226,
+    "leakage": 960.1255151432789,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006156799383461475,
+        "mean_flux_ratio": 1.0037277936935425
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005178231745958328,
+        "mean_flux_ratio": 0.9987318515777588
+      },
+      "FUEL_B": {
+        "relative_l2": 0.00414773216471076,
+        "mean_flux_ratio": 1.000153660774231
+      },
+      "ROD": {
+        "relative_l2": 0.038171183317899704,
+        "mean_flux_ratio": 0.9795083403587341
+      }
+    },
+    "heldout_fixed_source_loss": 0.010754969320259988,
+    "outer": 186,
+    "k_updated": 1.0085272789001465,
+    "balance_defect_updated": 7.518576095488783e-05
+  },
+  {
+    "k": 1.0085272789001465,
+    "k_balance": 1.0086228259773558,
+    "balance_defect": 9.473023487898585e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005273527465760708,
+    "production": 3748.4774649738188,
+    "absorption": 2756.377924803314,
+    "leakage": 960.0533996033529,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006010380573570728,
+        "mean_flux_ratio": 1.0036684274673462
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005097181536257267,
+        "mean_flux_ratio": 0.9987534284591675
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0041731782257556915,
+        "mean_flux_ratio": 1.0001417398452759
+      },
+      "ROD": {
+        "relative_l2": 0.03620322048664093,
+        "mean_flux_ratio": 0.9799519181251526
+      }
+    },
+    "heldout_fixed_source_loss": 0.00820466544246301,
+    "outer": 187,
+    "k_updated": 1.0085750818252563,
+    "balance_defect_updated": 4.7335982162777235e-05
+  },
+  {
+    "k": 1.0085750818252563,
+    "k_balance": 1.0085530155829718,
+    "balance_defect": -2.1879109916268282e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005245263688266277,
+    "production": 3748.4882753442303,
+    "absorption": 2756.921412324085,
+    "leakage": 959.7778760891263,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006032922770828009,
+        "mean_flux_ratio": 1.0036723613739014
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005073982290923595,
+        "mean_flux_ratio": 0.9987373352050781
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0040882606990635395,
+        "mean_flux_ratio": 1.0001500844955444
+      },
+      "ROD": {
+        "relative_l2": 0.03573298826813698,
+        "mean_flux_ratio": 0.9817858934402466
+      }
+    },
+    "heldout_fixed_source_loss": 0.007868055894505233,
+    "outer": 188,
+    "k_updated": 1.0085639953613281,
+    "balance_defect_updated": -1.0886664544740299e-05
+  },
+  {
+    "k": 1.0085639953613281,
+    "k_balance": 1.0085059596881656,
+    "balance_defect": -5.7546187610324494e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005421243142336607,
+    "production": 3748.006711679144,
+    "absorption": 2756.142895171028,
+    "leakage": 960.2523087185384,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006156492047011852,
+        "mean_flux_ratio": 1.0038529634475708
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00523326825350523,
+        "mean_flux_ratio": 0.9986459612846375
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004214518703520298,
+        "mean_flux_ratio": 1.0002965927124023
+      },
+      "ROD": {
+        "relative_l2": 0.03840896859765053,
+        "mean_flux_ratio": 0.980169415473938
+      }
+    },
+    "heldout_fixed_source_loss": 0.009668497805250809,
+    "outer": 189,
+    "k_updated": 1.0085350275039673,
+    "balance_defect_updated": -2.8822651489956996e-05
+  },
+  {
+    "k": 1.0085350275039673,
+    "k_balance": 1.008547932278473,
+    "balance_defect": 1.279540029069628e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0051155430264770985,
+    "production": 3748.386344883982,
+    "absorption": 2756.0990517841365,
+    "leakage": 960.5179030647722,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006119750905781984,
+        "mean_flux_ratio": 1.0037546157836914
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004904828500002623,
+        "mean_flux_ratio": 0.9986919164657593
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004074093885719776,
+        "mean_flux_ratio": 1.0002853870391846
+      },
+      "ROD": {
+        "relative_l2": 0.0358283706009388,
+        "mean_flux_ratio": 0.9791786670684814
+      }
+    },
+    "heldout_fixed_source_loss": 0.008472152694594115,
+    "outer": 190,
+    "k_updated": 1.008541464805603,
+    "balance_defect_updated": 6.412657904464325e-06
+  },
+  {
+    "k": 1.008541464805603,
+    "k_balance": 1.0084488653334116,
+    "balance_defect": -9.18236663996662e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005146486684679985,
+    "production": 3748.4044034233016,
+    "absorption": 2756.779128746259,
+    "leakage": 960.2208424758917,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005990729201585054,
+        "mean_flux_ratio": 1.0036972761154175
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004965494386851788,
+        "mean_flux_ratio": 0.9986848831176758
+      },
+      "FUEL_B": {
+        "relative_l2": 0.003994227387011051,
+        "mean_flux_ratio": 1.0003358125686646
+      },
+      "ROD": {
+        "relative_l2": 0.035652678459882736,
+        "mean_flux_ratio": 0.981378972530365
+      }
+    },
+    "heldout_fixed_source_loss": 0.008390372968278825,
+    "outer": 191,
+    "k_updated": 1.0084952116012573,
+    "balance_defect_updated": -4.595797510309474e-05
+  },
+  {
+    "k": 1.0084952116012573,
+    "k_balance": 1.0083411766643797,
+    "balance_defect": -0.00015276073261965203,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.004997978452593088,
+    "production": 3748.9604650009815,
+    "absorption": 2757.7889424456166,
+    "leakage": 960.1594581172228,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00584039743989706,
+        "mean_flux_ratio": 1.003507137298584
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004824149888008833,
+        "mean_flux_ratio": 0.9988141655921936
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0038733799010515213,
+        "mean_flux_ratio": 1.0000356435775757
+      },
+      "ROD": {
+        "relative_l2": 0.03434734791517258,
+        "mean_flux_ratio": 0.9835340976715088
+      }
+    },
+    "heldout_fixed_source_loss": 0.008222641597967595,
+    "outer": 192,
+    "k_updated": 1.0084182024002075,
+    "balance_defect_updated": -7.638856530944871e-05
+  },
+  {
+    "k": 1.0084182024002075,
+    "k_balance": 1.0086119081098384,
+    "balance_defect": 0.00019205177737179998,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0052948505617678165,
+    "production": 3748.3439221186195,
+    "absorption": 2756.355278819162,
+    "leakage": 959.9838720273723,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.006010812241584063,
+        "mean_flux_ratio": 1.0036696195602417
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005140021443367004,
+        "mean_flux_ratio": 0.9987197518348694
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0038999810349196196,
+        "mean_flux_ratio": 1.0002739429473877
+      },
+      "ROD": {
+        "relative_l2": 0.03679179027676582,
+        "mean_flux_ratio": 0.9800847172737122
+      }
+    },
+    "heldout_fixed_source_loss": 0.008758033713093027,
+    "outer": 193,
+    "k_updated": 1.0085150003433228,
+    "balance_defect_updated": 9.60803315293024e-05
+  },
+  {
+    "k": 1.0085150003433228,
+    "k_balance": 1.008394825928844,
+    "balance_defect": -0.00011917396974749314,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005151904188096523,
+    "production": 3748.280710061069,
+    "absorption": 2756.794816906286,
+    "leakage": 960.2816829740902,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.0060121784918010235,
+        "mean_flux_ratio": 1.0037310123443604
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004977581091225147,
+        "mean_flux_ratio": 0.9986848831176758
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004069883842021227,
+        "mean_flux_ratio": 1.000280737876892
+      },
+      "ROD": {
+        "relative_l2": 0.03453677520155907,
+        "mean_flux_ratio": 0.9815578460693359
+      }
+    },
+    "heldout_fixed_source_loss": 0.00773849172401242,
+    "outer": 194,
+    "k_updated": 1.0084549188613892,
+    "balance_defect_updated": -5.959266251664985e-05
+  },
+  {
+    "k": 1.0084549188613892,
+    "k_balance": 1.0082115816522665,
+    "balance_defect": -0.0002413553003664486,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00522492965683341,
+    "production": 3748.3398693981867,
+    "absorption": 2757.4222578647928,
+    "leakage": 960.3885048873791,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005970023572444916,
+        "mean_flux_ratio": 1.003602385520935
+      },
+      "FUEL_A": {
+        "relative_l2": 0.005066253244876862,
+        "mean_flux_ratio": 0.998691976070404
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004133455455303192,
+        "mean_flux_ratio": 1.0003896951675415
+      },
+      "ROD": {
+        "relative_l2": 0.03450154513120651,
+        "mean_flux_ratio": 0.9834995865821838
+      }
+    },
+    "heldout_fixed_source_loss": 0.009695263666799292,
+    "outer": 195,
+    "k_updated": 1.0083332061767578,
+    "balance_defect_updated": -0.00012063392913219673
+  },
+  {
+    "k": 1.0083332061767578,
+    "k_balance": 1.0083859465001976,
+    "balance_defect": 5.230172398071246e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.005039653740823269,
+    "production": 3748.946282851844,
+    "absorption": 2757.9755625706275,
+    "leakage": 959.7937060941149,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005879432428628206,
+        "mean_flux_ratio": 1.0034531354904175
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004859416279941797,
+        "mean_flux_ratio": 0.9987821578979492
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004187879618257284,
+        "mean_flux_ratio": 1.0002286434173584
+      },
+      "ROD": {
+        "relative_l2": 0.03301296755671501,
+        "mean_flux_ratio": 0.9841182827949524
+      }
+    },
+    "heldout_fixed_source_loss": 0.009373019856866449,
+    "outer": 196,
+    "k_updated": 1.0083595514297485,
+    "balance_defect_updated": 2.6175563573316296e-05
+  },
+  {
+    "k": 1.0083595514297485,
+    "k_balance": 1.008621478020145,
+    "balance_defect": 0.00025968769861089985,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.004976627882570028,
+    "production": 3748.704131063264,
+    "absorption": 2756.9314929938923,
+    "leakage": 959.729526779069,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005822718143463135,
+        "mean_flux_ratio": 1.0033706426620483
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004779622424393892,
+        "mean_flux_ratio": 0.9988209009170532
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004059760365635157,
+        "mean_flux_ratio": 1.0002719163894653
+      },
+      "ROD": {
+        "relative_l2": 0.03453369811177254,
+        "mean_flux_ratio": 0.9813947081565857
+      }
+    },
+    "heldout_fixed_source_loss": 0.008555249136406928,
+    "outer": 197,
+    "k_updated": 1.0084905624389648,
+    "balance_defect_updated": 0.00012979654313638456
+  },
+  {
+    "k": 1.0084905624389648,
+    "k_balance": 1.0083548199859738,
+    "balance_defect": -0.00013461774595671316,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.0051775663159787655,
+    "production": 3749.2736598091487,
+    "absorption": 2758.3752678864444,
+    "leakage": 959.8334276016192,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005769225303083658,
+        "mean_flux_ratio": 1.0034009218215942
+      },
+      "FUEL_A": {
+        "relative_l2": 0.0049844589084386826,
+        "mean_flux_ratio": 0.9988652467727661
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004195951856672764,
+        "mean_flux_ratio": 0.9999459385871887
+      },
+      "ROD": {
+        "relative_l2": 0.03727557137608528,
+        "mean_flux_ratio": 0.9849620461463928
+      }
+    },
+    "heldout_fixed_source_loss": 0.009351951826829463,
+    "outer": 198,
+    "k_updated": 1.0084227323532104,
+    "balance_defect_updated": -6.734967284405258e-05
+  },
+  {
+    "k": 1.0084227323532104,
+    "k_balance": 1.0083353142027698,
+    "balance_defect": -8.669551607412669e-05,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00516920443624258,
+    "production": 3749.7841385179777,
+    "absorption": 2759.079875541327,
+    "leakage": 959.7070058669739,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.00575792184099555,
+        "mean_flux_ratio": 1.0031757354736328
+      },
+      "FUEL_A": {
+        "relative_l2": 0.004985497798770666,
+        "mean_flux_ratio": 0.9989608526229858
+      },
+      "FUEL_B": {
+        "relative_l2": 0.004093702882528305,
+        "mean_flux_ratio": 0.9998572468757629
+      },
+      "ROD": {
+        "relative_l2": 0.037217311561107635,
+        "mean_flux_ratio": 0.9862752556800842
+      }
+    },
+    "heldout_fixed_source_loss": 0.009963964519556612,
+    "outer": 199,
+    "k_updated": 1.0083789825439453,
+    "balance_defect_updated": -4.3307360716671184e-05
+  },
+  {
+    "k": 1.0083789825439453,
+    "k_balance": 1.0087756968022705,
+    "balance_defect": 0.00039326310059094164,
+    "ref_k": 1.011047187236337,
+    "flux_l2": 0.00501254154369235,
+    "production": 3748.8529054444143,
+    "absorption": 2756.954440206717,
+    "leakage": 959.285867056776,
+    "by_material": {
+      "REFL": {
+        "relative_l2": 0.005523859057575464,
+        "mean_flux_ratio": 1.0031402111053467
+      },
+      "FUEL_A": {
+        "relative_l2": 0.00485562440007925,
+        "mean_flux_ratio": 0.9989364147186279
+      },
+      "FUEL_B": {
+        "relative_l2": 0.0037933397106826305,
+        "mean_flux_ratio": 1.000146746635437
+      },
+      "ROD": {
+        "relative_l2": 0.03609691932797432,
+        "mean_flux_ratio": 0.9814735651016235
+      }
+    },
+    "heldout_fixed_source_loss": 0.009040704899234697,
+    "outer": 200,
+    "k_updated": 1.0085773468017578,
+    "balance_defect_updated": 0.00019662448366020158
+  }
+]

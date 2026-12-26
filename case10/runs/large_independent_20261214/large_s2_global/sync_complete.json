@@ -1,0 +1,27 @@
+{
+  "status": "verified",
+  "source": "l20_night",
+  "seed_index": 2,
+  "arm": "global",
+  "remote_dir": "<REMOTE_HOME>/eaai_case10/CASE10/results/six_vacuum/large_independent_20261214/large_s2_global",
+  "retrieved_unix": 1797547232.6009462,
+  "initial_checkpoint_sha256": "6d85b21b2c154b8d3f8c6a6fa3228373cf245941cd546db61e1d2711b87c1624",
+  "final_checkpoint_sha256": "ed1128a525fb6cbac92662a48873c3d77a671b612c12837ccdb248ca142e4b92",
+  "retrieved_files": [
+    "initial_random.pt",
+    "outer_200.pt",
+    "run.json",
+    "completion.json",
+    "history.json",
+    "source_hashes.json",
+    "seed_provenance.json",
+    "training_state.json",
+    "job_finished.json",
+    "run.log",
+    "sampling_regions.json",
+    "night_state.json",
+    "progress.json"
+  ],
+  "intermediate_outer_checkpoints_retrieved": false,
+  "night_segment_json_evidence_retrieved": true
+}

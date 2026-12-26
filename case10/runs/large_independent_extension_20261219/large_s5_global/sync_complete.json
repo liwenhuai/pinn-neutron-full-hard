@@ -1,0 +1,11 @@
+{
+  "status": "local_complete_after_verified_l20_transfer",
+  "local_finalization": true,
+  "migration_checkpoint_sha256_verified": "704c35f7a45f68541a3baa976ad6490e4a02a8a1c74d4444f8edc85ca70f89ad",
+  "initial_checkpoint_sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+  "final_checkpoint_sha256": "30d6eabbb78e42f721f5bfd44a781eb148cb6580ac74e517ab523ed078caf376",
+  "hash_verified": true,
+  "final_checkpoint": "outer_200.pt",
+  "completed_outer": 200,
+  "finalized_unix": 1798079032.1057677
+}

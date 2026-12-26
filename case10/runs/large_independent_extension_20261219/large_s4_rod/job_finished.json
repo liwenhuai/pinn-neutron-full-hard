@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 38292.76821351051
+  },
+  "seed_index": 4,
+  "arm": "rod",
+  "segment_count": 4,
+  "cumulative_active_wall_seconds": 135323.37496566772,
+  "timing_uses_wall_clock_approximation": true,
+  "initial_random_sha256": "857fd67382aaa06c03d19166a1bfdb4b86dd25095ea5ab94377515ad80e1b76a",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "67d3f72ec2df8a1494ffa4dc03203cc624c717bdbf5e4ff49cca2cf2d8230430",
+  "intermediate_outer_checkpoints_retained": false,
+  "segmented_same_trajectory": true,
+  "optimizer_state_restored_on_resume": true,
+  "execution_site": "l20_gpu1_then_local_gpu1_then_local_3x2080ti",
+  "site_migration_note": "L20 GPU1 withdrawn by owner at outer 46; local three-card parallel resume at outer 111",
+  "parallel_equivalence": "recovery_parallel.py: identical seeded global sampling, disjoint shards, SUM gradients",
+  "schedule_timezone": "Asia/Shanghai",
+  "physics_audit": "deferred to local full 120/240/480 reference audit",
+  "manual_local_finalization": true,
+  "finalized_unix": 1798022304.4643688
+}

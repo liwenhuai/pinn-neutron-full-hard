@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 160215.89475274086
+  },
+  "training_wall_seconds": 160302.59582710266,
+  "initial_random_sha256": "9882f1e946b944c0ccb298427fda8c31ef7a70d22bd4243c58ae55e64d2aff4b",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "8890545f7a824c78e2d903e1baf6cb8403c716749ed0387908bf570d3581b47e",
+  "intermediate_outer_checkpoints_retained": false,
+  "physics_audit": "deferred to local full 120/240/480 reference audit"
+}

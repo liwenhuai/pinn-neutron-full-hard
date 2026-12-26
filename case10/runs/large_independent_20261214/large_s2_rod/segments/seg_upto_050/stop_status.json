@@ -1,0 +1,6 @@
+{
+  "status": "interrupted_power_loss",
+  "completed_outer": 50,
+  "checkpoint_verified_loadable": true,
+  "optimizer_state_present": true
+}

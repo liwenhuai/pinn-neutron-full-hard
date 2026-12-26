@@ -1,0 +1,158 @@
+{
+  "deterministic_path": ".\\EAAI_revision\\results\\reference_conservative\\product_s32\\product_s32_mesh80.npz",
+  "openmc_path": ".\\EAAI_revision\\reference_update_20261225\\openmc_case7_calc4_100cube.npz",
+  "openmc_metadata": {
+    "x": {
+      "shape": [
+        100
+      ],
+      "dtype": "float64"
+    },
+    "y": {
+      "shape": [
+        100
+      ],
+      "dtype": "float64"
+    },
+    "z": {
+      "shape": [
+        100
+      ],
+      "dtype": "float64"
+    },
+    "scalar_flux": {
+      "shape": [
+        1000000
+      ],
+      "dtype": "float64"
+    },
+    "scalar_flux_raw": {
+      "shape": [
+        1000000
+      ],
+      "dtype": "float64"
+    },
+    "keff": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "keff_std": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "interfaces_x": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64"
+    },
+    "interfaces_y": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64"
+    },
+    "interfaces_z": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64"
+    },
+    "sigma_t_fuel": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "sigma_s_fuel": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "nu_sigma_f_fuel": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "sigma_t_ref": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "sigma_s_ref": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "x_end": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "y_end": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "z_end": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "leakage_xplus": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "leakage_yplus": {
+      "shape": [],
+      "dtype": "float64"
+    },
+    "leakage_zplus": {
+      "shape": [],
+      "dtype": "float64"
+    }
+  },
+  "openmc_generator": {
+    "path": ".\\EAAI_revision\\case7_training\\openmc_3d.py",
+    "sha256": "13c63d35cc500b58af8b10bcf5f981829421de47c05de9bbf1cf765d9972b3d5",
+    "script_defaults_not_verified_as_run_configuration": {
+      "x_end": 1.0,
+      "y_end": 1.0,
+      "z_end": 1.0,
+      "interfaces_x": [
+        0.5
+      ],
+      "interfaces_y": [
+        0.5
+      ],
+      "interfaces_z": [
+        0.5
+      ],
+      "sigma_t_fuel": 1.0,
+      "sigma_s_fuel": 0.7,
+      "nu_sigma_f_fuel": 0.8,
+      "sigma_t_ref": 0.8,
+      "sigma_s_ref": 0.75,
+      "nu": 1.0,
+      "nx": 20,
+      "ny": 20,
+      "nz": 20,
+      "particles": 100000,
+      "batches": 100,
+      "inactive": 20,
+      "output": "openmc_3d_8region.npz"
+    },
+    "explicit_random_seed_in_script": false,
+    "actual_configuration_evidence": "The archived NPZ verifies material data and a 100-cubed tally mesh, but contains no particles, batches, inactive batches, seed, or OpenMC version."
+  },
+  "orientation": "OpenMC (z,y,x) transposed to deterministic (x,y,z)",
+  "deterministic_k_eff": 0.4834699558770621,
+  "openmc_k_eff": 0.4835466404116936,
+  "openmc_keff_std": 4.045601523553166e-05,
+  "deterministic_minus_openmc_pcm": -15.858766915681546,
+  "deterministic_minus_openmc_in_openmc_std": -1.8955038993595412,
+  "normalized_flux_relative_l2": 0.006059714605714076,
+  "region_flux_relative_l2": {
+    "0": 0.0045925090852709,
+    "1": 0.006711516560847399,
+    "2": 0.006892052718641614,
+    "3": 0.007314598789556589,
+    "4": 0.006897331715137969,
+    "5": 0.007341854749616151,
+    "6": 0.007588208467210293,
+    "7": 0.009513925868052064
+  },
+  "normalization": "Each field has unit arithmetic mean on the common S32 cell-centered grid.",
+  "caveat": "The archived NPZ provides a k-eff standard error but no voxel-wise flux standard errors; spatial flux differences therefore do not include Monte Carlo confidence intervals."
+}

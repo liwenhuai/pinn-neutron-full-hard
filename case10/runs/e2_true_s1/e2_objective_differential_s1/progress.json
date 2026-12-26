@@ -1,0 +1,8 @@
+{
+  "status": "training",
+  "outer": 150,
+  "completed_inner": 50,
+  "completed_updates": 7500,
+  "planned_updates": 7500,
+  "elapsed_training_seconds": 5154.5409824848175
+}

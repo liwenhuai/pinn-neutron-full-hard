@@ -1,0 +1,10 @@
+{
+  "status": "local_complete_no_network_transfer",
+  "local_finalization": true,
+  "initial_checkpoint_sha256": "857fd67382aaa06c03d19166a1bfdb4b86dd25095ea5ab94377515ad80e1b76a",
+  "final_checkpoint_sha256": "67d3f72ec2df8a1494ffa4dc03203cc624c717bdbf5e4ff49cca2cf2d8230430",
+  "hash_verified": true,
+  "final_checkpoint": "outer_200.pt",
+  "completed_outer": 200,
+  "finalized_unix": 1798022304.4643688
+}

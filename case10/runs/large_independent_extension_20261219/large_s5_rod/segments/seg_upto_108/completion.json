@@ -1,0 +1,7 @@
+{
+  "status": "stopped",
+  "completed_outer": 108,
+  "inner_per_outer": 100,
+  "completed_updates": 10800,
+  "elapsed_training_seconds": 84919.95611929893
+}

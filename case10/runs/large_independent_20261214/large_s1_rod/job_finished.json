@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "training_wall_seconds": 113508.0424323082,
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 113405.14722156525
+  }
+}

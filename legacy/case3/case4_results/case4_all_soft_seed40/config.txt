@@ -1,0 +1,45 @@
+adaptive_update_freq: 1000
+bc_left: R
+bc_mode: all_soft
+bc_right: V
+boundary_sample_ratio: 0.1
+delta: 0.02
+fourier_dim: 64
+gpus: [2]
+grad_clip: 5.0
+interface_gaussian_sigma: 0.01
+interface_sample_mode: strip
+interface_sample_ratio: 0.2
+interface_strip_width: None
+interfaces: [0.5, 0.6]
+keff_damping: 0.3
+keff_init: 1.0
+keff_mode: iterative
+lr: 0.0005
+n_angles_sub: 0
+n_bc_per_face: 500
+n_hidden: 256
+n_inner_iters: 2000
+n_interior: 12000
+n_layers: 5
+n_mu_rand: 0
+n_outer_iters: 20
+norm_weight: 1000.0
+nu_sigma_f: [0.8, 0.0, 0.0]
+output: output.npz
+quad_order_eval: 16
+quad_order_phi: 16
+reference: openmc_case4_3region.npz
+save_dir: case9_results
+seed: 40
+sigma_s: [0.7, 0.85, 0.75]
+sigma_t: [1.0, 0.9, 0.8]
+use_checkpoint: False
+x_end: 1.0
+
+case_dir: case9_results\case4_all_soft_seed40
+n_regions: 3
+n_nodes: 4
+final_k_eff: 1.081841
+final_pde_loss: 5.939e-05
+final_flux_rmse: 3.088e-03

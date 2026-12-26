@@ -1,0 +1,62 @@
+{
+  "source": ".\\EAAI_revision\\results\\analysis\\case7_derivative_audit_ie_s4_seed3111.json",
+  "precision": "float64",
+  "scope_note": "Derivative consistency only; this test does not establish a small transport-equation residual, physical conservation, or solution accuracy.",
+  "groups": {
+    "bulk": {
+      "ad_stream_rms": 0.11336762121233492,
+      "relative_l2_by_step": {
+        "0.001": 2.482496551787971e-05,
+        "0.0001": 2.482662847255362e-07,
+        "1e-05": 2.4824025654294587e-09
+      },
+      "observed_order_1e-3_to_1e-4": 1.9999709088075222,
+      "observed_order_1e-4_to_1e-5": 2.0000455337247094,
+      "difference_max_abs_at_1e-5": 1.4546199800236082e-09
+    },
+    "reflective_layer": {
+      "ad_stream_rms": 0.16406620416086323,
+      "relative_l2_by_step": {
+        "0.001": 0.0009617986104391491,
+        "0.0001": 9.615931693486213e-06,
+        "1e-05": 9.616020820717208e-08
+      },
+      "observed_order_1e-3_to_1e-4": 2.0000927756198705,
+      "observed_order_1e-4_to_1e-5": 1.9999959746713623,
+      "difference_max_abs_at_1e-5": 2.1176262743338725e-07
+    },
+    "vacuum_layer": {
+      "ad_stream_rms": 0.0661955122284913,
+      "relative_l2_by_step": {
+        "0.001": 0.00019484993277486153,
+        "0.0001": 1.9485015244861525e-06,
+        "1e-05": 1.9487716023329456e-08
+      },
+      "observed_order_1e-3_to_1e-4": 1.999999510376812,
+      "observed_order_1e-4_to_1e-5": 1.999939807493641,
+      "difference_max_abs_at_1e-5": 3.6554651527964666e-09
+    },
+    "reflective_vacuum_overlap": {
+      "ad_stream_rms": 0.0833210629857654,
+      "relative_l2_by_step": {
+        "0.001": 0.0008441345914987413,
+        "0.0001": 8.438841616777056e-06,
+        "1e-05": 8.43888851612326e-08
+      },
+      "observed_order_1e-3_to_1e-4": 2.000128861471442,
+      "observed_order_1e-4_to_1e-5": 1.9999975863902195,
+      "difference_max_abs_at_1e-5": 6.459858102603189e-08
+    },
+    "near_material_interface": {
+      "ad_stream_rms": 0.0983938845866459,
+      "relative_l2_by_step": {
+        "0.001": 4.689404836285197e-05,
+        "0.0001": 4.689675223763205e-07,
+        "1e-05": 4.6909996469852355e-09
+      },
+      "observed_order_1e-3_to_1e-4": 1.9999749596359226,
+      "observed_order_1e-4_to_1e-5": 1.9998773670959116,
+      "difference_max_abs_at_1e-5": 1.875666774675544e-09
+    }
+  }
+}

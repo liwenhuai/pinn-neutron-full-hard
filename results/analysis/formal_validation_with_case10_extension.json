@@ -1,0 +1,89 @@
+{
+  "status": "pass",
+  "failures": [],
+  "scientific_warnings": [],
+  "checks": {
+    "case7": {
+      "records": 104,
+      "duplicate_weight_groups": {},
+      "zero_flux": [],
+      "incomplete_outer": [],
+      "verified_resumed_trajectories": {
+        "initial_flux_checkerboard_seed101": {
+          "resume_outer": 12,
+          "segment_outer": 8,
+          "final_outer": 20
+        },
+        "initial_flux_linear_seed202": {
+          "resume_outer": 20,
+          "segment_outer": 0,
+          "final_outer": 20
+        }
+      },
+      "note": "Large residuals or errors remain scientific findings, not execution failures. Resumed runs require same-directory checkpoint evidence and final outer 20."
+    },
+    "boundary": {
+      "run_count": 12,
+      "nonnegative_multiplicative_all_seeds": true,
+      "note": "Nonnegativity is checked on sampled groups, not proven by sampling alone."
+    },
+    "inverse": {
+      "screening_records": 36,
+      "confirmation_records": 18,
+      "confirmation_protocol": "fresh 3000 epochs, >=2000 interior and >=500 boundary/leakage samples",
+      "continuing_drift_runs": [],
+      "note": "The 400/50/50 matrix is exploratory screening only. Student-t intervals across three seeds are descriptive, not posterior uncertainty intervals."
+    },
+    "model_discrepancy": {
+      "records": 12,
+      "protocol": "3000 epochs, >=2000 interior and >=500 boundary/leakage samples; coupled relative scaling of total and scattering cross sections preserves positivity and sigma_t >= sigma_s",
+      "legacy_total_only_results_excluded": true
+    },
+    "cost": {
+      "case7_isolated_timing_runs": 7,
+      "case6_full_grid_mean_seconds": 8.73360560000098,
+      "energy_note": "GPU power sampling was unavailable; no energy consumption is claimed."
+    },
+    "reference": {
+      "records": 28,
+      "selected_k_eff": 0.4834699558770621,
+      "selected_balance_gap": 7.362038978442342e-09
+    },
+    "case10": {
+      "small": {
+        "run_count": 6,
+        "independence_status": "pass",
+        "all_final_weights_unique": true,
+        "note": "Errors, residuals, balance defects and negative angular fractions are reported, not used as execution pass/fail gates."
+      },
+      "large": {
+        "run_count": 6,
+        "independence_status": "pass",
+        "all_final_weights_unique": true,
+        "note": "Errors, residuals, balance defects and negative angular fractions are reported, not used as execution pass/fail gates."
+      },
+      "compact_reference_audit": {
+        "reference_count": 3,
+        "hash_verified": true,
+        "remote_gpu1_audit_count": 3,
+        "note": "Compact NPZ files contain exact SHA256-verified copies of every array read by the audit; unused angular arrays are omitted."
+      }
+    },
+    "case10_extension": {
+      "run_count": 4,
+      "transfer_status": "pass",
+      "all_final_checkpoints_unique": true,
+      "paired_initialization_checks": [
+        {
+          "seed_index": 4,
+          "same_initial_checkpoint_within_pair": true
+        },
+        {
+          "seed_index": 5,
+          "same_initial_checkpoint_within_pair": true
+        }
+      ],
+      "note": "Separate seed4/5 cohort; two seeds per arm are descriptive only and are not pooled silently with the original six trajectories."
+    }
+  }
+}

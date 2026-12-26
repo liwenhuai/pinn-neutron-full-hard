@@ -1,0 +1,67 @@
+adaptive_balance: False
+amp_dtype: bf16
+angle_method: level_symmetric
+bc_back: V
+bc_bottom: R
+bc_front: R
+bc_left: R
+bc_mode: all_hard_buffer
+bc_right: V
+bc_top: V
+boundary_sample_ratio: 0.1
+compile: False
+delta: 0.05
+fourier_dim: 64
+fourier_sigma: 1.0
+gpu: 0
+gpus: 3
+grad_clip: 10.0
+inner_epochs: 200
+inner_log_freq: 100
+interface_sample_ratio: 0.1
+interfaces_x: [0.5]
+interfaces_y: [0.5]
+interfaces_z: [0.5]
+keff_damping: 0.3
+keff_init: 1.0
+keff_tol: 1e-10
+lr: 0.001
+method: iterative
+n_bc_per_face: 100
+n_hidden: 256
+n_interior: 1000
+n_layers: 3
+n_leak_repeats: 3
+n_leak_sample: 2000
+n_outer_iters: 20
+nodal_interpolation: True
+nu_sigma_f: [0.8, 0.0, 0.0, 0.8, 0.0, 0.8, 0.8, 0.0]
+output: output.npz
+pde_chunk_size: 500
+phi_init: ones
+phi_old_from_net: False
+phi_tol: 1e-10
+plot_freq: 20
+ref_path: .\EAAI_revision\case7_ablation\openmc_3d_8region.npz
+reflection_form: hermite
+resume: 
+run_tag: leakage_samples_2000_seed101
+save_dir: .\EAAI_revision\results\case7_source_structure
+seed: 101
+sigma_s: [0.7, 0.75, 0.75, 0.7, 0.75, 0.7, 0.7, 0.75]
+sigma_t: [1.0, 0.8, 0.8, 1.0, 0.8, 1.0, 1.0, 0.8]
+sn_order: 4
+use_checkpoint: True
+vacuum_form: additive
+vacuum_indicator: sigmoid
+vacuum_mode: ie
+w_bc: 200.0
+w_if: 200.0
+w_norm: 0.0
+weight_decay: 1e-05
+x_end: 1.0
+y_end: 1.0
+z_end: 1.0
+
+case_dir: .\EAAI_revision\results\case7_source_structure\3d_v8_all_hard_buffer_seed101_method_iterative_ie_SN4_leakage_samples_2000_seed101
+final_k_eff: 0.540689

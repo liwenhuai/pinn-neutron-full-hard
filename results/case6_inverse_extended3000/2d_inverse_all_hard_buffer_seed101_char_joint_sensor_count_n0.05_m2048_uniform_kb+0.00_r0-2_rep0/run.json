@@ -1,0 +1,157 @@
+{
+  "args": {
+    "x_end": 1.0,
+    "y_end": 1.0,
+    "interfaces_x": [
+      0.5
+    ],
+    "interfaces_y": [
+      0.5
+    ],
+    "sigma_t": [
+      1.0,
+      0.8,
+      0.9,
+      0.7
+    ],
+    "sigma_s": [
+      0.7,
+      0.75,
+      0.65,
+      0.7
+    ],
+    "nu_sigma_f": [
+      0.8,
+      0.0,
+      0.7,
+      0.0
+    ],
+    "infer_regions": [
+      0,
+      2
+    ],
+    "nu_sigma_f_init": [
+      0.5,
+      0.4
+    ],
+    "bc_left": "R",
+    "bc_right": "V",
+    "bc_bottom": "R",
+    "bc_top": "V",
+    "bc_mode": "all_hard_buffer",
+    "vacuum_mode": "char",
+    "keff_ref": 0.0,
+    "keff_bias": 0.0,
+    "sigma_t_model_bias": 0.0,
+    "sigma_s_model_bias": 0.0,
+    "delta": 0.02,
+    "fourier_dim": 64,
+    "n_hidden": 256,
+    "n_layers": 4,
+    "fourier_sigma": 1.0,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "grad_clip": 10.0,
+    "n_interior": 2000,
+    "n_bc_per_face": 500,
+    "boundary_sample_ratio": 0.15,
+    "interface_sample_ratio": 0.15,
+    "pde_chunk_size": 200,
+    "angle_method": "standard_sn",
+    "sn_order": 8,
+    "w_pde": 1.0,
+    "w_meas": 500.0,
+    "w_bc": 200.0,
+    "w_if": 200.0,
+    "w_keff": 10.0,
+    "n_leak_sample": 500,
+    "compile": false,
+    "amp_dtype": "bf16",
+    "epochs": 3000,
+    "log_freq": 100,
+    "save_freq": 200,
+    "plot_freq": 3001,
+    "n_measurements": 2048,
+    "measurement_layout": "uniform",
+    "target_sensor_fraction": 0.1,
+    "noise_level": 0.05,
+    "ref_path": ".\\EAAI_revision\\case6_inverse\\sn_2d_reference.npz",
+    "output": "inverse_output.npz",
+    "save_dir": ".\\EAAI_revision\\results\\case6_inverse_extended3000",
+    "run_tag": "joint_sensor_count_n0.05_m2048_uniform_kb+0.00_r0-2_rep0",
+    "gpu": 0,
+    "seed": 101,
+    "gpus": "3"
+  },
+  "wall_seconds": 21323.3416841,
+  "infer_regions": [
+    0,
+    2
+  ],
+  "inferred": [
+    0.7786157727241516,
+    0.7146507501602173
+  ],
+  "truth": [
+    0.8,
+    0.7
+  ],
+  "absolute_error": [
+    0.021384227275848433,
+    0.01465075016021733
+  ],
+  "relative_error": [
+    0.02673028409481054,
+    0.020929643086024758
+  ],
+  "normalized_flux_relative_l2": 0.022058650851249695,
+  "final_measurement_mse": 0.001639935770072043,
+  "final_measurement_rmse": 0.040496120432358,
+  "sensor_region_counts": {
+    "0": 512,
+    "1": 512,
+    "2": 512,
+    "3": 512
+  },
+  "sensor_target_fraction": 0.5,
+  "objective_landscape": {
+    "method": "fixed_network_objective_profile_common_random_numbers",
+    "relative_radius": 0.05,
+    "fractional_step": 0.025,
+    "grid_size_per_parameter": 5,
+    "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+    "infer_regions": [
+      0,
+      2
+    ],
+    "fractional_hessian": [
+      [
+        2.661323547363281,
+        1.4210224151611326
+      ],
+      [
+        1.4210224151611326,
+        0.9368896484374998
+      ]
+    ],
+    "hessian_eigenvalues": [
+      0.13696256914371507,
+      3.461250626657065
+    ],
+    "hessian_positive_definite": true,
+    "hessian_condition_number": 25.271507743295675,
+    "normalized_off_diagonal_curvature": 0.8999282185529089,
+    "minimum_is_central": true,
+    "total_loss_range": [
+      1.129564642906189,
+      1.1378982067108154
+    ]
+  },
+  "trainable_parameters": 1928457,
+  "peak_gpu_allocated_mib": 74909.5107421875,
+  "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+  "fresh_high_sampling": true,
+  "extended_formal_matrix": true,
+  "scheduler_attempts": 1,
+  "pde_samples_distinct_from_measurement_count": true
+}

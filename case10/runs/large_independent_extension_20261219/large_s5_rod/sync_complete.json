@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "source": "l20_extension_weekend_night",
+  "seed_index": 5,
+  "arm": "rod",
+  "remote_dir": "<REMOTE_HOME>/eaai_case10/CASE10/results/six_vacuum/large_independent_extension_20261219/large_s5_rod",
+  "cuda_visible_devices": "0",
+  "physical_gpu_uuid": "GPU-43a5408f-7974-690b-ec91-f80e9e4c927f",
+  "retrieved_unix": 1797938902.0409374,
+  "initial_checkpoint_sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+  "final_checkpoint_sha256": "82c667c0a2bbf84a9c966a61fe639aeaf65c1fe5bf5ec44499610c266ac9accc",
+  "retrieved_files": [
+    "initial_random.pt",
+    "outer_200.pt",
+    "run.json",
+    "completion.json",
+    "history.json",
+    "source_hashes.json",
+    "seed_provenance.json",
+    "training_state.json",
+    "job_finished.json",
+    "run.log",
+    "sampling_regions.json",
+    "night_state.json",
+    "progress.json",
+    "fresh_config_large_6V_s5.json"
+  ],
+  "intermediate_outer_checkpoints_retrieved": false,
+  "night_segment_json_evidence_retrieved": true,
+  "pre_outer_restarts_archived_remotely_not_retrieved": 0,
+  "physics_audit_status": "pending"
+}

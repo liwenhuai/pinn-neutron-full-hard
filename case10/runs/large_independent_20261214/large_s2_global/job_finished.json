@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 37147.48476052284
+  },
+  "segment_count": 4,
+  "cumulative_active_wall_seconds": 154940.779085,
+  "initial_random_sha256": "6d85b21b2c154b8d3f8c6a6fa3228373cf245941cd546db61e1d2711b87c1624",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "ed1128a525fb6cbac92662a48873c3d77a671b612c12837ccdb248ca142e4b92",
+  "intermediate_outer_checkpoints_retained": false,
+  "segmented_same_trajectory": true,
+  "optimizer_state_restored_on_resume": true,
+  "schedule_timezone": "Asia/Shanghai",
+  "allowed_window": "19:30-07:30 next day",
+  "physics_audit": "deferred to local full 120/240/480 reference audit"
+}

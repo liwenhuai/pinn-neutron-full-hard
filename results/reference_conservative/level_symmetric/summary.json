@@ -1,0 +1,1165 @@
+{
+  "problem": {
+    "x_end": 1.0,
+    "y_end": 1.0,
+    "z_end": 1.0,
+    "interfaces_x": [
+      0.5
+    ],
+    "interfaces_y": [
+      0.5
+    ],
+    "interfaces_z": [
+      0.5
+    ],
+    "sigma_t": [
+      1.0,
+      0.8,
+      0.8,
+      1.0,
+      0.8,
+      1.0,
+      1.0,
+      0.8
+    ],
+    "sigma_s": [
+      0.7,
+      0.75,
+      0.75,
+      0.7,
+      0.75,
+      0.7,
+      0.7,
+      0.75
+    ],
+    "nu_sigma_f": [
+      0.8,
+      0.0,
+      0.0,
+      0.8,
+      0.0,
+      0.8,
+      0.8,
+      0.0
+    ],
+    "bc": {
+      "left": "reflective",
+      "right": "vacuum",
+      "bottom": "reflective",
+      "top": "vacuum",
+      "front": "reflective",
+      "back": "vacuum"
+    }
+  },
+  "family": "ls",
+  "numba": true,
+  "spatial_scheme": "diamond difference with conservative zero-outgoing-flux fixup",
+  "tolerance": 1e-08,
+  "balance_gate": 1e-06,
+  "runs": [
+    {
+      "name": "ls_s4_mesh20",
+      "quadrature": {
+        "order": 4,
+        "direction_count": 24,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790348599999,
+        "moment_x4": 2.513274151460739,
+        "min_abs_component": 0.3500212
+      },
+      "mesh": 20,
+      "k_eff": 0.4794853352729716,
+      "iterations": 55,
+      "wall_seconds": 0.11735699999917415,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4191201782679838,
+        "leakage": 1.666449305058933,
+        "k_balance": 0.47948534344911503,
+        "relative_balance_residual": 1.7051914987720704e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5554831016863113,
+          "top": 0.5554831016863104,
+          "back": 0.5554831016863113
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.4145199827451612,
+          "delta_k": 0.5854800172548388,
+          "max_relative_delta_phi": 0.7040347713314803
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3099011328563908,
+          "delta_k": 0.1046188498887704,
+          "max_relative_delta_phi": 0.7914386838448425
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.33663696138222987,
+          "delta_k": 0.026735828525839056,
+          "max_relative_delta_phi": 0.3983887392203195
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38345072319965645,
+          "delta_k": 0.04681376181742658,
+          "max_relative_delta_phi": 0.32842367343742085
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4184543284205623,
+          "delta_k": 0.03500360522090584,
+          "max_relative_delta_phi": 0.2269464516315453
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.46541742662565133,
+          "delta_k": 0.004524048201064335,
+          "max_relative_delta_phi": 0.055595311293121924
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.47875967893356175,
+          "delta_k": 0.00025146221938010527,
+          "max_relative_delta_phi": 0.0029707288451612476
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.47944843599912146,
+          "delta_k": 1.2812071502721345e-05,
+          "max_relative_delta_phi": 0.0001520736405832657
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.47948347951627857,
+          "delta_k": 6.514545248803572e-07,
+          "max_relative_delta_phi": 7.737177858028541e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.47948526134378583,
+          "delta_k": 3.3124064324763225e-08,
+          "max_relative_delta_phi": 3.9342784569287985e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s4_mesh40",
+      "quadrature": {
+        "order": 4,
+        "direction_count": 24,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790348599999,
+        "moment_x4": 2.513274151460739,
+        "min_abs_component": 0.3500212
+      },
+      "mesh": 40,
+      "k_eff": 0.4796099177938488,
+      "iterations": 55,
+      "wall_seconds": 1.0251959000015631,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4191024127007601,
+        "leakage": 1.665925326331752,
+        "k_balance": 0.4796099261796953,
+        "relative_balance_residual": 1.7484722525853384e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5553084421105839,
+          "top": 0.5553084421105839,
+          "back": 0.5553084421105839
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.41469786536513686,
+          "delta_k": 0.5853021346348631,
+          "max_relative_delta_phi": 0.7007545189195491
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3101648544245778,
+          "delta_k": 0.10453301094055906,
+          "max_relative_delta_phi": 0.75145459783182
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3369878877583864,
+          "delta_k": 0.026823033333808588,
+          "max_relative_delta_phi": 0.4303508778789238
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38363616925688443,
+          "delta_k": 0.046648281498498034,
+          "max_relative_delta_phi": 0.34349612240618443
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4184610522131936,
+          "delta_k": 0.034824882956309144,
+          "max_relative_delta_phi": 0.22768376406255936
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4654658757758104,
+          "delta_k": 0.004534158539410027,
+          "max_relative_delta_phi": 0.05579016661347663
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.4788764236870614,
+          "delta_k": 0.0002537070146598208,
+          "max_relative_delta_phi": 0.003086193310536487
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4795724437902373,
+          "delta_k": 1.2987317321577763e-05,
+          "max_relative_delta_phi": 0.00015925208490915168
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.4796080240943626,
+          "delta_k": 6.635723300285612e-07,
+          "max_relative_delta_phi": 8.144380268485946e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4796098420314322,
+          "delta_k": 3.3905251106691736e-08,
+          "max_relative_delta_phi": 4.161705230057034e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s4_mesh60",
+      "quadrature": {
+        "order": 4,
+        "direction_count": 24,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790348599999,
+        "moment_x4": 2.513274151460739,
+        "min_abs_component": 0.3500212
+      },
+      "mesh": 60,
+      "k_eff": 0.47963556636398613,
+      "iterations": 55,
+      "wall_seconds": 4.752769700000499,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4190977853008065,
+        "leakage": 1.6658184564442937,
+        "k_balance": 0.4796355747907589,
+        "relative_balance_residual": 1.756911551087356e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5552728188147645,
+          "top": 0.5552728188147645,
+          "back": 0.5552728188147645
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.4147273905355908,
+          "delta_k": 0.5852726094644092,
+          "max_relative_delta_phi": 0.7001160831295719
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3102140044032599,
+          "delta_k": 0.10451338613233091,
+          "max_relative_delta_phi": 0.7482022156229988
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3370679831416889,
+          "delta_k": 0.026853978738428985,
+          "max_relative_delta_phi": 0.4380662985928717
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.3836909250255794,
+          "delta_k": 0.04662294188389049,
+          "max_relative_delta_phi": 0.34490586977499155
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.41847461113664525,
+          "delta_k": 0.03478368611106586,
+          "max_relative_delta_phi": 0.2259356549061621
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.46547676899334006,
+          "delta_k": 0.004538186032103653,
+          "max_relative_delta_phi": 0.05588572811011199
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.4789006327746234,
+          "delta_k": 0.00025411871894431837,
+          "max_relative_delta_phi": 0.0031169245343562477
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4795979851750302,
+          "delta_k": 1.3019848161321956e-05,
+          "max_relative_delta_phi": 0.00016114507190615707
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.47963366552769343,
+          "delta_k": 6.658450217855716e-07,
+          "max_relative_delta_phi": 8.249594910939222e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4796354902548269,
+          "delta_k": 3.40527920306144e-08,
+          "max_relative_delta_phi": 4.2193972179785207e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s4_mesh80",
+      "quadrature": {
+        "order": 4,
+        "direction_count": 24,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790348599999,
+        "moment_x4": 2.513274151460739,
+        "min_abs_component": 0.3500212
+      },
+      "mesh": 80,
+      "k_eff": 0.47964491897083233,
+      "iterations": 55,
+      "wall_seconds": 11.891493200000696,
+      "balance": {
+        "production": 0.9999999999999999,
+        "absorption": 0.41909603980138166,
+        "leakage": 1.665779548052168,
+        "k_balance": 0.47964492741244763,
+        "relative_balance_residual": 1.7599717607328782e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5552598493507214,
+          "top": 0.5552598493507251,
+          "back": 0.5552598493507215
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.41473655755983524,
+          "delta_k": 0.5852634424401648,
+          "max_relative_delta_phi": 0.6993521372737874
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.310230319021013,
+          "delta_k": 0.10450623853882224,
+          "max_relative_delta_phi": 0.7464615289612749
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3370945939705131,
+          "delta_k": 0.02686427494950011,
+          "max_relative_delta_phi": 0.4419162829068544
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38371057202989545,
+          "delta_k": 0.046615978059382335,
+          "max_relative_delta_phi": 0.3461489014174524
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4184811364513706,
+          "delta_k": 0.034770564421475136,
+          "max_relative_delta_phi": 0.22635066036170196
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4654811601240123,
+          "delta_k": 0.004539546724174448,
+          "max_relative_delta_phi": 0.056490082812847855
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.4789094781147446,
+          "delta_k": 0.0002542616782291729,
+          "max_relative_delta_phi": 0.0031568300867588855
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.47960729920015494,
+          "delta_k": 1.3031488896197985e-05,
+          "max_relative_delta_phi": 0.0001633199724288794
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.47964301554032507,
+          "delta_k": 6.666685994360932e-07,
+          "max_relative_delta_phi": 8.364123672363716e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.47964484273494035,
+          "delta_k": 3.410664511926953e-08,
+          "max_relative_delta_phi": 4.279461210106494e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s6_mesh20",
+      "quadrature": {
+        "order": 6,
+        "direction_count": 48,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188789303978921,
+        "moment_x4": 2.5132731052562267,
+        "min_abs_component": 0.2666355
+      },
+      "mesh": 20,
+      "k_eff": 0.4818971764383616,
+      "iterations": 52,
+      "wall_seconds": 0.2158980000003794,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4190226954205784,
+        "leakage": 1.6561087498825269,
+        "k_balance": 0.4818971840378692,
+        "relative_balance_residual": 1.576997704704122e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5520362499608424,
+          "top": 0.5520362499608424,
+          "back": 0.5520362499608419
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42016616666101264,
+          "delta_k": 0.5798338333389874,
+          "max_relative_delta_phi": 0.6961451194248933
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3145369419574623,
+          "delta_k": 0.10562922470355035,
+          "max_relative_delta_phi": 1.0640578632246875
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.34047672364644616,
+          "delta_k": 0.025939781688983865,
+          "max_relative_delta_phi": 0.4350803483240385
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.3852245330123696,
+          "delta_k": 0.04474780936592343,
+          "max_relative_delta_phi": 0.3524234172648758
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.42011130123142504,
+          "delta_k": 0.03488676821905545,
+          "max_relative_delta_phi": 0.22049496775107277
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4680028384734951,
+          "delta_k": 0.0041767829703148185,
+          "max_relative_delta_phi": 0.038194649045087216
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.48130341191064724,
+          "delta_k": 0.00022222738447208457,
+          "max_relative_delta_phi": 0.0017816884938677655
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.48187286181778827,
+          "delta_k": 9.157358943634453e-06,
+          "max_relative_delta_phi": 7.392724516471875e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.48189619997039845,
+          "delta_k": 3.755445878717012e-07,
+          "max_relative_delta_phi": 3.0357406286414077e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4818971571123245,
+          "delta_k": 1.540454247495049e-08,
+          "max_relative_delta_phi": 1.2454143421857578e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s6_mesh40",
+      "quadrature": {
+        "order": 6,
+        "direction_count": 48,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188789303978921,
+        "moment_x4": 2.5132731052562267,
+        "min_abs_component": 0.2666355
+      },
+      "mesh": 40,
+      "k_eff": 0.4820896427979048,
+      "iterations": 52,
+      "wall_seconds": 1.810532499999681,
+      "balance": {
+        "production": 0.9999999999999999,
+        "absorption": 0.41899016587393406,
+        "leakage": 1.6553128157363584,
+        "k_balance": 0.48208965077208465,
+        "relative_balance_residual": 1.6540865035062756e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5517709385787872,
+          "top": 0.551770938578785,
+          "back": 0.5517709385787861
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42024213255325027,
+          "delta_k": 0.5797578674467497,
+          "max_relative_delta_phi": 0.6943117958722889
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3146933660635617,
+          "delta_k": 0.10554876648968858,
+          "max_relative_delta_phi": 1.069924077637724
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.34075864683837825,
+          "delta_k": 0.026065280774816568,
+          "max_relative_delta_phi": 0.4604929357772263
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38562612959161247,
+          "delta_k": 0.04486748275323421,
+          "max_relative_delta_phi": 0.3657774560767693
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.42048807741892863,
+          "delta_k": 0.034861947827316164,
+          "max_relative_delta_phi": 0.22620935098197753
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4681342693345478,
+          "delta_k": 0.004188929267739949,
+          "max_relative_delta_phi": 0.039687106088929475
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.481487031168733,
+          "delta_k": 0.00022474081885826003,
+          "max_relative_delta_phi": 0.0018893433635852276
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4820647104698086,
+          "delta_k": 9.355108590514138e-06,
+          "max_relative_delta_phi": 7.934244260828447e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.4820886314664266,
+          "delta_k": 3.8760267184745345e-07,
+          "max_relative_delta_phi": 3.292315445101342e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4820896226166493,
+          "delta_k": 1.6062832119967396e-08,
+          "max_relative_delta_phi": 1.364607315173848e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s6_mesh60",
+      "quadrature": {
+        "order": 6,
+        "direction_count": 48,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188789303978921,
+        "moment_x4": 2.5132731052562267,
+        "min_abs_component": 0.2666355
+      },
+      "mesh": 60,
+      "k_eff": 0.4821216973187669,
+      "iterations": 52,
+      "wall_seconds": 8.343245000000024,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.41898628714206226,
+        "leakage": 1.6551787813034213,
+        "k_balance": 0.48212170536140886,
+        "relative_balance_residual": 1.668176720067028e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5517262604344757,
+          "top": 0.5517262604344728,
+          "back": 0.5517262604344728
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42025487538260997,
+          "delta_k": 0.57974512461739,
+          "max_relative_delta_phi": 0.7533198201806112
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.31471955113116995,
+          "delta_k": 0.10553532425144002,
+          "max_relative_delta_phi": 1.0696603313248487
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3407981396205535,
+          "delta_k": 0.026078588489383547,
+          "max_relative_delta_phi": 0.4682651758360655
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38568155618234434,
+          "delta_k": 0.044883416561790845,
+          "max_relative_delta_phi": 0.368166440729828
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4205451957319619,
+          "delta_k": 0.034863639549617575,
+          "max_relative_delta_phi": 0.22599481461092621
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4681550744086887,
+          "delta_k": 0.00419016447147369,
+          "max_relative_delta_phi": 0.04017788906214269
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.4815174899516942,
+          "delta_k": 0.00022519234683693323,
+          "max_relative_delta_phi": 0.0019237091228388914
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.48209665329706475,
+          "delta_k": 9.390790412955319e-06,
+          "max_relative_delta_phi": 8.099151534716644e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.4821206796495535,
+          "delta_k": 3.897901323379749e-07,
+          "max_relative_delta_phi": 3.367144629884391e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4821216769813287,
+          "delta_k": 1.6182950313137212e-08,
+          "max_relative_delta_phi": 1.398179973179705e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s6_mesh80",
+      "quadrature": {
+        "order": 6,
+        "direction_count": 48,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188789303978921,
+        "moment_x4": 2.5132731052562267,
+        "min_abs_component": 0.2666355
+      },
+      "mesh": 80,
+      "k_eff": 0.482132227967929,
+      "iterations": 52,
+      "wall_seconds": 19.695641199999955,
+      "balance": {
+        "production": 0.9999999999999997,
+        "absorption": 0.41898529622002045,
+        "leakage": 1.6551344685691807,
+        "k_balance": 0.4821322360339363,
+        "relative_balance_residual": 1.6729865404040025e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5517114895230603,
+          "top": 0.5517114895230603,
+          "back": 0.5517114895230602
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.420260007791345,
+          "delta_k": 0.579739992208655,
+          "max_relative_delta_phi": 0.8010863329239989
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.3147286330473823,
+          "delta_k": 0.10553137474396268,
+          "max_relative_delta_phi": 1.0868607587308579
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3408104535678561,
+          "delta_k": 0.02608182052047381,
+          "max_relative_delta_phi": 0.47200049278888623
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38569698556258464,
+          "delta_k": 0.04488653199472853,
+          "max_relative_delta_phi": 0.3696570576917029
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4205612437218584,
+          "delta_k": 0.03486425815927374,
+          "max_relative_delta_phi": 0.2262290721718243
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4681619534932622,
+          "delta_k": 0.004190331314862961,
+          "max_relative_delta_phi": 0.04035943546280515
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.48152747355330805,
+          "delta_k": 0.00022534570010152022,
+          "max_relative_delta_phi": 0.0019384379542085111
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4821071454536562,
+          "delta_k": 9.403066250024406e-06,
+          "max_relative_delta_phi": 8.169567329809922e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.482131208108167,
+          "delta_k": 3.905454889485682e-07,
+          "max_relative_delta_phi": 3.3987081994771726e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.48213220757641,
+          "delta_k": 1.6224530108299717e-08,
+          "max_relative_delta_phi": 1.412182170519121e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s8_mesh20",
+      "quadrature": {
+        "order": 8,
+        "direction_count": 80,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790286744042,
+        "moment_x4": 2.513274302507193,
+        "min_abs_component": 0.2182179
+      },
+      "mesh": 20,
+      "k_eff": 0.4825519177947507,
+      "iterations": 52,
+      "wall_seconds": 0.36672639999960666,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4190008174119725,
+        "leakage": 1.6533150225532927,
+        "k_balance": 0.48255192606970637,
+        "relative_balance_residual": 1.714832171537607e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5511050075177644,
+          "top": 0.5511050075177644,
+          "back": 0.5511050075177639
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42137687146101116,
+          "delta_k": 0.5786231285389889,
+          "max_relative_delta_phi": 0.6944335228577246
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.31526595189994205,
+          "delta_k": 0.1061109195610691,
+          "max_relative_delta_phi": 0.9555890130900733
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3416365119685554,
+          "delta_k": 0.026370560068613325,
+          "max_relative_delta_phi": 0.42305407455009614
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.3877823621106406,
+          "delta_k": 0.04614585014208522,
+          "max_relative_delta_phi": 0.3473863549611137
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4233033089504509,
+          "delta_k": 0.035520946839810275,
+          "max_relative_delta_phi": 0.22705542766510475
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.46873293964779145,
+          "delta_k": 0.00414855965393629,
+          "max_relative_delta_phi": 0.040507401492198045
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.48194364674506013,
+          "delta_k": 0.00022566922781219745,
+          "max_relative_delta_phi": 0.001875544391573451
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4825262940647765,
+          "delta_k": 9.555321410337214e-06,
+          "max_relative_delta_phi": 7.955621155239196e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.48255086116797763,
+          "delta_k": 4.026591303163407e-07,
+          "max_relative_delta_phi": 3.354380775770324e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4825518964249125,
+          "delta_k": 1.6968494664926226e-08,
+          "max_relative_delta_phi": 1.4136557772377967e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s8_mesh40",
+      "quadrature": {
+        "order": 8,
+        "direction_count": 80,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790286744042,
+        "moment_x4": 2.513274302507193,
+        "min_abs_component": 0.2182179
+      },
+      "mesh": 40,
+      "k_eff": 0.4826993811575024,
+      "iterations": 52,
+      "wall_seconds": 3.0436843000006775,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.41898926717663704,
+        "leakage": 1.6526934841430811,
+        "k_balance": 0.4826993898380304,
+        "relative_balance_residual": 1.7983300158026622e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5508978280476937,
+          "top": 0.5508978280476937,
+          "back": 0.5508978280476937
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42142155202710063,
+          "delta_k": 0.5785784479728994,
+          "max_relative_delta_phi": 0.6932003064686715
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.31536953389359496,
+          "delta_k": 0.10605201813350568,
+          "max_relative_delta_phi": 0.978504212885099
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3417877128582847,
+          "delta_k": 0.02641817896468973,
+          "max_relative_delta_phi": 0.4490248968132368
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.3879521114838536,
+          "delta_k": 0.046164398625568925,
+          "max_relative_delta_phi": 0.35940677058336074
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.4234849495550613,
+          "delta_k": 0.03553283807120766,
+          "max_relative_delta_phi": 0.23089174230968132
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.46883190972246297,
+          "delta_k": 0.004143227700254992,
+          "max_relative_delta_phi": 0.04258997711686066
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.48208251765741517,
+          "delta_k": 0.00022796962040472213,
+          "max_relative_delta_phi": 0.0020077965043908304
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.48267311931175066,
+          "delta_k": 9.755363042984744e-06,
+          "max_relative_delta_phi": 8.616675980313939e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.4826982869915396,
+          "delta_k": 4.154612258111534e-07,
+          "max_relative_delta_phi": 3.6721564031231706e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.48269935884009324,
+          "delta_k": 1.7694261111866894e-08,
+          "max_relative_delta_phi": 1.5640593812240065e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s8_mesh60",
+      "quadrature": {
+        "order": 8,
+        "direction_count": 80,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790286744042,
+        "moment_x4": 2.513274302507193,
+        "min_abs_component": 0.2182179
+      },
+      "mesh": 60,
+      "k_eff": 0.4827269480452684,
+      "iterations": 52,
+      "wall_seconds": 13.554847600000357,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.41898687054309197,
+        "leakage": 1.652577573736842,
+        "k_balance": 0.48272695679887245,
+        "relative_balance_residual": 1.8133655060180852e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5508591912456152,
+          "top": 0.5508591912456134,
+          "back": 0.5508591912456134
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.4214337734419624,
+          "delta_k": 0.5785662265580376,
+          "max_relative_delta_phi": 0.7039404791742239
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.31539200726490335,
+          "delta_k": 0.10604176617705907,
+          "max_relative_delta_phi": 0.9976176622711884
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.34182133319724883,
+          "delta_k": 0.026429325932345482,
+          "max_relative_delta_phi": 0.4577478103660746
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38798570131958754,
+          "delta_k": 0.046164368122338706,
+          "max_relative_delta_phi": 0.3632532853064189
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.42351310809898635,
+          "delta_k": 0.03552740677939881,
+          "max_relative_delta_phi": 0.23193883807551427
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4688519661734534,
+          "delta_k": 0.004142695824120468,
+          "max_relative_delta_phi": 0.043287685728838475
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.48210856124430446,
+          "delta_k": 0.00022837390416258208,
+          "max_relative_delta_phi": 0.0020513407043869967
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.48270057200981764,
+          "delta_k": 9.791047442697653e-06,
+          "max_relative_delta_phi": 8.823946995475634e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.4827258471174876,
+          "delta_k": 4.1776164821927253e-07,
+          "max_relative_delta_phi": 3.7676859618196494e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4827269255562964,
+          "delta_k": 1.782554276408277e-08,
+          "max_relative_delta_phi": 1.6077579342574475e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    },
+    {
+      "name": "ls_s8_mesh80",
+      "quadrature": {
+        "order": 8,
+        "direction_count": 80,
+        "weight_sum": 12.566370614359172,
+        "moment_x2": 4.188790286744042,
+        "moment_x4": 2.513274302507193,
+        "min_abs_component": 0.2182179
+      },
+      "mesh": 80,
+      "k_eff": 0.4827373604272663,
+      "iterations": 52,
+      "wall_seconds": 34.826841399999466,
+      "balance": {
+        "production": 1.0,
+        "absorption": 0.4189856377074757,
+        "leakage": 1.652534123941131,
+        "k_balance": 0.4827373692076951,
+        "relative_balance_residual": 1.8188831794417548e-08,
+        "vacuum_face_leakage": {
+          "right": 0.5508447079803764,
+          "top": 0.5508447079803764,
+          "back": 0.5508447079803782
+        }
+      },
+      "history": [
+        {
+          "iteration": 1,
+          "k_eff": 0.42143806898011127,
+          "delta_k": 0.5785619310198887,
+          "max_relative_delta_phi": 0.7435764218673944
+        },
+        {
+          "iteration": 2,
+          "k_eff": 0.31540011128790973,
+          "delta_k": 0.10603795769220153,
+          "max_relative_delta_phi": 0.9969432108905314
+        },
+        {
+          "iteration": 3,
+          "k_eff": 0.3418340564274391,
+          "delta_k": 0.026433945139529347,
+          "max_relative_delta_phi": 0.4616900687897923
+        },
+        {
+          "iteration": 4,
+          "k_eff": 0.38800073780560124,
+          "delta_k": 0.046166681378162155,
+          "max_relative_delta_phi": 0.364887375130792
+        },
+        {
+          "iteration": 5,
+          "k_eff": 0.42352693330574276,
+          "delta_k": 0.03552619550014152,
+          "max_relative_delta_phi": 0.23248358922112128
+        },
+        {
+          "iteration": 10,
+          "k_eff": 0.4688594010201879,
+          "delta_k": 0.004142622962751308,
+          "max_relative_delta_phi": 0.043618034601943925
+        },
+        {
+          "iteration": 20,
+          "k_eff": 0.4821184208470013,
+          "delta_k": 0.0002285215681755437,
+          "max_relative_delta_phi": 0.0020721555032249817
+        },
+        {
+          "iteration": 30,
+          "k_eff": 0.4827109430166471,
+          "delta_k": 9.80398004823968e-06,
+          "max_relative_delta_phi": 8.921602192208983e-05
+        },
+        {
+          "iteration": 40,
+          "k_eff": 0.48273625704890377,
+          "delta_k": 4.1859520827358665e-07,
+          "max_relative_delta_phi": 3.81203193817975e-06
+        },
+        {
+          "iteration": 50,
+          "k_eff": 0.4827373378760854,
+          "delta_k": 1.7873140467639104e-08,
+          "max_relative_delta_phi": 1.6277801057913055e-07
+        }
+      ],
+      "conservation_gate_passed": true
+    }
+  ],
+  "self_test": {
+    "reference_k_eff": 0.4787836592973832,
+    "permutations": [
+      {
+        "axes": [
+          1,
+          0,
+          2
+        ],
+        "k_eff": 0.4787836592973832,
+        "abs_difference": 0.0
+      },
+      {
+        "axes": [
+          2,
+          1,
+          0
+        ],
+        "k_eff": 0.4787836592973832,
+        "abs_difference": 0.0
+      }
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "explained",
+  "audited_unix": 1797867762.262943,
+  "field": "peak_gpu_allocated_mib",
+  "recording_code": "torch.cuda.max_memory_allocated(device) / 2**20",
+  "finding": "The value is the PyTorch caching allocator's LOGICAL allocated bytes for the process, recorded under Windows WDDM driver model. WDDM permits device-memory oversubscription (paging between VRAM and host RAM), so logical allocations can exceed physical VRAM by a large factor.",
+  "evidence": [
+    "Identical peak values (17614.6279296875 MiB) recorded on RTX 3080 (10 GB physical) and RTX 2080 Ti (22 GB physical) for identical configs in results/case6_inverse_confirm3000",
+    "Extended 3000-epoch runs record 70000-75000 MiB with config-dependent variation (m2048: ~74700; m512: ~70400-70500) on single 22 GB cards",
+    "Every extended-matrix run is single-rank ([RANK 0] only), so no cross-rank summing explains the magnitude",
+    "A genuine two-process contention case (job7 after power loss) produced a real CUDA OOM, showing the physical commit limit is enforced separately from the logical counter"
+  ],
+  "consequences": [
+    "DO NOT report peak_gpu_allocated_mib as GPU memory footprint in the paper; it is not a physical residency measurement",
+    "Wall-clock times and convergence curves are unaffected and remain valid evidence",
+    "For reviewer-facing cost claims, quote wall-time, parameter count, and PDE/measurement sample counts instead of VRAM",
+    "If a residency number is required, measure nvidia-smi memory.used on a dedicated run, noting local NVML is currently unavailable"
+  ],
+  "affected_results": [
+    "results/case6_inverse_extended3000",
+    "results/case6_inverse_nfree_coverage3000",
+    "results/case6_inverse_confirm3000",
+    "results/case6_model_discrepancy_physical"
+  ],
+  "recommended_caption": "Allocator-logical memory under Windows WDDM; exceeds physical VRAM due to driver paging and must not be interpreted as hardware footprint."
+}

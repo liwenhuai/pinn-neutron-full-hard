@@ -1,0 +1,349 @@
+{
+  "status": "completed",
+  "checkpoint": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s1_global\\outer_200.pt",
+  "checkpoint_sha256": "02fab44731bdbec6c1bc6f280a35ff6c62f168e681369309204faa98b5733561",
+  "outer": 200,
+  "provenance": {
+    "kind": "fresh_random_six_vacuum",
+    "config": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\fresh_config_large_6V_s1.json",
+    "init_seed": 90214,
+    "seed_offset": 9100000,
+    "weights_loaded": false,
+    "initial_k": 1.0,
+    "initial_source": "uniform_one"
+  },
+  "k": 1.0085909366607666,
+  "quadrature": [
+    {
+      "order": 2,
+      "global_mean_phi": 1.0271699130430676,
+      "P": 3745.66633188349,
+      "A": 2720.366244479763,
+      "L": 959.1287059325047,
+      "k_balance": 1.0179838217915773,
+      "signed_global_defect": 34.26669044146354,
+      "symmetric_global_defect": 0.0046348574567186525,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "incoming_angular_max": 1.30385160446167e-08,
+      "face_leakage": {
+        "0_low": 164.3353663744113,
+        "0_high": 163.79546241774383,
+        "1_low": 164.3744952858604,
+        "1_high": 163.5071691219622,
+        "2_low": 246.64135455482278,
+        "2_high": 56.47485817770411
+      },
+      "by_material": {
+        "REFL": {
+          "P": 0.0,
+          "A": 227.86641666047677,
+          "net_outward_current": -219.04711619906533,
+          "signed_defect": -8.819300461411444,
+          "symmetric_relative_defect": -0.01973379594254357,
+          "cell_defect_L1": 22.956555968377373
+        },
+        "FUEL_A": {
+          "P": 3193.5399524537497,
+          "A": 1844.5552469476506,
+          "net_outward_current": 1297.885997058077,
+          "signed_defect": 23.896898023281665,
+          "symmetric_relative_defect": 0.003787879803846114,
+          "cell_defect_L1": 76.76732640747997
+        },
+        "FUEL_B": {
+          "P": 552.1263794297404,
+          "A": 379.64583349028624,
+          "net_outward_current": 167.49445147994174,
+          "signed_defect": 0.2832138544939653,
+          "symmetric_relative_defect": 0.0002587458663322824,
+          "cell_defect_L1": 7.625943267162439
+        },
+        "ROD": {
+          "P": 0.0,
+          "A": 268.29874738134976,
+          "net_outward_current": -287.20462640644877,
+          "signed_defect": 18.90587902509901,
+          "symmetric_relative_defect": 0.034033778942125795,
+          "cell_defect_L1": 18.905879025099026
+        }
+      }
+    },
+    {
+      "order": 4,
+      "global_mean_phi": 1.0282780891671586,
+      "P": 3748.73771012197,
+      "A": 2756.8267793058503,
+      "L": 959.6355983647788,
+      "k_balance": 1.0086844232959973,
+      "signed_global_defect": 0.3444801554539936,
+      "symmetric_global_defect": 4.634302142709545e-05,
+      "sum_cell_vs_boundary_leakage_difference": -1.1368683772161603e-13,
+      "incoming_angular_max": 1.4901161193847656e-08,
+      "face_leakage": {
+        "0_low": 164.4071277917318,
+        "0_high": 163.89131311775625,
+        "1_low": 164.44840948473922,
+        "1_high": 163.60137904721313,
+        "2_low": 246.7185019150741,
+        "2_high": 56.568867008264405
+      },
+      "by_material": {
+        "REFL": {
+          "P": 0.0,
+          "A": 227.82767222689745,
+          "net_outward_current": -219.40634100869224,
+          "signed_defect": -8.42133121820521,
+          "symmetric_relative_defect": -0.018829809381624787,
+          "cell_defect_L1": 22.022610478369543
+        },
+        "FUEL_A": {
+          "P": 3196.2594184909763,
+          "A": 1846.1259820637115,
+          "net_outward_current": 1289.1638209913103,
+          "signed_defect": 33.74464124914948,
+          "symmetric_relative_defect": 0.0053526182862952704,
+          "cell_defect_L1": 66.26746787236871
+        },
+        "FUEL_B": {
+          "P": 552.4782916309937,
+          "A": 379.88781070046434,
+          "net_outward_current": 168.20525176833783,
+          "signed_defect": -0.32064894689054313,
+          "symmetric_relative_defect": -0.00029259882158497733,
+          "cell_defect_L1": 6.945725609037407
+        },
+        "ROD": {
+          "P": 0.0,
+          "A": 302.9853143147773,
+          "net_outward_current": -278.327133386177,
+          "signed_defect": -24.658180928600302,
+          "symmetric_relative_defect": -0.04241811959492953,
+          "cell_defect_L1": 24.65818092860036
+        }
+      }
+    },
+    {
+      "order": 6,
+      "global_mean_phi": 1.0282154090116316,
+      "P": 3748.6785708746447,
+      "A": 2753.3119175093952,
+      "L": 959.6009387486724,
+      "k_balance": 1.0096327912884608,
+      "signed_global_defect": 3.83536605467134,
+      "symmetric_global_defect": 0.0005162235550331621,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "face_leakage": {
+        "0_low": 164.40355557910453,
+        "0_high": 163.88369996059402,
+        "1_low": 164.44555532314533,
+        "1_high": 163.5914073749969,
+        "2_low": 246.71111557746974,
+        "2_high": 56.5656049333619
+      },
+      "by_material": {
+        "REFL": {
+          "P": 0.0,
+          "A": 227.82871235799104,
+          "net_outward_current": -219.41425246355476,
+          "signed_defect": -8.414459894436277,
+          "symmetric_relative_defect": -0.01881406876415312,
+          "cell_defect_L1": 22.06351691457478
+        },
+        "FUEL_A": {
+          "P": 3196.210656851369,
+          "A": 1846.0978178511054,
+          "net_outward_current": 1289.5781498232052,
+          "signed_defect": 33.31013033025124,
+          "symmetric_relative_defect": 0.005283412494316533,
+          "cell_defect_L1": 66.47997153537658
+        },
+        "FUEL_B": {
+          "P": 552.4679140232753,
+          "A": 379.88067498719533,
+          "net_outward_current": 168.25798779192334,
+          "signed_defect": -0.3765384709418811,
+          "symmetric_relative_defect": -0.00034358810156770827,
+          "cell_defect_L1": 6.9681350855848265
+        },
+        "ROD": {
+          "P": 0.0,
+          "A": 299.50471231310325,
+          "net_outward_current": -278.8209464029014,
+          "signed_defect": -20.683765910201828,
+          "symmetric_relative_defect": -0.0357649113409974,
+          "cell_defect_L1": 20.68376591020186
+        }
+      }
+    }
+  ],
+  "fields": [
+    {
+      "reference": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_120x120x128.npz",
+      "normalization": "reference full-grid mean; model highest-order material Gauss mean",
+      "seed": 202610041,
+      "by_material": {
+        "REFL": {
+          "n": 4096,
+          "reference_cells": 1099776,
+          "relative_L2": 0.0053004351860881475,
+          "mean_relative_error": 0.008283824186579393,
+          "p99": 0.05265715305273418,
+          "sampled_max": 0.13568866940991392,
+          "mean_flux_ratio": 1.0033403776422192
+        },
+        "FUEL_A": {
+          "n": 4096,
+          "reference_cells": 482304,
+          "relative_L2": 0.004422580341331974,
+          "mean_relative_error": 0.005449196036921127,
+          "p99": 0.03464133169829412,
+          "sampled_max": 0.09414097712413186,
+          "mean_flux_ratio": 0.998922421667921
+        },
+        "FUEL_B": {
+          "n": 4096,
+          "reference_cells": 245760,
+          "relative_L2": 0.003594454508447223,
+          "mean_relative_error": 0.0037459064767427852,
+          "p99": 0.017847795664472917,
+          "sampled_max": 0.03677702357976977,
+          "mean_flux_ratio": 1.0002805046133232
+        },
+        "ROD": {
+          "n": 4096,
+          "reference_cells": 15360,
+          "relative_L2": 0.03572548940638481,
+          "mean_relative_error": 0.02756566731764265,
+          "p99": 0.08012961305950876,
+          "sampled_max": 0.11929692349205465,
+          "mean_flux_ratio": 0.9810982969884584
+        }
+      },
+      "stratified_global_relative_L2": 0.004630536762271114,
+      "k_ref": 1.011047187236337
+    },
+    {
+      "reference": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_240x240x256.npz",
+      "normalization": "reference full-grid mean; model highest-order material Gauss mean",
+      "seed": 202610041,
+      "by_material": {
+        "REFL": {
+          "n": 4096,
+          "reference_cells": 8798208,
+          "relative_L2": 0.005663688617649354,
+          "mean_relative_error": 0.008395906172234808,
+          "p99": 0.04957225278855249,
+          "sampled_max": 0.12323092275656189,
+          "mean_flux_ratio": 1.0035395775598
+        },
+        "FUEL_A": {
+          "n": 4096,
+          "reference_cells": 3858432,
+          "relative_L2": 0.004803327691928099,
+          "mean_relative_error": 0.006136707298794593,
+          "p99": 0.03786211882343891,
+          "sampled_max": 0.08019509857935396,
+          "mean_flux_ratio": 0.9985429138527903
+        },
+        "FUEL_B": {
+          "n": 4096,
+          "reference_cells": 1966080,
+          "relative_L2": 0.003656949612186771,
+          "mean_relative_error": 0.003834190046388154,
+          "p99": 0.01659319819267878,
+          "sampled_max": 0.035115886856695526,
+          "mean_flux_ratio": 1.00027273572458
+        },
+        "ROD": {
+          "n": 4096,
+          "reference_cells": 122880,
+          "relative_L2": 0.023832013049287944,
+          "mean_relative_error": 0.020280144511494222,
+          "p99": 0.0706167617072128,
+          "sampled_max": 0.10633055177595206,
+          "mean_flux_ratio": 0.9890735058150248
+        }
+      },
+      "stratified_global_relative_L2": 0.0048653537936707136,
+      "k_ref": 1.011138276486042
+    },
+    {
+      "reference": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_480x480x512.npz",
+      "normalization": "reference full-grid mean; model highest-order material Gauss mean",
+      "seed": 202610041,
+      "by_material": {
+        "REFL": {
+          "n": 4096,
+          "reference_cells": 70385664,
+          "relative_L2": 0.005809254466526363,
+          "mean_relative_error": 0.008391878762429198,
+          "p99": 0.04288257475370465,
+          "sampled_max": 0.18127276652683,
+          "mean_flux_ratio": 1.0036049928334227
+        },
+        "FUEL_A": {
+          "n": 4096,
+          "reference_cells": 30867456,
+          "relative_L2": 0.004924028170002083,
+          "mean_relative_error": 0.006092742645030213,
+          "p99": 0.03707607974623016,
+          "sampled_max": 0.07825830499629062,
+          "mean_flux_ratio": 0.9985926759762872
+        },
+        "FUEL_B": {
+          "n": 4096,
+          "reference_cells": 15728640,
+          "relative_L2": 0.003670372608330773,
+          "mean_relative_error": 0.0038751897959689186,
+          "p99": 0.017587211054120405,
+          "sampled_max": 0.03427280571310144,
+          "mean_flux_ratio": 1.0003489815149824
+        },
+        "ROD": {
+          "n": 4096,
+          "reference_cells": 983040,
+          "relative_L2": 0.02333825337385997,
+          "mean_relative_error": 0.019427293668906734,
+          "p99": 0.0718342656019255,
+          "sampled_max": 0.09954629828045783,
+          "mean_flux_ratio": 0.9914276462685472
+        }
+      },
+      "stratified_global_relative_L2": 0.00496441970884595,
+      "k_ref": 1.0111608129948553
+    }
+  ],
+  "normalization_refit": false,
+  "residual": {
+    "seed": 202610042,
+    "points": 15240,
+    "point_sha256": "81063ba051796ec3d12a96685d6f7361d62394f555d9313f15e179c4a5149440",
+    "definition": "angular-weighted dimensional residual RMS after scalar mean normalization; inverse length units; same point set and scale across arms",
+    "common_k": 1.0111608129948553,
+    "negative_angular_volume_fraction": 0.00010706018518518519,
+    "by_material": {
+      "REFL": {
+        "rms_self_k": 0.000561847204772199,
+        "rms_common_k": 0.000561847204772199,
+        "volume": 57996.0
+      },
+      "FUEL_B": {
+        "rms_self_k": 0.001137146742172402,
+        "rms_common_k": 0.0011373367752538302,
+        "volume": 12960.0
+      },
+      "FUEL_A": {
+        "rms_self_k": 0.003921058653839556,
+        "rms_common_k": 0.003920671486129937,
+        "volume": 25434.0
+      },
+      "ROD": {
+        "rms_self_k": 0.009282550695091542,
+        "rms_common_k": 0.009282550695091542,
+        "volume": 810.0
+      }
+    }
+  },
+  "wall_seconds": 666.8662135601044
+}

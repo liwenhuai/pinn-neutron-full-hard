@@ -1,0 +1,204 @@
+{
+  "github_single_file_limit_exclusive_bytes": 100000000,
+  "records": [
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s1_global/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s1_global",
+      "bytes": 147764764,
+      "sha256": null,
+      "hash_basis": "not recomputed for the curated release",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s1_global/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s1_global",
+      "bytes": 429006333,
+      "sha256": "02fab44731bdbec6c1bc6f280a35ff6c62f168e681369309204faa98b5733561",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s1_rod/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s1_rod",
+      "bytes": 147764764,
+      "sha256": null,
+      "hash_basis": "not recomputed for the curated release",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s1_rod/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s1_rod",
+      "bytes": 429006333,
+      "sha256": "f278c19451bd29c02a2d40d636e0e0edc613c30c1c35833f71e982f2494564e1",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s2_global/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s2_global",
+      "bytes": 147765245,
+      "sha256": "6d85b21b2c154b8d3f8c6a6fa3228373cf245941cd546db61e1d2711b87c1624",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s2_global/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s2_global",
+      "bytes": 429005518,
+      "sha256": "ed1128a525fb6cbac92662a48873c3d77a671b612c12837ccdb248ca142e4b92",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s2_rod/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s2_rod",
+      "bytes": 147765245,
+      "sha256": "6d85b21b2c154b8d3f8c6a6fa3228373cf245941cd546db61e1d2711b87c1624",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s2_rod/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s2_rod",
+      "bytes": 429007246,
+      "sha256": "84bc50a77031a5a3df10d1131d8bdd07fcf1eb3b6361e5f48bf81f808c8c1796",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s3_global/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s3_global",
+      "bytes": 147765245,
+      "sha256": "9882f1e946b944c0ccb298427fda8c31ef7a70d22bd4243c58ae55e64d2aff4b",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s3_global/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s3_global",
+      "bytes": 429008014,
+      "sha256": "07fccbe32a3b7df19e7fa62a12de001d437d13d9861a998621f3e1f7af0933ed",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s3_rod/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s3_rod",
+      "bytes": 147765245,
+      "sha256": "9882f1e946b944c0ccb298427fda8c31ef7a70d22bd4243c58ae55e64d2aff4b",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_20261214/large_s3_rod/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_20261214/large_s3_rod",
+      "bytes": 429007758,
+      "sha256": "8890545f7a824c78e2d903e1baf6cb8403c716749ed0387908bf570d3581b47e",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s4_global/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s4_global",
+      "bytes": 147765245,
+      "sha256": "857fd67382aaa06c03d19166a1bfdb4b86dd25095ea5ab94377515ad80e1b76a",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s4_global/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s4_global",
+      "bytes": 429006926,
+      "sha256": "607e05bf5158559887aeab52505dfdc3ba903a6576449e9f4321f2eeabaf292f",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s4_rod/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s4_rod",
+      "bytes": 147765245,
+      "sha256": "857fd67382aaa06c03d19166a1bfdb4b86dd25095ea5ab94377515ad80e1b76a",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s4_rod/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s4_rod",
+      "bytes": 429006141,
+      "sha256": "67d3f72ec2df8a1494ffa4dc03203cc624c717bdbf5e4ff49cca2cf2d8230430",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s5_global/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s5_global",
+      "bytes": 147765245,
+      "sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s5_global/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s5_global",
+      "bytes": 429005757,
+      "sha256": "30d6eabbb78e42f721f5bfd44a781eb148cb6580ac74e517ab523ed078caf376",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s5_rod/initial_random.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s5_rod",
+      "bytes": 147765245,
+      "sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+      "hash_basis": "job_finished.json initial_random_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_run_checkpoint",
+      "source_relative": "CASE10/results/six_vacuum/large_independent_extension_20261219/large_s5_rod/outer_200.pt",
+      "public_run_dir": "case10/runs/large_independent_extension_20261219/large_s5_rod",
+      "bytes": 429007054,
+      "sha256": "82c667c0a2bbf84a9c966a61fe639aeaf65c1fe5bf5ec44499610c266ac9accc",
+      "hash_basis": "unified_physics.json checkpoint_sha256",
+      "github_included": false
+    },
+    {
+      "kind": "large_reference",
+      "source_relative": "CASE10/results/six_vacuum/reference_6V_s4_480x480x512.npz",
+      "public_run_dir": null,
+      "bytes": 23592978432,
+      "sha256": null,
+      "hash_basis": "not recomputed for the curated release",
+      "github_included": false
+    },
+    {
+      "kind": "large_reference",
+      "source_relative": "EAAI_revision/results/audit_refs/reference_6V_s4_480x480x512.npz",
+      "public_run_dir": null,
+      "bytes": 614084619,
+      "sha256": "6334d59936afc90eabac5e3a730bc101187646f227999d0f4bd45ce86b405f97",
+      "hash_basis": "compact_reference_manifest.json",
+      "github_included": false
+    }
+  ],
+  "note": "These files remain in the authors' full archive. Null hashes were not recomputed merely for this curated release; no hash is guessed."
+}

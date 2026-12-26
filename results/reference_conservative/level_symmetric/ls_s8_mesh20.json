@@ -1,0 +1,90 @@
+{
+  "name": "ls_s8_mesh20",
+  "quadrature": {
+    "order": 8,
+    "direction_count": 80,
+    "weight_sum": 12.566370614359172,
+    "moment_x2": 4.188790286744042,
+    "moment_x4": 2.513274302507193,
+    "min_abs_component": 0.2182179
+  },
+  "mesh": 20,
+  "k_eff": 0.4825519177947507,
+  "iterations": 52,
+  "wall_seconds": 0.36672639999960666,
+  "balance": {
+    "production": 1.0,
+    "absorption": 0.4190008174119725,
+    "leakage": 1.6533150225532927,
+    "k_balance": 0.48255192606970637,
+    "relative_balance_residual": 1.714832171537607e-08,
+    "vacuum_face_leakage": {
+      "right": 0.5511050075177644,
+      "top": 0.5511050075177644,
+      "back": 0.5511050075177639
+    }
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "k_eff": 0.42137687146101116,
+      "delta_k": 0.5786231285389889,
+      "max_relative_delta_phi": 0.6944335228577246
+    },
+    {
+      "iteration": 2,
+      "k_eff": 0.31526595189994205,
+      "delta_k": 0.1061109195610691,
+      "max_relative_delta_phi": 0.9555890130900733
+    },
+    {
+      "iteration": 3,
+      "k_eff": 0.3416365119685554,
+      "delta_k": 0.026370560068613325,
+      "max_relative_delta_phi": 0.42305407455009614
+    },
+    {
+      "iteration": 4,
+      "k_eff": 0.3877823621106406,
+      "delta_k": 0.04614585014208522,
+      "max_relative_delta_phi": 0.3473863549611137
+    },
+    {
+      "iteration": 5,
+      "k_eff": 0.4233033089504509,
+      "delta_k": 0.035520946839810275,
+      "max_relative_delta_phi": 0.22705542766510475
+    },
+    {
+      "iteration": 10,
+      "k_eff": 0.46873293964779145,
+      "delta_k": 0.00414855965393629,
+      "max_relative_delta_phi": 0.040507401492198045
+    },
+    {
+      "iteration": 20,
+      "k_eff": 0.48194364674506013,
+      "delta_k": 0.00022566922781219745,
+      "max_relative_delta_phi": 0.001875544391573451
+    },
+    {
+      "iteration": 30,
+      "k_eff": 0.4825262940647765,
+      "delta_k": 9.555321410337214e-06,
+      "max_relative_delta_phi": 7.955621155239196e-05
+    },
+    {
+      "iteration": 40,
+      "k_eff": 0.48255086116797763,
+      "delta_k": 4.026591303163407e-07,
+      "max_relative_delta_phi": 3.354380775770324e-06
+    },
+    {
+      "iteration": 50,
+      "k_eff": 0.4825518964249125,
+      "delta_k": 1.6968494664926226e-08,
+      "max_relative_delta_phi": 1.4136557772377967e-07
+    }
+  ],
+  "conservation_gate_passed": true
+}

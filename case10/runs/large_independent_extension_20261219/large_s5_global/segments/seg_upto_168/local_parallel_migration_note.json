@@ -1,0 +1,13 @@
+{
+  "event": "l20_to_local_three_2080ti_parallel_resume",
+  "time_local": "2026-12-24",
+  "job": "large_s5_global",
+  "resumed_from_outer": 168,
+  "remaining_outer": 32,
+  "checkpoint_sha256": "704c35f7a45f68541a3baa976ad6490e4a02a8a1c74d4444f8edc85ca70f89ad",
+  "previous_execution": "L20 GPU0, single-process continuous segments",
+  "new_execution": "local GPU1/2/3, three RTX 2080 Ti, WORLD_SIZE=3, Windows CPU Gloo",
+  "scientific_arguments": "reconstructed from latest remote run.json; unchanged",
+  "equivalence_basis": "identical seeded global sampling, disjoint shards, SUM gradients",
+  "same_trajectory_not_fresh_seed": true
+}

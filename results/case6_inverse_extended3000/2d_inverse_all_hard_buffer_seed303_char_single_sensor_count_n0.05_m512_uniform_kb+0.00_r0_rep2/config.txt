@@ -1,0 +1,63 @@
+amp_dtype: bf16
+angle_method: standard_sn
+bc_bottom: R
+bc_left: R
+bc_mode: all_hard_buffer
+bc_right: V
+bc_top: V
+boundary_sample_ratio: 0.15
+compile: False
+delta: 0.02
+epochs: 3000
+fourier_dim: 64
+fourier_sigma: 1.0
+gpu: 0
+gpus: 2
+grad_clip: 10.0
+infer_regions: [0]
+interface_sample_ratio: 0.15
+interfaces_x: [0.5]
+interfaces_y: [0.5]
+keff_bias: 0.0
+keff_ref: 0.0
+log_freq: 100
+lr: 0.001
+measurement_layout: uniform
+n_bc_per_face: 500
+n_hidden: 256
+n_interior: 2000
+n_layers: 4
+n_leak_sample: 500
+n_measurements: 512
+noise_level: 0.05
+nu_sigma_f: [0.8, 0.0, 0.7, 0.0]
+nu_sigma_f_init: [0.5]
+output: inverse_output.npz
+pde_chunk_size: 200
+plot_freq: 3001
+ref_path: .\EAAI_revision\case6_inverse\sn_2d_reference.npz
+run_tag: single_sensor_count_n0.05_m512_uniform_kb+0.00_r0_rep2
+save_dir: .\EAAI_revision\results\case6_inverse_extended3000
+save_freq: 200
+seed: 303
+sigma_s: [0.7, 0.75, 0.65, 0.7]
+sigma_s_model_bias: 0.0
+sigma_t: [1.0, 0.8, 0.9, 0.7]
+sigma_t_model_bias: 0.0
+sn_order: 8
+target_sensor_fraction: 0.1
+vacuum_mode: char
+w_bc: 200.0
+w_if: 200.0
+w_keff: 10.0
+w_meas: 500.0
+w_pde: 1.0
+weight_decay: 1e-05
+x_end: 1.0
+y_end: 1.0
+
+case_dir: .\EAAI_revision\results\case6_inverse_extended3000\2d_inverse_all_hard_buffer_seed303_char_single_sensor_count_n0.05_m512_uniform_kb+0.00_r0_rep2
+infer_regions: [0]
+final_nu_sigma_f: [0.7956279516220093]
+true_nu_sigma_f: [0.8]
+keff_ref: 0.547210; used: 0.547210

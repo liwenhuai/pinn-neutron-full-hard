@@ -1,0 +1,7 @@
+{
+  "status": "stopped_at_saved_outer",
+  "completed_outer": 37,
+  "planned_outer": 200,
+  "stop_file": "<REMOTE_HOME>/eaai_case10/CASE10/results/six_vacuum/large_independent_extension_20261219/STOP_EXTENSION",
+  "time_budget_reached": true
+}

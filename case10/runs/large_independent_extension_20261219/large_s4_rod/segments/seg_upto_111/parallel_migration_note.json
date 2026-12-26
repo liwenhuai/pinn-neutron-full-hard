@@ -1,0 +1,12 @@
+{
+  "event": "local_single_to_three_2080ti_parallel_resume",
+  "time_local": "2026-12-23",
+  "resumed_from_outer": 111,
+  "remaining_outer": 89,
+  "checkpoint_sha256": "492b2adbb95375e1a8579c3b72441c2e39e3cc5be33ecc9a61766e83aac1449d",
+  "previous_execution": "L20 GPU1 through outer 46; local GPU1 single-process through current outer",
+  "new_execution": "local GPU1/2/3, three RTX 2080 Ti, WORLD_SIZE=3, Windows CPU Gloo",
+  "scientific_arguments": "identical; global batch and total sampling budget unchanged",
+  "equivalence_basis": "recovery_parallel.py: identical seeded global sampling, disjoint shards, SUM gradients",
+  "stop_file": ".\\CASE10\\results\\six_vacuum\\large_independent_extension_20261219\\large_s4_rod\\STOP_LOCAL"
+}

@@ -1,0 +1,1343 @@
+{
+  "reference": {
+    "path": ".\\EAAI_revision\\results\\reference_conservative\\product_s32\\product_s32_mesh80.npz",
+    "k_eff": 0.4834699558770621
+  },
+  "records": [
+    {
+      "name": "3d_v8_all_hard_buffer_seed1500_method_iterative_ie_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed1500_method_iterative_ie_SN4",
+      "seed": 1500,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 4,
+      "config_n_interior": 10000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": false,
+      "checkpoint_state_sha256": "884ac9873c949f26d03eff1b6a6cd467c62450cac822173cb9056a063dba55a1",
+      "k_eff": 0.4803975224494934,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -635.4962475372419,
+      "normalized_flux_relative_l2": 0.038998001396601416,
+      "region_flux_relative_l2": {
+        "0": 0.02755725034416324,
+        "1": 0.04331626019800055,
+        "2": 0.04425888412042227,
+        "3": 0.04837602189774884,
+        "4": 0.044434595010008994,
+        "5": 0.0520473749557819,
+        "6": 0.05037408889600997,
+        "7": 0.06289544479355114
+      },
+      "angular_residual_rms": 0.04225915794495302,
+      "angular_residual_relative_l2": 1.1033892287449005,
+      "region_angular_residual_rms": {
+        "0": 0.05478948026886658,
+        "1": 0.04268645453568026,
+        "2": 0.04171220802222886,
+        "3": 0.04077607979789562,
+        "4": 0.04026122070329588,
+        "5": 0.0393061890741065,
+        "6": 0.04209971734043569,
+        "7": 0.033492466597805665
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.051177961893434404,
+          "relative_to_source_rms": 0.7474056406706228,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.059454446105054834,
+          "relative_to_source_rms": 0.22013038195507628,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.07004761316898542,
+          "relative_to_source_rms": 0.8938039926407014,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.05097140273527008,
+          "relative_to_source_rms": 0.31211502238160815,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.028755009265818168,
+          "relative_to_source_rms": 0.14955815241745604,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.4685348833152689,
+      "absorption": 0.1967295679794965,
+      "leakage": 0.7773552355262278,
+      "k_balance": 0.4810000952987001,
+      "balance_abs_gap": 0.0006025728492066729,
+      "relative_balance_residual": 0.0012527499580482836,
+      "angular_flux_min": -4.1147764037965725e-05,
+      "angular_negative_fraction": 0.000163,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.774148653883172,
+        "leakage_std": 0.001698502239856183,
+        "leakage_relative_std": 0.0021940259552689304,
+        "leakage_reference": 0.7773552355262278
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed2000_method_iterative_char_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed2000_method_iterative_char_SN6",
+      "seed": 2000,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "04594ab9dafff9c6dc8c1fe1bc476eb5f8dfdfcd0b7bc99f0cd92adfd7be6839",
+      "k_eff": 0.47512373328208923,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1726.31670148603,
+      "normalized_flux_relative_l2": 0.021459557704747143,
+      "region_flux_relative_l2": {
+        "0": 0.01895508292107937,
+        "1": 0.024593728862201535,
+        "2": 0.02617918702969769,
+        "3": 0.019090400749798998,
+        "4": 0.02533307014381393,
+        "5": 0.018723077286495804,
+        "6": 0.0174509754720751,
+        "7": 0.039482132081944184
+      },
+      "angular_residual_rms": 0.039964319454147135,
+      "angular_residual_relative_l2": 1.4899869227073081,
+      "region_angular_residual_rms": {
+        "0": 0.05769029673496288,
+        "1": 0.03943471997997778,
+        "2": 0.04026471525808344,
+        "3": 0.03470714167254144,
+        "4": 0.03955233949980154,
+        "5": 0.03466676812773125,
+        "6": 0.035054371853118264,
+        "7": 0.03275809551788873
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.042061629821367894,
+          "relative_to_source_rms": 0.581956051638447,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.061323101213738504,
+          "relative_to_source_rms": 0.2313407682578567,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.056292749382379416,
+          "relative_to_source_rms": 0.6797394554291416,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.04966302864855701,
+          "relative_to_source_rms": 0.30541321069136856,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.02677384157932412,
+          "relative_to_source_rms": 0.14062432482003803,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.4677059785913431,
+      "absorption": 0.1964944002272915,
+      "leakage": 0.78705519084624,
+      "k_balance": 0.4755286188272908,
+      "balance_abs_gap": 0.00040488554520157205,
+      "relative_balance_residual": 0.0008514430660347476,
+      "angular_flux_min": -0.007062769973026892,
+      "angular_negative_fraction": 0.0034198333333333333,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7837721483042938,
+        "leakage_std": 0.0015265189659953496,
+        "leakage_relative_std": 0.001947656559751457,
+        "leakage_reference": 0.78705519084624
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed2000_method_iterative_ie_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed2000_method_iterative_ie_SN6",
+      "seed": 2000,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "86a72ed4c1534e7651c870925b713fba6937fce11a4fc7f54d7331563efa805e",
+      "k_eff": 0.48584607243537903,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": 491.47139950122084,
+      "normalized_flux_relative_l2": 0.026814254225726076,
+      "region_flux_relative_l2": {
+        "0": 0.013385628875464675,
+        "1": 0.030351728732719307,
+        "2": 0.03305257999726244,
+        "3": 0.033696539621381964,
+        "4": 0.030452971319446943,
+        "5": 0.03546190894179071,
+        "6": 0.0460870584605799,
+        "7": 0.04677481983448493
+      },
+      "angular_residual_rms": 0.051308947668186375,
+      "angular_residual_relative_l2": 1.9156533753588214,
+      "region_angular_residual_rms": {
+        "0": 0.06172781996347201,
+        "1": 0.05083036397462058,
+        "2": 0.05013335834167568,
+        "3": 0.051958579515677304,
+        "4": 0.048542091423720284,
+        "5": 0.047601960639990726,
+        "6": 0.05433392922300217,
+        "7": 0.04335101454437037
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.06688763639256223,
+          "relative_to_source_rms": 0.971690293606595,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.06720841906355335,
+          "relative_to_source_rms": 0.2512413931519661,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.09188113435722293,
+          "relative_to_source_rms": 1.1580115932921,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.060984845475278604,
+          "relative_to_source_rms": 0.3782171858573428,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.03534261485056622,
+          "relative_to_source_rms": 0.18619816145466003,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.4680095353955816,
+      "absorption": 0.19658116583560692,
+      "leakage": 0.772063773393507,
+      "k_balance": 0.4831590156946901,
+      "balance_abs_gap": 0.00268705674068892,
+      "relative_balance_residual": -0.005561433510301806,
+      "angular_flux_min": -0.00045504770493639537,
+      "angular_negative_fraction": 0.00014,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.768662483560026,
+        "leakage_std": 0.0015463022079874101,
+        "leakage_relative_std": 0.0020116790412689073,
+        "leakage_reference": 0.772063773393507
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed20_method_iterative_char_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed20_method_iterative_char_SN4",
+      "seed": 20,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "char",
+      "config_n_layers": 4,
+      "config_n_interior": 10000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": false,
+      "checkpoint_state_sha256": "82328faf01de06499a0aab39e20f50141b1e92d840f3b442fde92c36fd4db254",
+      "k_eff": 0.4739745855331421,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1964.004221667605,
+      "normalized_flux_relative_l2": 0.033944261088895825,
+      "region_flux_relative_l2": {
+        "0": 0.02378649154812415,
+        "1": 0.040265664914248496,
+        "2": 0.04238101674669298,
+        "3": 0.04040037799339166,
+        "4": 0.04092404984471198,
+        "5": 0.04084927038172012,
+        "6": 0.039975286119498056,
+        "7": 0.054096763564099766
+      },
+      "angular_residual_rms": 0.03418112868169281,
+      "angular_residual_relative_l2": 0.891028477575541,
+      "region_angular_residual_rms": {
+        "0": 0.0494751078572927,
+        "1": 0.03376945412022846,
+        "2": 0.0334512712812937,
+        "3": 0.02975101241626694,
+        "4": 0.03430244432599878,
+        "5": 0.02940951110335291,
+        "6": 0.029886844924412476,
+        "7": 0.02863081058626606
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.03477916191535146,
+          "relative_to_source_rms": 0.494025630410442,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.051032805130020724,
+          "relative_to_source_rms": 0.18947778278785093,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.047799231551163134,
+          "relative_to_source_rms": 0.5979402739067684,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.043898665481927314,
+          "relative_to_source_rms": 0.2674280845175254,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.02307591346209559,
+          "relative_to_source_rms": 0.11977039631903186,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.46776318866258515,
+      "absorption": 0.19648815373362413,
+      "leakage": 0.7880925801220995,
+      "k_balance": 0.47508870789170776,
+      "balance_abs_gap": 0.0011141223585656723,
+      "relative_balance_residual": 0.0023450828025565543,
+      "angular_flux_min": -0.005318774552890239,
+      "angular_negative_fraction": 0.0026516666666666668,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7849151616890273,
+        "leakage_std": 0.001686697840575325,
+        "leakage_relative_std": 0.002148891909471831,
+        "leakage_reference": 0.7880925801220995
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed20_method_iterative_ie_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed20_method_iterative_ie_SN4",
+      "seed": 20,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 4,
+      "config_n_interior": 10000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": false,
+      "checkpoint_state_sha256": "a587de73f5dde35c06c84b9c3d18d7e0ad6459879ec03f48cfe2eb195661c142",
+      "k_eff": 0.48371240496635437,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": 50.14770542513799,
+      "normalized_flux_relative_l2": 0.04031830735361152,
+      "region_flux_relative_l2": {
+        "0": 0.02856103600368057,
+        "1": 0.046667426845581644,
+        "2": 0.04563720042508165,
+        "3": 0.05201063219505086,
+        "4": 0.04545528418343901,
+        "5": 0.05070817943492793,
+        "6": 0.05264783766270059,
+        "7": 0.061790182170040335
+      },
+      "angular_residual_rms": 0.043940079902814,
+      "angular_residual_relative_l2": 1.1520593030897457,
+      "region_angular_residual_rms": {
+        "0": 0.052232684903626224,
+        "1": 0.041093082898795937,
+        "2": 0.0457826955640939,
+        "3": 0.046893782475108496,
+        "4": 0.04378791971069097,
+        "5": 0.042322095368284615,
+        "6": 0.04189168211864407,
+        "7": 0.0356428589332799
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.057172618615551535,
+          "relative_to_source_rms": 0.8402203719105092,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.05764020815784168,
+          "relative_to_source_rms": 0.21424060416098115,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.08247418414171348,
+          "relative_to_source_rms": 1.0653159335022961,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.052139325931748505,
+          "relative_to_source_rms": 0.32056375820666905,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.029698705198958734,
+          "relative_to_source_rms": 0.15512847384159023,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.4683131195010159,
+      "absorption": 0.19665831955646626,
+      "leakage": 0.7787940548055166,
+      "k_balance": 0.48009839517518926,
+      "balance_abs_gap": 0.003614009791165107,
+      "relative_balance_residual": -0.0075276439735783105,
+      "angular_flux_min": -0.00031756642665455617,
+      "angular_negative_fraction": 0.00014766666666666666,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7755801618707073,
+        "leakage_std": 0.0016838593054013685,
+        "leakage_relative_std": 0.0021710964103824966,
+        "leakage_reference": 0.7787940548055166
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed2111_method_iterative_char_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed2111_method_iterative_char_SN6",
+      "seed": 2111,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "4a59a2be7e915e1cc7820794ec4c9d6ce945d3acdcbe9ffac0bad9e492c32b43",
+      "k_eff": 0.4750848114490509,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1734.3672189101628,
+      "normalized_flux_relative_l2": 0.021389025367060905,
+      "region_flux_relative_l2": {
+        "0": 0.019155030480406367,
+        "1": 0.024530727677692706,
+        "2": 0.026550742622910472,
+        "3": 0.018095156256972545,
+        "4": 0.02426434152893295,
+        "5": 0.01809401384993306,
+        "6": 0.01875078943191499,
+        "7": 0.03798201470315205
+      },
+      "angular_residual_rms": 0.040317139009643725,
+      "angular_residual_relative_l2": 1.5036340058870952,
+      "region_angular_residual_rms": {
+        "0": 0.0583487668064826,
+        "1": 0.03977698578213874,
+        "2": 0.03807879565239768,
+        "3": 0.03431756726881123,
+        "4": 0.03935760918549826,
+        "5": 0.03567887238843453,
+        "6": 0.03533971921396343,
+        "7": 0.03630973982579467
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.043569586419306264,
+          "relative_to_source_rms": 0.6025411901206685,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.060929513318956824,
+          "relative_to_source_rms": 0.22984554458977038,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.053968177861063844,
+          "relative_to_source_rms": 0.6525934092908938,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.04980439927887787,
+          "relative_to_source_rms": 0.3064968973800236,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.02731928281665121,
+          "relative_to_source_rms": 0.14354955237671374,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.4675512933300437,
+      "absorption": 0.19644465756146093,
+      "leakage": 0.7870127090222894,
+      "k_balance": 0.47541592469247873,
+      "balance_abs_gap": 0.00033111324342782744,
+      "relative_balance_residual": 0.000696470661225859,
+      "angular_flux_min": -0.005702113262471638,
+      "angular_negative_fraction": 0.0037771666666666665,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7837068084429749,
+        "leakage_std": 0.0015269496957951486,
+        "leakage_relative_std": 0.0019483685471979085,
+        "leakage_reference": 0.7870127090222894
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed2111_method_iterative_ie_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed2111_method_iterative_ie_SN6",
+      "seed": 2111,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "99309a4d5ba53e0609b26330b6649768008d56c5f0318092db51fe4ee0c3836b",
+      "k_eff": 0.48377737402915955,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": 63.58578198303195,
+      "normalized_flux_relative_l2": 0.024772087019853305,
+      "region_flux_relative_l2": {
+        "0": 0.010293346481829899,
+        "1": 0.030566704711168336,
+        "2": 0.03130766659643281,
+        "3": 0.03457691909956461,
+        "4": 0.029893841133719005,
+        "5": 0.04139760404803223,
+        "6": 0.03065737630139501,
+        "7": 0.040870856297609046
+      },
+      "angular_residual_rms": 0.05026776869755042,
+      "angular_residual_relative_l2": 1.8762459370370255,
+      "region_angular_residual_rms": {
+        "0": 0.06266719752893501,
+        "1": 0.04921633907588091,
+        "2": 0.04929879670894607,
+        "3": 0.048788261643781035,
+        "4": 0.04788547933008833,
+        "5": 0.05242628570315544,
+        "6": 0.047889027597295755,
+        "7": 0.041470513883879186
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.06463805737121085,
+          "relative_to_source_rms": 0.9309641333693974,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.06866491725131323,
+          "relative_to_source_rms": 0.25701228941340937,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.08625693783875647,
+          "relative_to_source_rms": 1.085234357535487,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.058971586718379494,
+          "relative_to_source_rms": 0.36496445860768895,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.034408575647126606,
+          "relative_to_source_rms": 0.1812248437343416,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.46772821076802423,
+      "absorption": 0.19649680475786044,
+      "leakage": 0.773990710092817,
+      "k_balance": 0.48195180629396406,
+      "balance_abs_gap": 0.001825567735195488,
+      "relative_balance_residual": -0.0037878636646959626,
+      "angular_flux_min": -5.760660153377403e-05,
+      "angular_negative_fraction": 0.00012633333333333333,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.770449822653045,
+        "leakage_std": 0.0015411893373449192,
+        "leakage_relative_std": 0.002000376003771189,
+        "leakage_reference": 0.773990710092817
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed3000_method_iterative_char_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed3000_method_iterative_char_SN6",
+      "seed": 3000,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "5e86644b24f7d6a375a441417a415e26598bc969c02fbc608114ada9b5a645ce",
+      "k_eff": 0.4754771888256073,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1653.2086336068453,
+      "normalized_flux_relative_l2": 0.02181555759334424,
+      "region_flux_relative_l2": {
+        "0": 0.01949106803627737,
+        "1": 0.02631003413456602,
+        "2": 0.02553226071800182,
+        "3": 0.017518764653547268,
+        "4": 0.026259723977772192,
+        "5": 0.017938457726745877,
+        "6": 0.018920808583864832,
+        "7": 0.03827994327969091
+      },
+      "angular_residual_rms": 0.03965221429760641,
+      "angular_residual_relative_l2": 1.480070393082537,
+      "region_angular_residual_rms": {
+        "0": 0.05876516426992648,
+        "1": 0.040550229906281494,
+        "2": 0.03819494083297092,
+        "3": 0.03437282672593878,
+        "4": 0.039095953511525575,
+        "5": 0.03450101152216784,
+        "6": 0.03300330415312816,
+        "7": 0.032130093807599056
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.04074719341159512,
+          "relative_to_source_rms": 0.5641645494794084,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.061998613435262556,
+          "relative_to_source_rms": 0.23410368456679362,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.052963443774094676,
+          "relative_to_source_rms": 0.6417281935169864,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.049276736857466835,
+          "relative_to_source_rms": 0.3033594942698794,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.026604559172140243,
+          "relative_to_source_rms": 0.13992197986858879,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.4674248682443654,
+      "absorption": 0.19640544117785572,
+      "leakage": 0.7867711212721571,
+      "k_balance": 0.47542311940346976,
+      "balance_abs_gap": 5.406942213753707e-05,
+      "relative_balance_residual": -0.00011372905508963299,
+      "angular_flux_min": -0.00769506946100294,
+      "angular_negative_fraction": 0.003190333333333333,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7834754099438866,
+        "leakage_std": 0.0015313917345909508,
+        "leakage_relative_std": 0.0019546136549462743,
+        "leakage_reference": 0.7867711212721571
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed3000_method_iterative_ie_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed3000_method_iterative_ie_SN6",
+      "seed": 3000,
+      "sn_order": 6,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "0a6ecd0c3d2b21c8c4120e7be08fcc488b383f4dc7699e5ce47122699af05940",
+      "k_eff": 0.4839581251144409,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": 100.9719903883654,
+      "normalized_flux_relative_l2": 0.0247462356459052,
+      "region_flux_relative_l2": {
+        "0": 0.009905851754919493,
+        "1": 0.030052521964646955,
+        "2": 0.031069367386146386,
+        "3": 0.03495454214136187,
+        "4": 0.031637355904866916,
+        "5": 0.038162619848747324,
+        "6": 0.03365884245826064,
+        "7": 0.04057092074392171
+      },
+      "angular_residual_rms": 0.04877965555835013,
+      "angular_residual_relative_l2": 1.8220603032459084,
+      "region_angular_residual_rms": {
+        "0": 0.06340272026032696,
+        "1": 0.04992406607280275,
+        "2": 0.04885907619207066,
+        "3": 0.04815386265616776,
+        "4": 0.04789779901730146,
+        "5": 0.044908397337085314,
+        "6": 0.04417750781989348,
+        "7": 0.03942970640473576
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.059483824320125674,
+          "relative_to_source_rms": 0.8577023415106896,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.06934996752568984,
+          "relative_to_source_rms": 0.2599286746183942,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.08282867131788527,
+          "relative_to_source_rms": 1.0435764113172816,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.05752803775665492,
+          "relative_to_source_rms": 0.3563043922631656,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.033297078374117564,
+          "relative_to_source_rms": 0.17544480684069433,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.46748147469337653,
+      "absorption": 0.1964207239699099,
+      "leakage": 0.7742015379979061,
+      "k_balance": 0.4816306950817468,
+      "balance_abs_gap": 0.0023274300326941444,
+      "relative_balance_residual": -0.004832395560459698,
+      "angular_flux_min": -0.00027548410670760694,
+      "angular_negative_fraction": 0.00013833333333333333,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7708016483556256,
+        "leakage_std": 0.0015321369670571227,
+        "leakage_relative_std": 0.0019877188513097717,
+        "leakage_reference": 0.7742015379979061
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed30_method_iterative_ie_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed30_method_iterative_ie_SN4",
+      "seed": 30,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "",
+      "config_n_layers": 4,
+      "config_n_interior": 10000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": false,
+      "checkpoint_state_sha256": "a587de73f5dde35c06c84b9c3d18d7e0ad6459879ec03f48cfe2eb195661c142",
+      "k_eff": 0.48371240496635437,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": 50.14770542513799,
+      "normalized_flux_relative_l2": 0.04031830735361152,
+      "region_flux_relative_l2": {
+        "0": 0.02856103600368057,
+        "1": 0.046667426845581644,
+        "2": 0.04563720042508165,
+        "3": 0.05201063219505086,
+        "4": 0.04545528418343901,
+        "5": 0.05070817943492793,
+        "6": 0.05264783766270059,
+        "7": 0.061790182170040335
+      },
+      "angular_residual_rms": 0.043940079902814,
+      "angular_residual_relative_l2": 1.1520593030897457,
+      "region_angular_residual_rms": {
+        "0": 0.052232684903626224,
+        "1": 0.041093082898795937,
+        "2": 0.0457826955640939,
+        "3": 0.046893782475108496,
+        "4": 0.04378791971069097,
+        "5": 0.042322095368284615,
+        "6": 0.04189168211864407,
+        "7": 0.0356428589332799
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.057172618615551535,
+          "relative_to_source_rms": 0.8402203719105092,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.05764020815784168,
+          "relative_to_source_rms": 0.21424060416098115,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.08247418414171348,
+          "relative_to_source_rms": 1.0653159335022961,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.052139325931748505,
+          "relative_to_source_rms": 0.32056375820666905,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.029698705198958734,
+          "relative_to_source_rms": 0.15512847384159023,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.4683131195010159,
+      "absorption": 0.19665831955646626,
+      "leakage": 0.7787940548055166,
+      "k_balance": 0.48009839517518926,
+      "balance_abs_gap": 0.003614009791165107,
+      "relative_balance_residual": -0.0075276439735783105,
+      "angular_flux_min": -0.00031756642665455617,
+      "angular_negative_fraction": 0.00014766666666666666,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7755801618707073,
+        "leakage_std": 0.0016838593054013685,
+        "leakage_relative_std": 0.0021710964103824966,
+        "leakage_reference": 0.7787940548055166
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed3111_method_iterative_char_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed3111_method_iterative_char_SN4",
+      "seed": 3111,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "a52545daa29558d6865fc470dbb95709727f1f60cac46eaf2a996d6edc095e69",
+      "k_eff": 0.474528968334198,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1849.3367445437777,
+      "normalized_flux_relative_l2": 0.03352491252379388,
+      "region_flux_relative_l2": {
+        "0": 0.023262539629109766,
+        "1": 0.0399684445537151,
+        "2": 0.04081420440140015,
+        "3": 0.039824239524533435,
+        "4": 0.04144892188139418,
+        "5": 0.040038619186975676,
+        "6": 0.03899378809585793,
+        "7": 0.05712919999712311
+      },
+      "angular_residual_rms": 0.03455383079124996,
+      "angular_residual_relative_l2": 0.9002738630947437,
+      "region_angular_residual_rms": {
+        "0": 0.04826483935423994,
+        "1": 0.03441030058772882,
+        "2": 0.033721897183424214,
+        "3": 0.030650598574837328,
+        "4": 0.0344393926110285,
+        "5": 0.029243377133589092,
+        "6": 0.03267841091618451,
+        "7": 0.02919628952672046
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.03672689409598559,
+          "relative_to_source_rms": 0.5219282970096114,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.0515702611052724,
+          "relative_to_source_rms": 0.1913321813635107,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.04971458252413224,
+          "relative_to_source_rms": 0.6202656379334355,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.04367071944382745,
+          "relative_to_source_rms": 0.26607790115526897,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.02330919635584876,
+          "relative_to_source_rms": 0.1209142983041475,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.46840177293114715,
+      "absorption": 0.19668719788249223,
+      "leakage": 0.7876964958632064,
+      "k_balance": 0.47583251927794734,
+      "balance_abs_gap": 0.001303550943749343,
+      "relative_balance_residual": 0.002739516302348181,
+      "angular_flux_min": -0.004187592580790425,
+      "angular_negative_fraction": 0.0030703333333333333,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7845836983917647,
+        "leakage_std": 0.0016957038574633907,
+        "leakage_relative_std": 0.0021612784728248053,
+        "leakage_reference": 0.7876964958632064
+      }
+    },
+    {
+      "name": "3d_v8_all_hard_buffer_seed3111_method_iterative_ie_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed3111_method_iterative_ie_SN4",
+      "seed": 3111,
+      "sn_order": 4,
+      "bc_mode": "all_hard_buffer",
+      "vacuum_mode": "ie",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "9669c55501b4f5e7ca114f0bc9dbe4e8c2c7c2c1dc10373422c03fcf15e44b1f",
+      "k_eff": 0.4782882034778595,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -1071.7837450317652,
+      "normalized_flux_relative_l2": 0.036922387452562266,
+      "region_flux_relative_l2": {
+        "0": 0.02535296130008374,
+        "1": 0.042408061537505745,
+        "2": 0.04295465727334449,
+        "3": 0.049140490481254906,
+        "4": 0.04375005474679937,
+        "5": 0.047870578571506846,
+        "6": 0.046651583899041775,
+        "7": 0.05127551866610001
+      },
+      "angular_residual_rms": 0.04165602690639061,
+      "angular_residual_relative_l2": 1.0872425901647669,
+      "region_angular_residual_rms": {
+        "0": 0.05382863374149754,
+        "1": 0.04146051638049781,
+        "2": 0.0407119685425485,
+        "3": 0.04061274854509421,
+        "4": 0.04101164413315333,
+        "5": 0.03923910854452913,
+        "6": 0.04195890681373795,
+        "7": 0.031244650904106545
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.050573759141082975,
+          "relative_to_source_rms": 0.7336912120767003,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.0588379524760331,
+          "relative_to_source_rms": 0.2180778514950945,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.07521409694585446,
+          "relative_to_source_rms": 0.9625271113347463,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.049808387652010434,
+          "relative_to_source_rms": 0.30429551447712283,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.02795498654480542,
+          "relative_to_source_rms": 0.14533600744984815,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.4680407561926023,
+      "absorption": 0.1965760710118164,
+      "leakage": 0.7809663053846074,
+      "k_balance": 0.47879331627337784,
+      "balance_abs_gap": 0.0005051127955183476,
+      "relative_balance_residual": 0.001054970439959016,
+      "angular_flux_min": -0.00024080804344228424,
+      "angular_negative_fraction": 0.00013366666666666667,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7776622604114842,
+        "leakage_std": 0.001676378094417899,
+        "leakage_relative_std": 0.002155663428402553,
+        "leakage_reference": 0.7809663053846074
+      }
+    },
+    {
+      "name": "3d_v8_all_soft_seed100_method_iterative_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_soft_seed100_method_iterative_SN4",
+      "seed": 100,
+      "sn_order": 4,
+      "bc_mode": "all_soft",
+      "vacuum_mode": "",
+      "config_n_layers": 4,
+      "config_n_interior": 10000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": false,
+      "checkpoint_state_sha256": "bc548639d22b1125191bbc37b8c3c512e16d7fa49f3fa69b27a848b598355ff6",
+      "k_eff": 0.30209511518478394,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -37515.22478025472,
+      "normalized_flux_relative_l2": 2.2625833993456226,
+      "region_flux_relative_l2": {
+        "0": 0.9730970128539517,
+        "1": 0.7846625766610681,
+        "2": 0.7423288392403403,
+        "3": 7.965826055848769,
+        "4": 0.9436236743002403,
+        "5": 0.8835677472463868,
+        "6": 0.781923786165997,
+        "7": 0.8189429032739488
+      },
+      "angular_residual_rms": 0.5060537521318326,
+      "angular_residual_relative_l2": 5.023567042505042,
+      "region_angular_residual_rms": {
+        "0": 0.09255604476987203,
+        "1": 0.4070975408103244,
+        "2": 0.3500316517392144,
+        "3": 1.2788060164669783,
+        "4": 0.06537855284112207,
+        "5": 0.15389277643219992,
+        "6": 0.12699148165406837,
+        "7": 0.26921554194114244
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.624312171060027,
+          "relative_to_source_rms": 0.8543335587905336,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.4993508415533323,
+          "relative_to_source_rms": 0.6672001670008675,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.795915986898031,
+          "relative_to_source_rms": 0.7965329238527213,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.5047027349765782,
+          "relative_to_source_rms": 2.6745912659297395,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.4882831498047577,
+          "relative_to_source_rms": 0.6397227837621585,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.6354464363508975,
+      "absorption": 0.24845893394007268,
+      "leakage": 1.8145231571341396,
+      "k_balance": 0.3080232441669017,
+      "balance_abs_gap": 0.005928128982117753,
+      "relative_balance_residual": 0.019245719582466392,
+      "angular_flux_min": 2.0988136871659497e-08,
+      "angular_negative_fraction": 0.0,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 1.8137154035994365,
+        "leakage_std": 0.022637638563261564,
+        "leakage_relative_std": 0.012481362025340743,
+        "leakage_reference": 1.8145231571341396
+      }
+    },
+    {
+      "name": "3d_v8_all_soft_seed2000_method_iterative_char_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_soft_seed2000_method_iterative_char_SN6",
+      "seed": 2000,
+      "sn_order": 6,
+      "bc_mode": "all_soft",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "a6d9037f35c03277d185c1b8a7cafe2cab6a1b0c8cc4181066fab4582705c097",
+      "k_eff": 0.30064210295677185,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -37815.7630474933,
+      "normalized_flux_relative_l2": 1.8756917825093224,
+      "region_flux_relative_l2": {
+        "0": 0.9482628088975739,
+        "1": 0.7550663617709232,
+        "2": 0.8882555221054966,
+        "3": 0.7475570455514592,
+        "4": 0.7747579775047166,
+        "5": 6.3941839413760135,
+        "6": 0.7782814219540397,
+        "7": 0.6456124003760574
+      },
+      "angular_residual_rms": 0.40597318014175654,
+      "angular_residual_relative_l2": 4.821002362938135,
+      "region_angular_residual_rms": {
+        "0": 0.08373340029328524,
+        "1": 0.31123860835990086,
+        "2": 0.061029762820686013,
+        "3": 0.2586733312948656,
+        "4": 0.2429851537577203,
+        "5": 0.9978737545800076,
+        "6": 0.07553918325315966,
+        "7": 0.28895764878413316
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.4775719474449426,
+          "relative_to_source_rms": 0.7903981642982598,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.40558811510305826,
+          "relative_to_source_rms": 0.6507004829956601,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.5974994317221132,
+          "relative_to_source_rms": 0.7147363492716481,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.39044655043423315,
+          "relative_to_source_rms": 2.048584254236415,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.3908958947669389,
+          "relative_to_source_rms": 0.6131049925457348,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.629642758493814,
+      "absorption": 0.2466021016527966,
+      "leakage": 1.815015475092181,
+      "k_balance": 0.30541200540593805,
+      "balance_abs_gap": 0.004769902449166197,
+      "relative_balance_residual": 0.015617927143454346,
+      "angular_flux_min": 6.74674413400698e-09,
+      "angular_negative_fraction": 0.0,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 1.81630560454352,
+        "leakage_std": 0.01575428226011045,
+        "leakage_relative_std": 0.0086738058951648,
+        "leakage_reference": 1.815015475092181
+      }
+    },
+    {
+      "name": "3d_v8_all_soft_seed2111_method_iterative_char_SN6",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_soft_seed2111_method_iterative_char_SN6",
+      "seed": 2111,
+      "sn_order": 6,
+      "bc_mode": "all_soft",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "ae17b0bb5697857190d0a9c90006b5f5f6b11534f0e6d1bd1be3ca2369233027",
+      "k_eff": 0.4218226671218872,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -12751.007173411766,
+      "normalized_flux_relative_l2": 0.4648000181172108,
+      "region_flux_relative_l2": {
+        "0": 0.5423950035370952,
+        "1": 0.27108345857431054,
+        "2": 0.26693118636133817,
+        "3": 0.3449220449766067,
+        "4": 0.2650794119105403,
+        "5": 0.3427219078642051,
+        "6": 0.3442716048530728,
+        "7": 1.1157563201286436
+      },
+      "angular_residual_rms": 0.14212066364475287,
+      "angular_residual_relative_l2": 6.357262168660037,
+      "region_angular_residual_rms": {
+        "0": 0.1571981621796776,
+        "1": 0.09638473799889298,
+        "2": 0.0942961189834645,
+        "3": 0.15616552286612145,
+        "4": 0.09765199040872166,
+        "5": 0.14682011509897483,
+        "6": 0.1534916426778716,
+        "7": 0.19913265422579712
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.17529509700582319,
+          "relative_to_source_rms": 1.157698936835422,
+          "angular_value_count": 894672
+        },
+        "reflective_only": {
+          "rms": 0.12414635328519454,
+          "relative_to_source_rms": 0.7782916370779057,
+          "angular_value_count": 894672
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.12194398843484792,
+          "relative_to_source_rms": 0.7991010419458712,
+          "angular_value_count": 121824
+        },
+        "interface_band": {
+          "rms": 0.19917727260073784,
+          "relative_to_source_rms": 1.2820041069933656,
+          "angular_value_count": 1327872
+        },
+        "bulk": {
+          "rms": 0.11126456156797507,
+          "relative_to_source_rms": 0.720244725674973,
+          "angular_value_count": 3072000
+        }
+      },
+      "production": 0.408199382363745,
+      "absorption": 0.17755708121704925,
+      "leakage": 0.7891276469653958,
+      "k_balance": 0.42226733335411126,
+      "balance_abs_gap": 0.00044466623222405577,
+      "relative_balance_residual": 0.0010530443562659984,
+      "angular_flux_min": 0.055898437628722174,
+      "angular_negative_fraction": 0.0,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 0.7892450658659209,
+        "leakage_std": 0.0002681240059103698,
+        "leakage_relative_std": 0.00033972211865043126,
+        "leakage_reference": 0.7891276469653958
+      }
+    },
+    {
+      "name": "3d_v8_all_soft_seed3111_method_iterative_char_SN4",
+      "path": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_soft_seed3111_method_iterative_char_SN4",
+      "seed": 3111,
+      "sn_order": 4,
+      "bc_mode": "all_soft",
+      "vacuum_mode": "char",
+      "config_n_layers": 3,
+      "config_n_interior": 8000,
+      "config_inner_epochs": 4000,
+      "config_outer_iters": 20,
+      "comparable_full_budget": true,
+      "checkpoint_state_sha256": "4d518b5c5d5592d33648b105c59498aaea4c8cab02884e834103574f31a56547",
+      "k_eff": 0.367684930562973,
+      "reference_k_eff": 0.4834699558770621,
+      "k_error_pcm": -23948.75294867985,
+      "normalized_flux_relative_l2": 0.9369187545062344,
+      "region_flux_relative_l2": {
+        "0": 0.5990785663448132,
+        "1": 0.4669271910156746,
+        "2": 0.4765743356358773,
+        "3": 2.928998441652263,
+        "4": 0.6036345308428377,
+        "5": 0.5113593547855991,
+        "6": 0.4497954719433982,
+        "7": 0.49870534261430916
+      },
+      "angular_residual_rms": 0.14927388011570378,
+      "angular_residual_relative_l2": 2.5285227670780483,
+      "region_angular_residual_rms": {
+        "0": 0.15431260393488852,
+        "1": 0.09312837765684705,
+        "2": 0.10609003236091055,
+        "3": 0.3263796420448189,
+        "4": 0.06255576531817415,
+        "5": 0.0972619943205468,
+        "6": 0.10030769482671735,
+        "7": 0.06754803592534955
+      },
+      "boundary_layer_angular_residual": {
+        "vacuum_only": {
+          "rms": 0.13826848770659697,
+          "relative_to_source_rms": 0.6417280222321204,
+          "angular_value_count": 447336
+        },
+        "reflective_only": {
+          "rms": 0.1697981387225902,
+          "relative_to_source_rms": 0.5500383729250088,
+          "angular_value_count": 447336
+        },
+        "vacuum_reflective_overlap": {
+          "rms": 0.1616233183665395,
+          "relative_to_source_rms": 0.6091644550590501,
+          "angular_value_count": 60912
+        },
+        "interface_band": {
+          "rms": 0.1335377285690121,
+          "relative_to_source_rms": 0.6201838052611935,
+          "angular_value_count": 663936
+        },
+        "bulk": {
+          "rms": 0.15248854115704333,
+          "relative_to_source_rms": 0.47415523983397273,
+          "angular_value_count": 1536000
+        }
+      },
+      "production": 0.5130223310544709,
+      "absorption": 0.21080292269466847,
+      "leakage": 1.1535814369011583,
+      "k_balance": 0.37601012313454263,
+      "balance_abs_gap": 0.008325192571569606,
+      "relative_balance_residual": 0.02214087350140502,
+      "angular_flux_min": 7.074343088207435e-06,
+      "angular_negative_fraction": 0.0,
+      "surface_estimator": {
+        "samples_per_face": 10000,
+        "replicates": 200,
+        "leakage_mean": 1.1478862596883037,
+        "leakage_std": 0.006063362660701956,
+        "leakage_relative_std": 0.005282198135508998,
+        "leakage_reference": 1.1535814369011583
+      }
+    }
+  ],
+  "duplicate_weight_groups": [
+    [
+      "3d_v8_all_hard_buffer_seed20_method_iterative_ie_SN4",
+      "3d_v8_all_hard_buffer_seed30_method_iterative_ie_SN4"
+    ]
+  ],
+  "exclusion_note": "Directories with inconsistent seed/order/configuration or missing final checkpoints are not independent comparable full-budget runs."
+}

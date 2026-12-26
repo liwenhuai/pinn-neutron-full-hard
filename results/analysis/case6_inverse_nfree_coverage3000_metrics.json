@@ -1,0 +1,1087 @@
+{
+  "records": [
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep0",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed101_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep0",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep0",
+      "seed": 101,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "outside_inferred",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.7972572445869446,
+        0.7353962063789368
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.0027427554130554643,
+        0.03539620637893681
+      ],
+      "absolute_relative_error": [
+        0.0034284442663193304,
+        0.050566009112766874
+      ],
+      "normalized_flux_relative_l2": 0.03746504336595535,
+      "final_measurement_rmse": 0.0011425660609657598,
+      "wall_seconds": 18972.879823900003,
+      "peak_gpu_allocated_mib": 70184.98291015625,
+      "sensor_region_counts": {
+        "0": 0,
+        "1": 256,
+        "2": 0,
+        "3": 256
+      },
+      "sensor_target_fraction": 0.0,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.4639211595058437,
+            1.3508023694157598
+          ],
+          [
+            1.3508023694157598,
+            0.9010754525661466
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.12195714440513605,
+          3.243039467666854
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 26.591631703786252,
+        "normalized_off_diagonal_curvature": 0.9065626677561326,
+        "minimum_is_central": true,
+        "total_loss_range": [
+          0.0055100745521485806,
+          0.013635332696139812
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 26.591631703786252,
+      "normalized_off_diagonal_curvature": 0.9065626677561326,
+      "objective_minimum_is_central": true,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7972884774208069,
+          0.7354174852371216
+        ],
+        [
+          0.7972704172134399,
+          0.7354043126106262
+        ],
+        [
+          0.7972572445869446,
+          0.7353962063789368
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.3172626495361328e-05,
+        8.106231689453125e-06
+      ],
+      "last_interval_relative_change": [
+        1.646578311920166e-05,
+        1.1580330984933037e-05
+      ],
+      "final_logged_pde_loss": 0.004963588435202837,
+      "final_logged_measurement_mse": 1.3054572036708123e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep0",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed101_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep0",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep0",
+      "seed": 101,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "target_sparse",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.7767210602760315,
+        0.710801899433136
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.02327893972396855,
+        0.01080189943313603
+      ],
+      "absolute_relative_error": [
+        0.029098674654960688,
+        0.015431284904480045
+      ],
+      "normalized_flux_relative_l2": 0.0033166210632771254,
+      "final_measurement_rmse": 0.0012493449764035306,
+      "wall_seconds": 13927.629016200008,
+      "peak_gpu_allocated_mib": 70182.2548828125,
+      "sensor_region_counts": {
+        "0": 26,
+        "1": 237,
+        "2": 25,
+        "3": 224
+      },
+      "sensor_target_fraction": 0.099609375,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.6850067079067226,
+            1.4297144487500189
+          ],
+          [
+            1.4297144487500189,
+            0.9372107684612272
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.13546525985986824,
+          3.4867522165080813
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 25.739087793541643,
+        "normalized_off_diagonal_curvature": 0.9012763678893331,
+        "minimum_is_central": true,
+        "total_loss_range": [
+          0.005732780322432518,
+          0.013996205292642117
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 25.739087793541643,
+      "normalized_off_diagonal_curvature": 0.9012763678893331,
+      "objective_minimum_is_central": true,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7767435908317566,
+          0.710824191570282
+        ],
+        [
+          0.7767308354377747,
+          0.7108114361763
+        ],
+        [
+          0.7767210602760315,
+          0.710801899433136
+        ]
+      ],
+      "last_interval_absolute_change": [
+        9.775161743164062e-06,
+        9.5367431640625e-06
+      ],
+      "last_interval_relative_change": [
+        1.2218952178955078e-05,
+        1.3623918805803572e-05
+      ],
+      "final_logged_pde_loss": 0.005277824588119984,
+      "final_logged_measurement_mse": 1.5608628700647387e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep1",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed202_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep1",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep1",
+      "seed": 202,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "outside_inferred",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.7571964859962463,
+        0.8039610385894775
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.042803514003753707,
+        0.10396103858947758
+      ],
+      "absolute_relative_error": [
+        0.05350439250469213,
+        0.14851576941353942
+      ],
+      "normalized_flux_relative_l2": 0.05509365350008011,
+      "final_measurement_rmse": 0.0011892611248392445,
+      "wall_seconds": 13506.798880199989,
+      "peak_gpu_allocated_mib": 70382.30322265625,
+      "sensor_region_counts": {
+        "0": 0,
+        "1": 287,
+        "2": 0,
+        "3": 225
+      },
+      "sensor_target_fraction": 0.0,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.3658469319343562,
+            1.3530250638723371
+          ],
+          [
+            1.3530250638723371,
+            0.9390249848365781
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.12285038031318574,
+          3.1820215364577487
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 25.901601023503034,
+        "normalized_off_diagonal_curvature": 0.907766071110093,
+        "minimum_is_central": true,
+        "total_loss_range": [
+          0.006729604676365852,
+          0.0148161631077528
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 25.901601023503034,
+      "normalized_off_diagonal_curvature": 0.907766071110093,
+      "objective_minimum_is_central": true,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7572182416915894,
+          0.8039770126342773
+        ],
+        [
+          0.7572134137153625,
+          0.8039751648902893
+        ],
+        [
+          0.7571964859962463,
+          0.8039610385894775
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.6927719116210938e-05,
+        1.4126300811767578e-05
+      ],
+      "last_interval_relative_change": [
+        2.1159648895263672e-05,
+        2.0180429731096543e-05
+      ],
+      "final_logged_pde_loss": 0.006149039138108492,
+      "final_logged_measurement_mse": 1.414342023053905e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep1",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed202_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep1",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep1",
+      "seed": 202,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "target_sparse",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.7447039484977722,
+        0.7496477365493774
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.05529605150222783,
+        0.049647736549377486
+      ],
+      "absolute_relative_error": [
+        0.06912006437778478,
+        0.07092533792768213
+      ],
+      "normalized_flux_relative_l2": 0.0035576275549829006,
+      "final_measurement_rmse": 0.0011398703252240936,
+      "wall_seconds": 19055.851557,
+      "peak_gpu_allocated_mib": 70393.23388671875,
+      "sensor_region_counts": {
+        "0": 27,
+        "1": 260,
+        "2": 24,
+        "3": 201
+      },
+      "sensor_target_fraction": 0.099609375,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.736565470695495,
+            1.4539606869220731
+          ],
+          [
+            1.4539606869220731,
+            0.950144976377487
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.1369478206151501,
+          3.5497626264578317
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 25.920548501705277,
+        "normalized_off_diagonal_curvature": 0.9016849154561571,
+        "minimum_is_central": true,
+        "total_loss_range": [
+          0.0073477728292346,
+          0.016677189618349075
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 25.920548501705277,
+      "normalized_off_diagonal_curvature": 0.9016849154561571,
+      "objective_minimum_is_central": true,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7446760535240173,
+          0.7496373653411865
+        ],
+        [
+          0.7446981072425842,
+          0.7496506571769714
+        ],
+        [
+          0.7447039484977722,
+          0.7496477365493774
+        ]
+      ],
+      "last_interval_absolute_change": [
+        5.841255187988281e-06,
+        2.9206275939941406e-06
+      ],
+      "last_interval_relative_change": [
+        7.3015689849853516e-06,
+        4.172325134277344e-06
+      ],
+      "final_logged_pde_loss": 0.006453238427639008,
+      "final_logged_measurement_mse": 1.2993043583264807e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep2",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed303_char_joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep2",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2_rep2",
+      "seed": 303,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "outside_inferred",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.761669397354126,
+        0.7870457768440247
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.03833060264587407,
+        0.0870457768440247
+      ],
+      "absolute_relative_error": [
+        0.047913253307342585,
+        0.12435110977717816
+      ],
+      "normalized_flux_relative_l2": 0.04702875390648842,
+      "final_measurement_rmse": 0.001317093803838727,
+      "wall_seconds": 18852.50944510002,
+      "peak_gpu_allocated_mib": 70330.021484375,
+      "sensor_region_counts": {
+        "0": 0,
+        "1": 251,
+        "2": 0,
+        "3": 261
+      },
+      "sensor_target_fraction": 0.0,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.4676419794559474,
+            1.3949736952781675
+          ],
+          [
+            1.3949736952781675,
+            0.9560309350490568
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.1252698504214972,
+          3.298403064083507
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 26.330382394369632,
+        "normalized_off_diagonal_curvature": 0.9082156280364738,
+        "minimum_is_central": false,
+        "total_loss_range": [
+          0.006788830738514662,
+          0.01850290410220623
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 26.330382394369632,
+      "normalized_off_diagonal_curvature": 0.9082156280364738,
+      "objective_minimum_is_central": false,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7616879343986511,
+          0.7870571613311768
+        ],
+        [
+          0.761672854423523,
+          0.7870456576347351
+        ],
+        [
+          0.761669397354126,
+          0.7870457768440247
+        ]
+      ],
+      "last_interval_absolute_change": [
+        3.4570693969726562e-06,
+        1.1920928955078125e-07
+      ],
+      "last_interval_relative_change": [
+        4.32133674621582e-06,
+        1.7029898507254465e-07
+      ],
+      "final_logged_pde_loss": 0.005443009082227945,
+      "final_logged_measurement_mse": 1.7347360881103668e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep2",
+      "path": "results\\case6_inverse_nfree_coverage3000\\2d_inverse_all_hard_buffer_seed303_char_joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep2",
+      "group": "joint",
+      "config_id": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2",
+      "run_tag": "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2_rep2",
+      "seed": 303,
+      "noise": 0.0,
+      "sensors": 512,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "target_sparse",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "inferred": [
+        0.7500472068786621,
+        0.7462683320045471
+      ],
+      "truth": [
+        0.8,
+        0.7
+      ],
+      "signed_error": [
+        -0.049952793121337935,
+        0.046268332004547164
+      ],
+      "absolute_relative_error": [
+        0.06244099140167242,
+        0.0660976171493531
+      ],
+      "normalized_flux_relative_l2": 0.0033737500198185444,
+      "final_measurement_rmse": 0.0013042459504647563,
+      "wall_seconds": 12625.567097799998,
+      "peak_gpu_allocated_mib": 70321.962890625,
+      "sensor_region_counts": {
+        "0": 23,
+        "1": 220,
+        "2": 28,
+        "3": 241
+      },
+      "sensor_target_fraction": 0.099609375,
+      "objective_landscape": {
+        "method": "fixed_network_objective_profile_common_random_numbers",
+        "relative_radius": 0.05,
+        "fractional_step": 0.025,
+        "grid_size_per_parameter": 5,
+        "scope": "Local fixed-network curvature; not posterior uncertainty or global identifiability.",
+        "infer_regions": [
+          0,
+          2
+        ],
+        "fractional_hessian": [
+          [
+            2.782032638788223,
+            1.4796821400523184
+          ],
+          [
+            1.4796821400523184,
+            0.9641759097576139
+          ]
+        ],
+        "hessian_eigenvalues": [
+          0.13655309235794966,
+          3.6096554561878866
+        ],
+        "hessian_positive_definite": true,
+        "hessian_condition_number": 26.43408064846907,
+        "normalized_off_diagonal_curvature": 0.9034605284393102,
+        "minimum_is_central": false,
+        "total_loss_range": [
+          0.0070986500941216946,
+          0.02058023028075695
+        ]
+      },
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928459,
+      "hessian_positive_definite": true,
+      "hessian_condition_number": 26.43408064846907,
+      "normalized_off_diagonal_curvature": 0.9034605284393102,
+      "objective_minimum_is_central": false,
+      "objective_fractional_step": 0.025,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7500463724136353,
+          0.7462736368179321
+        ],
+        [
+          0.7500424981117249,
+          0.7462666034698486
+        ],
+        [
+          0.7500472068786621,
+          0.7462683320045471
+        ]
+      ],
+      "last_interval_absolute_change": [
+        4.708766937255859e-06,
+        1.7285346984863281e-06
+      ],
+      "last_interval_relative_change": [
+        5.885958671569824e-06,
+        2.4693352835518974e-06
+      ],
+      "final_logged_pde_loss": 0.005964064039289951,
+      "final_logged_measurement_mse": 1.7010574993037153e-06
+    }
+  ],
+  "summaries": {
+    "joint_noisefree_coverage_n0.00_m512_outside_inferred_kb+0.00_r0-2": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "joint",
+      "noise": 0.0,
+      "sensors": 512,
+      "layout": "outside_inferred",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7720410426457723,
+            "sample_std": 0.021952092480156594,
+            "min": 0.7571964859962463,
+            "max": 0.7972572445869446,
+            "t95_halfwidth": 0.05453202078178783,
+            "t95_lower": 0.7175090218639845,
+            "t95_upper": 0.8265730634275602
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.027958957354227747,
+            "sample_std": 0.021952092480156594,
+            "min": -0.042803514003753707,
+            "max": -0.0027427554130554643,
+            "t95_halfwidth": 0.05453202078178783,
+            "t95_lower": -0.08249097813601558,
+            "t95_upper": 0.026573063427560082
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.034948696692784685,
+            "sample_std": 0.027440115600195745,
+            "min": 0.0034284442663193304,
+            "max": 0.05350439250469213,
+            "t95_halfwidth": 0.0681650259772348,
+            "t95_lower": -0.03321632928445011,
+            "t95_upper": 0.10311372267001948
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 1.3982256253560385e-05,
+            "sample_std": 8.689540740250006e-06,
+            "min": 4.32133674621582e-06,
+            "max": 2.1159648895263672e-05,
+            "t95_halfwidth": 2.158601585064592e-05,
+            "t95_lower": -7.603759597085535e-06,
+            "t95_upper": 3.55682721042063e-05
+          },
+          "success_below_5pct_count": 2
+        },
+        {
+          "region": 2,
+          "truth": 0.7,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7754676739374796,
+            "sample_std": 0.035718670246816464,
+            "min": 0.7353962063789368,
+            "max": 0.8039610385894775,
+            "t95_halfwidth": 0.08873009577369126,
+            "t95_lower": 0.6867375781637883,
+            "t95_upper": 0.8641977697111709
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": 0.0754676739374797,
+            "sample_std": 0.035718670246816464,
+            "min": 0.03539620637893681,
+            "max": 0.10396103858947758,
+            "t95_halfwidth": 0.08873009577369126,
+            "t95_lower": -0.013262421836211555,
+            "t95_upper": 0.16419776971117095
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.10781096276782814,
+            "sample_std": 0.051026671781166384,
+            "min": 0.050566009112766874,
+            "max": 0.14851576941353942,
+            "t95_halfwidth": 0.1267572796767018,
+            "t95_lower": -0.01894631690887366,
+            "t95_upper": 0.23456824244452995
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 1.0643686567034041e-05,
+            "sample_std": 1.003789371294744e-05,
+            "min": 1.7029898507254465e-07,
+            "max": 2.0180429731096543e-05,
+            "t95_halfwidth": 2.493551031887428e-05,
+            "t95_lower": -1.429182375184024e-05,
+            "t95_upper": 3.557919688590832e-05
+          },
+          "success_below_5pct_count": 0
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.04652915025750796,
+        "sample_std": 0.008824917941250074,
+        "min": 0.03746504336595535,
+        "max": 0.05509365350008011,
+        "t95_halfwidth": 0.021922311460961394,
+        "t95_lower": 0.024606838796546564,
+        "t95_upper": 0.06845146171846936
+      },
+      "sensor_target_fraction": {
+        "n": 3,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "t95_halfwidth": 0.0,
+        "t95_lower": 0.0,
+        "t95_upper": 0.0
+      },
+      "sensor_region_counts": [
+        {
+          "0": 0,
+          "1": 256,
+          "2": 0,
+          "3": 256
+        },
+        {
+          "0": 0,
+          "1": 287,
+          "2": 0,
+          "3": 225
+        },
+        {
+          "0": 0,
+          "1": 251,
+          "2": 0,
+          "3": 261
+        }
+      ],
+      "wall_seconds": {
+        "n": 3,
+        "mean": 17110.72938306667,
+        "sample_std": 3121.675601202466,
+        "min": 13506.798880199989,
+        "max": 18972.879823900003,
+        "t95_halfwidth": 7754.67208479793,
+        "t95_lower": 9356.05729826874,
+        "t95_upper": 24865.4014678646
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 70299.1025390625,
+        "sample_std": 102.2292145900693,
+        "min": 70184.98291015625,
+        "max": 70382.30322265625,
+        "t95_halfwidth": 253.95144720580822,
+        "t95_lower": 70045.1510918567,
+        "t95_upper": 70553.0539862683
+      },
+      "fixed_network_objective": {
+        "positive_definite_count": 3,
+        "central_minimum_count": 2,
+        "hessian_condition_number": {
+          "n": 3,
+          "mean": 26.274538373886305,
+          "sample_std": 0.3483884339366577,
+          "min": 25.901601023503034,
+          "max": 26.591631703786252,
+          "t95_halfwidth": 0.8654448470796899,
+          "t95_lower": 25.409093526806615,
+          "t95_upper": 27.139983220965995
+        },
+        "normalized_off_diagonal_curvature": {
+          "n": 3,
+          "mean": 0.9075147889675664,
+          "sample_std": 0.0008546499040314593,
+          "min": 0.9065626677561326,
+          "max": 0.9082156280364738,
+          "t95_halfwidth": 0.0021230680569483485,
+          "t95_lower": 0.905391720910618,
+          "t95_upper": 0.9096378570245148
+        }
+      },
+      "descriptive_parameter_correlation": -0.9906303065975964,
+      "correlation_note": "Three repeated fits are insufficient for a stable correlation or posterior-uncertainty estimate."
+    },
+    "joint_noisefree_coverage_n0.00_m512_target_sparse_kb+0.00_r0-2": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "joint",
+      "noise": 0.0,
+      "sensors": 512,
+      "layout": "target_sparse",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.0,
+      "sigma_s_model_bias": 0.0,
+      "regions": [
+        0,
+        2
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7571574052174886,
+            "sample_std": 0.017151969332075998,
+            "min": 0.7447039484977722,
+            "max": 0.7767210602760315,
+            "t95_halfwidth": 0.042607853848595105,
+            "t95_lower": 0.7145495513688935,
+            "t95_upper": 0.7997652590660838
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.042842594782511435,
+            "sample_std": 0.017151969332075998,
+            "min": -0.05529605150222783,
+            "max": -0.02327893972396855,
+            "t95_halfwidth": 0.042607853848595105,
+            "t95_lower": -0.08545044863110654,
+            "t95_upper": -0.00023474093391633033
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.0535532434781393,
+            "sample_std": 0.021439961665094997,
+            "min": 0.029098674654960688,
+            "max": 0.06912006437778478,
+            "t95_halfwidth": 0.05325981731074388,
+            "t95_lower": 0.0002934261673954164,
+            "t95_upper": 0.10681306078888318
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 8.468826611836752e-06,
+            "sample_std": 3.323938848223297e-06,
+            "min": 5.885958671569824e-06,
+            "max": 1.2218952178955078e-05,
+            "t95_halfwidth": 8.257121844423449e-06,
+            "t95_lower": 2.11704767413303e-07,
+            "t95_upper": 1.67259484562602e-05
+          },
+          "success_below_5pct_count": 1
+        },
+        {
+          "region": 2,
+          "truth": 0.7,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7355726559956869,
+            "sample_std": 0.02151854733201738,
+            "min": 0.710801899433136,
+            "max": 0.7496477365493774,
+            "t95_halfwidth": 0.053455034929548825,
+            "t95_lower": 0.682117621066138,
+            "t95_upper": 0.7890276909252357
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": 0.035572655995686896,
+            "sample_std": 0.021518547332017385,
+            "min": 0.01080189943313603,
+            "max": 0.049647736549377486,
+            "t95_halfwidth": 0.05345503492954883,
+            "t95_lower": -0.017882378933861937,
+            "t95_upper": 0.08902769092523573
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.05081807999383842,
+            "sample_std": 0.030740781902881983,
+            "min": 0.015431284904480045,
+            "max": 0.07092533792768213,
+            "t95_halfwidth": 0.07636433561364121,
+            "t95_lower": -0.02554625561980279,
+            "t95_upper": 0.12718241560747964
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 6.7551930745442706e-06,
+            "sample_std": 6.009125434401098e-06,
+            "min": 2.4693352835518974e-06,
+            "max": 1.3623918805803572e-05,
+            "t95_halfwidth": 1.4927495106233854e-05,
+            "t95_lower": -8.172302031689585e-06,
+            "t95_upper": 2.1682688180778124e-05
+          },
+          "success_below_5pct_count": 1
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.0034159995460261903,
+        "sample_std": 0.0001259356943430233,
+        "min": 0.0033166210632771254,
+        "max": 0.0035576275549829006,
+        "t95_halfwidth": 0.0003128416075729669,
+        "t95_lower": 0.0031031579384532236,
+        "t95_upper": 0.003728841153599157
+      },
+      "sensor_target_fraction": {
+        "n": 3,
+        "mean": 0.099609375,
+        "sample_std": 0.0,
+        "min": 0.099609375,
+        "max": 0.099609375,
+        "t95_halfwidth": 0.0,
+        "t95_lower": 0.099609375,
+        "t95_upper": 0.099609375
+      },
+      "sensor_region_counts": [
+        {
+          "0": 26,
+          "1": 237,
+          "2": 25,
+          "3": 224
+        },
+        {
+          "0": 27,
+          "1": 260,
+          "2": 24,
+          "3": 201
+        },
+        {
+          "0": 23,
+          "1": 220,
+          "2": 28,
+          "3": 241
+        }
+      ],
+      "wall_seconds": {
+        "n": 3,
+        "mean": 15203.015890333336,
+        "sample_std": 3399.5732549234704,
+        "min": 12625.567097799998,
+        "max": 19055.851557,
+        "t95_halfwidth": 8445.008126413211,
+        "t95_lower": 6758.0077639201245,
+        "t95_upper": 23648.024016746545
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 70299.15055338542,
+        "sample_std": 107.32351592296872,
+        "min": 70182.2548828125,
+        "max": 70393.23388671875,
+        "t95_halfwidth": 266.6063932618836,
+        "t95_lower": 70032.54416012354,
+        "t95_upper": 70565.7569466473
+      },
+      "fixed_network_objective": {
+        "positive_definite_count": 3,
+        "central_minimum_count": 2,
+        "hessian_condition_number": {
+          "n": 3,
+          "mean": 26.031238981238662,
+          "sample_std": 0.3604761487179733,
+          "min": 25.739087793541643,
+          "max": 26.43408064846907,
+          "t95_halfwidth": 0.8954723952168379,
+          "t95_lower": 25.135766586021823,
+          "t95_upper": 26.9267113764555
+        },
+        "normalized_off_diagonal_curvature": {
+          "n": 3,
+          "mean": 0.9021406039282668,
+          "sample_std": 0.001161196931932468,
+          "min": 0.9012763678893331,
+          "max": 0.9034605284393102,
+          "t95_halfwidth": 0.002884573089382225,
+          "t95_lower": 0.8992560308388846,
+          "t95_upper": 0.905025177017649
+        }
+      },
+      "descriptive_parameter_correlation": -0.9969754883138559,
+      "correlation_note": "Three repeated fits are insufficient for a stable correlation or posterior-uncertainty estimate."
+    }
+  },
+  "interval_note": "Student-t intervals across three independent seeds are descriptive and very wide; they are not posterior detector-calibration intervals.",
+  "objective_note": "Fixed-network objective curvature uses common random numbers and the actual fractional grid spacing. It is a local optimization diagnostic, not a posterior covariance, sensor-adjoint Jacobian, or global identifiability proof.",
+  "convergence_note": "Last-interval parameter changes and final PDE/measurement losses are reported to prevent interpreting an unfinished fit as physical non-identifiability."
+}

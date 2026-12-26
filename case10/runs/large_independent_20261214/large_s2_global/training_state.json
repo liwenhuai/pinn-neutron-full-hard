@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "segment_index": 4,
+  "start_outer": 153,
+  "end_outer": 200,
+  "start_local": "2026-12-17T19:30:07.087450+08:00",
+  "end_local": "2026-12-18T05:51:47.333196+08:00",
+  "hard_deadline_termination": false,
+  "cuda_visible_devices": "1",
+  "physical_gpu_uuid": "GPU-51ddc880-a73c-6440-6a80-3fe9b0f6a699"
+}

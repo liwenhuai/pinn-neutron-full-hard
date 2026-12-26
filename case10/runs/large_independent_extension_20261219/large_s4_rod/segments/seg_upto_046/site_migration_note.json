@@ -1,0 +1,10 @@
+{
+  "event": "site_migration_l20_to_local",
+  "time_local": "2026-12-22",
+  "reason": "Owner withdrew L20 GPU1 authorization (2026-12-22); local 4-GPU box continues the run.",
+  "resumed_from_outer": 46,
+  "checkpoint_sha256_verified": true,
+  "scientific_arguments": "identical to L20 segment (see run.json command history)",
+  "master_port": "29993",
+  "gpu": "local GPU1 (CUDA_VISIBLE_DEVICES=1)"
+}

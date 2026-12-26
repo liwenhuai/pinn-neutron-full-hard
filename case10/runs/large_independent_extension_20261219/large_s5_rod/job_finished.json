@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 70132.20371556282
+  },
+  "seed_index": 5,
+  "arm": "rod",
+  "segment_count": 2,
+  "cumulative_active_wall_seconds": 155300.733649,
+  "initial_random_sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "82c667c0a2bbf84a9c966a61fe639aeaf65c1fe5bf5ec44499610c266ac9accc",
+  "intermediate_outer_checkpoints_retained": false,
+  "segmented_same_trajectory": true,
+  "optimizer_state_restored_on_resume": true,
+  "execution_site": "l20_extension_gpu0_continuous",
+  "cuda_visible_devices": "0",
+  "physical_gpu_index": 0,
+  "physical_gpu_uuid": "GPU-43a5408f-7974-690b-ec91-f80e9e4c927f",
+  "schedule_timezone": "Asia/Shanghai",
+  "allowed_window": "continuous (GPU0 dedicated training card); foreign processes cause busy-wait, never termination",
+  "physics_audit": "deferred to local full 120/240/480 reference audit"
+}

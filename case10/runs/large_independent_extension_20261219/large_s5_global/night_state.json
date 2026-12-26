@@ -1,0 +1,29 @@
+{
+  "segments": [
+    {
+      "site": "L20 GPU0",
+      "outer_start": 0,
+      "outer_end": 114,
+      "training_elapsed_seconds": 84996.03951978683,
+      "active_wall_seconds": 85100.327814,
+      "world_size": 1
+    },
+    {
+      "site": "L20 GPU0",
+      "outer_start": 114,
+      "outer_end": 168,
+      "training_elapsed_seconds": 40062.97325491905,
+      "active_wall_seconds": 40220.148393,
+      "world_size": 1
+    },
+    {
+      "site": "local GPU1/2/3 (3x RTX 2080 Ti)",
+      "outer_start": 168,
+      "outer_end": 200,
+      "training_elapsed_seconds": 14489.336126804352,
+      "world_size": 3
+    }
+  ],
+  "segment_count": 3,
+  "note": "One continuous seed-5 global trajectory; local migration resumed the verified outer-168 checkpoint."
+}

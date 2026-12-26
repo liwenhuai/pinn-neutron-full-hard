@@ -1,0 +1,35 @@
+{
+  "segments": [
+    {
+      "site": "L20 GPU1",
+      "outer_start": 0,
+      "outer_end": 37,
+      "training_elapsed_seconds": 28175.776520490646,
+      "world_size": 1
+    },
+    {
+      "site": "L20 GPU1",
+      "outer_start": 37,
+      "outer_end": 46,
+      "active_wall_seconds": 6286.200002670288,
+      "world_size": 1,
+      "basis": "last observed epoch-20 clock before checkpoint migration"
+    },
+    {
+      "site": "local GPU1",
+      "outer_start": 46,
+      "outer_end": 111,
+      "training_elapsed_seconds": 62568.63022899628,
+      "world_size": 1
+    },
+    {
+      "site": "local GPU1/2/3 (3x RTX 2080 Ti)",
+      "outer_start": 111,
+      "outer_end": 200,
+      "training_elapsed_seconds": 38292.76821351051,
+      "world_size": 3
+    }
+  ],
+  "segment_count": 4,
+  "note": "One continuous seed-4 rod trajectory; no fresh reinitialization after segment 1."
+}

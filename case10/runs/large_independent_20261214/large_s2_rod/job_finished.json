@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 126669.13617300987
+  },
+  "segment_count": 3,
+  "cumulative_active_wall_seconds": 170949.37635701933,
+  "initial_random_sha256": "6d85b21b2c154b8d3f8c6a6fa3228373cf245941cd546db61e1d2711b87c1624",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "84bc50a77031a5a3df10d1131d8bdd07fcf1eb3b6361e5f48bf81f808c8c1796",
+  "intermediate_outer_checkpoints_retained": false,
+  "segmented_same_trajectory": true,
+  "optimizer_state_restored_on_resume": true,
+  "execution_site": "l20_hybrid",
+  "continuous_physical_gpu_uuid": "GPU-43a5408f-7974-690b-ec91-f80e9e4c927f",
+  "schedule_timezone": "Asia/Shanghai",
+  "allowed_window": "GPU1 only 19:30-07:30; continuous extension only on GPU0",
+  "physics_audit": "deferred to local full 120/240/480 reference audit"
+}

@@ -1,0 +1,970 @@
+{
+  "family": "large",
+  "run_count": 6,
+  "initialization_protocol": "independent fresh random weights, k=1, uniform source, independent sampling streams across pairs",
+  "reference_protocol": "common normalization and finest named S4 reference; all material metrics retained",
+  "statistical_note": "n=3 independent pairs; exploratory descriptive variability, not a high-precision uncertainty estimate",
+  "timing_note": "Night-run elapsed time sums all segments. If a hard-terminated segment lacks training elapsed time, its active wall time is used and explicitly labelled as an approximation.",
+  "rows": [
+    {
+      "seed_index": 1,
+      "arm": "global",
+      "k_eff": 1.0085909366607666,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.002541511005037078,
+      "global_relative_l2": 0.00496441970884595,
+      "rod_relative_l2": 0.02333825337385997,
+      "rod_residual_rms_common_k": 0.009282550695091542,
+      "global_signed_balance_defect": 3.83536605467134,
+      "global_symmetric_balance_defect": 0.0005162235550331621,
+      "rod_signed_balance_defect": -20.683765910201828,
+      "rod_symmetric_balance_defect": -0.0357649113409974,
+      "negative_angular_volume_fraction": 0.00010706018518518519,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 115406.7693772316,
+      "elapsed_training_seconds_basis": "mixed_segment_training_and_active_wall_seconds",
+      "night_segment_count": 2,
+      "timing_uses_wall_clock_approximation": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s1_global",
+      "checkpoint_sha256": "02fab44731bdbec6c1bc6f280a35ff6c62f168e681369309204faa98b5733561",
+      "REFL_relative_l2": 0.005809254466526363,
+      "FUEL_A_relative_l2": 0.004924028170002083,
+      "FUEL_B_relative_l2": 0.003670372608330773,
+      "ROD_relative_l2": 0.02333825337385997,
+      "REFL_residual_rms_common_k": 0.000561847204772199,
+      "FUEL_B_residual_rms_common_k": 0.0011373367752538302,
+      "FUEL_A_residual_rms_common_k": 0.003920671486129937,
+      "ROD_residual_rms_common_k": 0.009282550695091542
+    },
+    {
+      "seed_index": 1,
+      "arm": "rod",
+      "k_eff": 1.007643461227417,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0034785285606753202,
+      "global_relative_l2": 0.004769138833756734,
+      "rod_relative_l2": 0.0150644679233793,
+      "rod_residual_rms_common_k": 0.008285188029080008,
+      "global_signed_balance_defect": 3.653107859245665,
+      "global_symmetric_balance_defect": 0.0004912381967990833,
+      "rod_signed_balance_defect": -17.889901504771103,
+      "rod_symmetric_balance_defect": -0.03067126921295588,
+      "negative_angular_volume_fraction": 0.00010416666666666667,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 1.1368683772161603e-13,
+      "elapsed_training_seconds": 113405.14722156525,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s1_rod",
+      "checkpoint_sha256": "f278c19451bd29c02a2d40d636e0e0edc613c30c1c35833f71e982f2494564e1",
+      "REFL_relative_l2": 0.007490235544225257,
+      "FUEL_A_relative_l2": 0.0044885605789102756,
+      "FUEL_B_relative_l2": 0.004424929668370028,
+      "ROD_relative_l2": 0.0150644679233793,
+      "REFL_residual_rms_common_k": 0.0007348122002725748,
+      "FUEL_B_residual_rms_common_k": 0.0012435992826244006,
+      "FUEL_A_residual_rms_common_k": 0.0036579101680346087,
+      "ROD_residual_rms_common_k": 0.008285188029080008
+    },
+    {
+      "seed_index": 2,
+      "arm": "global",
+      "k_eff": 1.0088119506835938,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.002322936451922719,
+      "global_relative_l2": 0.0052745464038722045,
+      "rod_relative_l2": 0.024435181164265053,
+      "rod_residual_rms_common_k": 0.009207784808198956,
+      "global_signed_balance_defect": 3.735528366939434,
+      "global_symmetric_balance_defect": 0.0005029606121539097,
+      "rod_signed_balance_defect": -20.356468780099192,
+      "rod_symmetric_balance_defect": -0.035247980549071745,
+      "negative_angular_volume_fraction": 8.680555555555556e-05,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 2.2737367544323206e-13,
+      "elapsed_training_seconds": 154374.44427537918,
+      "elapsed_training_seconds_basis": "sum_of_segment_training_elapsed_seconds",
+      "night_segment_count": 4,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s2_global",
+      "checkpoint_sha256": "ed1128a525fb6cbac92662a48873c3d77a671b612c12837ccdb248ca142e4b92",
+      "REFL_relative_l2": 0.0060984474658854005,
+      "FUEL_A_relative_l2": 0.005230912339719375,
+      "FUEL_B_relative_l2": 0.004023400760936044,
+      "ROD_relative_l2": 0.024435181164265053,
+      "REFL_residual_rms_common_k": 0.0005703357275494487,
+      "FUEL_B_residual_rms_common_k": 0.0011727512502512927,
+      "FUEL_A_residual_rms_common_k": 0.003786376862714989,
+      "ROD_residual_rms_common_k": 0.009207784808198956
+    },
+    {
+      "seed_index": 2,
+      "arm": "rod",
+      "k_eff": 1.0076245069503784,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0034972736275281635,
+      "global_relative_l2": 0.004633392575867062,
+      "rod_relative_l2": 0.015691725624081086,
+      "rod_residual_rms_common_k": 0.008316773358506507,
+      "global_signed_balance_defect": 3.4850763057446557,
+      "global_symmetric_balance_defect": 0.00046865071488466035,
+      "rod_signed_balance_defect": -18.051680888983526,
+      "rod_symmetric_balance_defect": -0.03090959129958056,
+      "negative_angular_volume_fraction": 6.944444444444444e-05,
+      "incoming_angular_max": 2.2351741790771484e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 170686.5368826875,
+      "elapsed_training_seconds_basis": "mixed_segment_training_and_active_wall_seconds",
+      "night_segment_count": 3,
+      "timing_uses_wall_clock_approximation": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s2_rod",
+      "checkpoint_sha256": "84bc50a77031a5a3df10d1131d8bdd07fcf1eb3b6361e5f48bf81f808c8c1796",
+      "REFL_relative_l2": 0.0072072983592305455,
+      "FUEL_A_relative_l2": 0.004346096204274903,
+      "FUEL_B_relative_l2": 0.004449731181953282,
+      "ROD_relative_l2": 0.015691725624081086,
+      "REFL_residual_rms_common_k": 0.0007385711245199856,
+      "FUEL_B_residual_rms_common_k": 0.0012667040894142703,
+      "FUEL_A_residual_rms_common_k": 0.0035470831180714458,
+      "ROD_residual_rms_common_k": 0.008316773358506507
+    },
+    {
+      "seed_index": 3,
+      "arm": "global",
+      "k_eff": 1.0085773468017578,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0025549508642900287,
+      "global_relative_l2": 0.005203284827517688,
+      "rod_relative_l2": 0.02606526772810459,
+      "rod_residual_rms_common_k": 0.009354374113506496,
+      "global_signed_balance_defect": 4.233347314998696,
+      "global_symmetric_balance_defect": 0.0005697975631001929,
+      "rod_signed_balance_defect": -20.631743558070752,
+      "rod_symmetric_balance_defect": -0.03566011760096534,
+      "negative_angular_volume_fraction": 6.36574074074074e-05,
+      "incoming_angular_max": 1.862645149230957e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 154323.43229722977,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s3_global",
+      "checkpoint_sha256": "07fccbe32a3b7df19e7fa62a12de001d437d13d9861a998621f3e1f7af0933ed",
+      "REFL_relative_l2": 0.006007481447827156,
+      "FUEL_A_relative_l2": 0.005147494832093017,
+      "FUEL_B_relative_l2": 0.003923983857549811,
+      "ROD_relative_l2": 0.02606526772810459,
+      "REFL_residual_rms_common_k": 0.0005631760341599529,
+      "FUEL_B_residual_rms_common_k": 0.0011436340494171144,
+      "FUEL_A_residual_rms_common_k": 0.003908646478913774,
+      "ROD_residual_rms_common_k": 0.009354374113506496
+    },
+    {
+      "seed_index": 3,
+      "arm": "rod",
+      "k_eff": 1.0075136423110962,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.003606914584592058,
+      "global_relative_l2": 0.004691439115632494,
+      "rod_relative_l2": 0.014892016796312342,
+      "rod_residual_rms_common_k": 0.008363107134535315,
+      "global_signed_balance_defect": 4.037402650821377,
+      "global_symmetric_balance_defect": 0.000542845131696032,
+      "rod_signed_balance_defect": -18.270289609572046,
+      "rod_symmetric_balance_defect": -0.03129025382200439,
+      "negative_angular_volume_fraction": 8.680555555555556e-05,
+      "incoming_angular_max": 2.2351741790771484e-08,
+      "sum_cell_vs_boundary_leakage_difference": 0.0,
+      "elapsed_training_seconds": 160215.89475274086,
+      "elapsed_training_seconds_basis": "completion_elapsed_training_seconds",
+      "night_segment_count": 0,
+      "timing_uses_wall_clock_approximation": false,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s3_rod",
+      "checkpoint_sha256": "8890545f7a824c78e2d903e1baf6cb8403c716749ed0387908bf570d3581b47e",
+      "REFL_relative_l2": 0.00729861198736489,
+      "FUEL_A_relative_l2": 0.004407376254685886,
+      "FUEL_B_relative_l2": 0.004500071211257267,
+      "ROD_relative_l2": 0.014892016796312342,
+      "REFL_residual_rms_common_k": 0.0007339455688810143,
+      "FUEL_B_residual_rms_common_k": 0.0012590334131244757,
+      "FUEL_A_residual_rms_common_k": 0.0035944552113246434,
+      "ROD_residual_rms_common_k": 0.008363107134535315
+    }
+  ],
+  "aggregates": {
+    "global.k_eff": {
+      "values": [
+        1.0085909366607666,
+        1.0088119506835938,
+        1.0085773468017578
+      ],
+      "mean": 1.008660078048706,
+      "sample_sd": 0.00013170096426286368,
+      "min": 1.0085773468017578,
+      "max": 1.0088119506835938
+    },
+    "global.k_ref": {
+      "values": [
+        1.0111608129948553,
+        1.0111608129948553,
+        1.0111608129948553
+      ],
+      "mean": 1.0111608129948553,
+      "sample_sd": 0.0,
+      "min": 1.0111608129948553,
+      "max": 1.0111608129948553
+    },
+    "global.k_relative_error": {
+      "values": [
+        -0.002541511005037078,
+        -0.002322936451922719,
+        -0.0025549508642900287
+      ],
+      "mean": -0.002473132773749942,
+      "sample_sd": 0.0001302472985209475,
+      "min": -0.0025549508642900287,
+      "max": -0.002322936451922719
+    },
+    "global.global_relative_l2": {
+      "values": [
+        0.00496441970884595,
+        0.0052745464038722045,
+        0.005203284827517688
+      ],
+      "mean": 0.005147416980078614,
+      "sample_sd": 0.00016243630759495725,
+      "min": 0.00496441970884595,
+      "max": 0.0052745464038722045
+    },
+    "global.rod_relative_l2": {
+      "values": [
+        0.02333825337385997,
+        0.024435181164265053,
+        0.02606526772810459
+      ],
+      "mean": 0.02461290075540987,
+      "sample_sd": 0.0013721661750209268,
+      "min": 0.02333825337385997,
+      "max": 0.02606526772810459
+    },
+    "global.rod_residual_rms_common_k": {
+      "values": [
+        0.009282550695091542,
+        0.009207784808198956,
+        0.009354374113506496
+      ],
+      "mean": 0.009281569872265664,
+      "sample_sd": 7.329957447147049e-05,
+      "min": 0.009207784808198956,
+      "max": 0.009354374113506496
+    },
+    "global.global_signed_balance_defect": {
+      "values": [
+        3.83536605467134,
+        3.735528366939434,
+        4.233347314998696
+      ],
+      "mean": 3.93474724553649,
+      "sample_sd": 0.2633693074088912,
+      "min": 3.735528366939434,
+      "max": 4.233347314998696
+    },
+    "global.global_symmetric_balance_defect": {
+      "values": [
+        0.0005162235550331621,
+        0.0005029606121539097,
+        0.0005697975631001929
+      ],
+      "mean": 0.0005296605767624215,
+      "sample_sd": 3.538657468113311e-05,
+      "min": 0.0005029606121539097,
+      "max": 0.0005697975631001929
+    },
+    "global.rod_signed_balance_defect": {
+      "values": [
+        -20.683765910201828,
+        -20.356468780099192,
+        -20.631743558070752
+      ],
+      "mean": -20.557326082790592,
+      "sample_sd": 0.175881560470848,
+      "min": -20.683765910201828,
+      "max": -20.356468780099192
+    },
+    "global.rod_symmetric_balance_defect": {
+      "values": [
+        -0.0357649113409974,
+        -0.035247980549071745,
+        -0.03566011760096534
+      ],
+      "mean": -0.03555766983034483,
+      "sample_sd": 0.00027326913508308244,
+      "min": -0.0357649113409974,
+      "max": -0.035247980549071745
+    },
+    "global.negative_angular_volume_fraction": {
+      "values": [
+        0.00010706018518518519,
+        8.680555555555556e-05,
+        6.36574074074074e-05
+      ],
+      "mean": 8.584104938271605e-05,
+      "sample_sd": 2.1717458042433845e-05,
+      "min": 6.36574074074074e-05,
+      "max": 0.00010706018518518519
+    },
+    "global.incoming_angular_max": {
+      "values": [
+        1.862645149230957e-08,
+        1.862645149230957e-08,
+        1.862645149230957e-08
+      ],
+      "mean": 1.862645149230957e-08,
+      "sample_sd": 0.0,
+      "min": 1.862645149230957e-08,
+      "max": 1.862645149230957e-08
+    },
+    "global.sum_cell_vs_boundary_leakage_difference": {
+      "values": [
+        0.0,
+        2.2737367544323206e-13,
+        0.0
+      ],
+      "mean": 7.579122514774402e-14,
+      "sample_sd": 1.3127425272378465e-13,
+      "min": 0.0,
+      "max": 2.2737367544323206e-13
+    },
+    "global.elapsed_training_seconds": {
+      "values": [
+        115406.7693772316,
+        154374.44427537918,
+        154323.43229722977
+      ],
+      "mean": 141368.21531661352,
+      "sample_sd": 22483.28617002119,
+      "min": 115406.7693772316,
+      "max": 154374.44427537918
+    },
+    "global.REFL_relative_l2": {
+      "values": [
+        0.005809254466526363,
+        0.0060984474658854005,
+        0.006007481447827156
+      ],
+      "mean": 0.005971727793412973,
+      "sample_sd": 0.0001478745771677661,
+      "min": 0.005809254466526363,
+      "max": 0.0060984474658854005
+    },
+    "global.FUEL_A_relative_l2": {
+      "values": [
+        0.004924028170002083,
+        0.005230912339719375,
+        0.005147494832093017
+      ],
+      "mean": 0.005100811780604825,
+      "sample_sd": 0.00015867877576397784,
+      "min": 0.004924028170002083,
+      "max": 0.005230912339719375
+    },
+    "global.FUEL_B_relative_l2": {
+      "values": [
+        0.003670372608330773,
+        0.004023400760936044,
+        0.003923983857549811
+      ],
+      "mean": 0.00387258574227221,
+      "sample_sd": 0.00018203995117429536,
+      "min": 0.003670372608330773,
+      "max": 0.004023400760936044
+    },
+    "global.ROD_relative_l2": {
+      "values": [
+        0.02333825337385997,
+        0.024435181164265053,
+        0.02606526772810459
+      ],
+      "mean": 0.02461290075540987,
+      "sample_sd": 0.0013721661750209268,
+      "min": 0.02333825337385997,
+      "max": 0.02606526772810459
+    },
+    "global.REFL_residual_rms_common_k": {
+      "values": [
+        0.000561847204772199,
+        0.0005703357275494487,
+        0.0005631760341599529
+      ],
+      "mean": 0.0005651196554938669,
+      "sample_sd": 4.5658517991943025e-06,
+      "min": 0.000561847204772199,
+      "max": 0.0005703357275494487
+    },
+    "global.FUEL_B_residual_rms_common_k": {
+      "values": [
+        0.0011373367752538302,
+        0.0011727512502512927,
+        0.0011436340494171144
+      ],
+      "mean": 0.0011512406916407457,
+      "sample_sd": 1.8892909100380012e-05,
+      "min": 0.0011373367752538302,
+      "max": 0.0011727512502512927
+    },
+    "global.FUEL_A_residual_rms_common_k": {
+      "values": [
+        0.003920671486129937,
+        0.003786376862714989,
+        0.003908646478913774
+      ],
+      "mean": 0.003871898275919567,
+      "sample_sd": 7.430736361235197e-05,
+      "min": 0.003786376862714989,
+      "max": 0.003920671486129937
+    },
+    "global.ROD_residual_rms_common_k": {
+      "values": [
+        0.009282550695091542,
+        0.009207784808198956,
+        0.009354374113506496
+      ],
+      "mean": 0.009281569872265664,
+      "sample_sd": 7.329957447147049e-05,
+      "min": 0.009207784808198956,
+      "max": 0.009354374113506496
+    },
+    "rod.k_eff": {
+      "values": [
+        1.007643461227417,
+        1.0076245069503784,
+        1.0075136423110962
+      ],
+      "mean": 1.0075938701629639,
+      "sample_sd": 7.012273038031286e-05,
+      "min": 1.0075136423110962,
+      "max": 1.007643461227417
+    },
+    "rod.k_ref": {
+      "values": [
+        1.0111608129948553,
+        1.0111608129948553,
+        1.0111608129948553
+      ],
+      "mean": 1.0111608129948553,
+      "sample_sd": 0.0,
+      "min": 1.0111608129948553,
+      "max": 1.0111608129948553
+    },
+    "rod.k_relative_error": {
+      "values": [
+        -0.0034785285606753202,
+        -0.0034972736275281635,
+        -0.003606914584592058
+      ],
+      "mean": -0.003527572257598514,
+      "sample_sd": 6.93487420390035e-05,
+      "min": -0.003606914584592058,
+      "max": -0.0034785285606753202
+    },
+    "rod.global_relative_l2": {
+      "values": [
+        0.004769138833756734,
+        0.004633392575867062,
+        0.004691439115632494
+      ],
+      "mean": 0.0046979901750854305,
+      "sample_sd": 6.810982981720975e-05,
+      "min": 0.004633392575867062,
+      "max": 0.004769138833756734
+    },
+    "rod.rod_relative_l2": {
+      "values": [
+        0.0150644679233793,
+        0.015691725624081086,
+        0.014892016796312342
+      ],
+      "mean": 0.01521607011459091,
+      "sample_sd": 0.00042085742311136155,
+      "min": 0.014892016796312342,
+      "max": 0.015691725624081086
+    },
+    "rod.rod_residual_rms_common_k": {
+      "values": [
+        0.008285188029080008,
+        0.008316773358506507,
+        0.008363107134535315
+      ],
+      "mean": 0.008321689507373943,
+      "sample_sd": 3.919149319053698e-05,
+      "min": 0.008285188029080008,
+      "max": 0.008363107134535315
+    },
+    "rod.global_signed_balance_defect": {
+      "values": [
+        3.653107859245665,
+        3.4850763057446557,
+        4.037402650821377
+      ],
+      "mean": 3.725195605270566,
+      "sample_sd": 0.2831317364967506,
+      "min": 3.4850763057446557,
+      "max": 4.037402650821377
+    },
+    "rod.global_symmetric_balance_defect": {
+      "values": [
+        0.0004912381967990833,
+        0.00046865071488466035,
+        0.000542845131696032
+      ],
+      "mean": 0.0005009113477932585,
+      "sample_sd": 3.803130630299167e-05,
+      "min": 0.00046865071488466035,
+      "max": 0.000542845131696032
+    },
+    "rod.rod_signed_balance_defect": {
+      "values": [
+        -17.889901504771103,
+        -18.051680888983526,
+        -18.270289609572046
+      ],
+      "mean": -18.070624001108893,
+      "sample_sd": 0.19090025848924075,
+      "min": -18.270289609572046,
+      "max": -17.889901504771103
+    },
+    "rod.rod_symmetric_balance_defect": {
+      "values": [
+        -0.03067126921295588,
+        -0.03090959129958056,
+        -0.03129025382200439
+      ],
+      "mean": -0.03095703811151361,
+      "sample_sd": 0.00031220808210501654,
+      "min": -0.03129025382200439,
+      "max": -0.03067126921295588
+    },
+    "rod.negative_angular_volume_fraction": {
+      "values": [
+        0.00010416666666666667,
+        6.944444444444444e-05,
+        8.680555555555556e-05
+      ],
+      "mean": 8.680555555555556e-05,
+      "sample_sd": 1.7361111111111114e-05,
+      "min": 6.944444444444444e-05,
+      "max": 0.00010416666666666667
+    },
+    "rod.incoming_angular_max": {
+      "values": [
+        1.862645149230957e-08,
+        2.2351741790771484e-08,
+        2.2351741790771484e-08
+      ],
+      "mean": 2.1109978357950847e-08,
+      "sample_sd": 2.1507973566264877e-09,
+      "min": 1.862645149230957e-08,
+      "max": 2.2351741790771484e-08
+    },
+    "rod.sum_cell_vs_boundary_leakage_difference": {
+      "values": [
+        1.1368683772161603e-13,
+        0.0,
+        0.0
+      ],
+      "mean": 3.789561257387201e-14,
+      "sample_sd": 6.563712636189232e-14,
+      "min": 0.0,
+      "max": 1.1368683772161603e-13
+    },
+    "rod.elapsed_training_seconds": {
+      "values": [
+        113405.14722156525,
+        170686.5368826875,
+        160215.89475274086
+      ],
+      "mean": 148102.52628566453,
+      "sample_sd": 30501.469998865632,
+      "min": 113405.14722156525,
+      "max": 170686.5368826875
+    },
+    "rod.REFL_relative_l2": {
+      "values": [
+        0.007490235544225257,
+        0.0072072983592305455,
+        0.00729861198736489
+      ],
+      "mean": 0.007332048630273564,
+      "sample_sd": 0.00014440176411642134,
+      "min": 0.0072072983592305455,
+      "max": 0.007490235544225257
+    },
+    "rod.FUEL_A_relative_l2": {
+      "values": [
+        0.0044885605789102756,
+        0.004346096204274903,
+        0.004407376254685886
+      ],
+      "mean": 0.004414011012623688,
+      "sample_sd": 7.146355378605132e-05,
+      "min": 0.004346096204274903,
+      "max": 0.0044885605789102756
+    },
+    "rod.FUEL_B_relative_l2": {
+      "values": [
+        0.004424929668370028,
+        0.004449731181953282,
+        0.004500071211257267
+      ],
+      "mean": 0.004458244020526859,
+      "sample_sd": 3.8287258746266364e-05,
+      "min": 0.004424929668370028,
+      "max": 0.004500071211257267
+    },
+    "rod.ROD_relative_l2": {
+      "values": [
+        0.0150644679233793,
+        0.015691725624081086,
+        0.014892016796312342
+      ],
+      "mean": 0.01521607011459091,
+      "sample_sd": 0.00042085742311136155,
+      "min": 0.014892016796312342,
+      "max": 0.015691725624081086
+    },
+    "rod.REFL_residual_rms_common_k": {
+      "values": [
+        0.0007348122002725748,
+        0.0007385711245199856,
+        0.0007339455688810143
+      ],
+      "mean": 0.0007357762978911917,
+      "sample_sd": 2.4588725883973143e-06,
+      "min": 0.0007339455688810143,
+      "max": 0.0007385711245199856
+    },
+    "rod.FUEL_B_residual_rms_common_k": {
+      "values": [
+        0.0012435992826244006,
+        0.0012667040894142703,
+        0.0012590334131244757
+      ],
+      "mean": 0.0012564455950543822,
+      "sample_sd": 1.1767779143586459e-05,
+      "min": 0.0012435992826244006,
+      "max": 0.0012667040894142703
+    },
+    "rod.FUEL_A_residual_rms_common_k": {
+      "values": [
+        0.0036579101680346087,
+        0.0035470831180714458,
+        0.0035944552113246434
+      ],
+      "mean": 0.0035998161658102323,
+      "sample_sd": 5.560767595963503e-05,
+      "min": 0.0035470831180714458,
+      "max": 0.0036579101680346087
+    },
+    "rod.ROD_residual_rms_common_k": {
+      "values": [
+        0.008285188029080008,
+        0.008316773358506507,
+        0.008363107134535315
+      ],
+      "mean": 0.008321689507373943,
+      "sample_sd": 3.919149319053698e-05,
+      "min": 0.008285188029080008,
+      "max": 0.008363107134535315
+    }
+  },
+  "paired_contrasts": {
+    "rod_minus_global.k_eff": {
+      "paired_differences": [
+        -0.0009474754333496094,
+        -0.001187443733215332,
+        -0.001063704490661621
+      ],
+      "mean": -0.0010662078857421875,
+      "sample_sd": 0.0001200037352556511,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001364313690052864,
+        -0.000768102081431511
+      ]
+    },
+    "rod_minus_global.k_ref": {
+      "paired_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "exploratory_95_percent_paired_t_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "rod_minus_global.k_relative_error": {
+      "paired_differences": [
+        -0.0009370175556382421,
+        -0.0011743371756054444,
+        -0.0010519637203020293
+      ],
+      "mean": -0.001054439483848572,
+      "sample_sd": 0.00011867917913095845,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001349254908338446,
+        -0.0007596240593586981
+      ]
+    },
+    "rod_minus_global.global_relative_l2": {
+      "paired_differences": [
+        -0.0001952808750892163,
+        -0.000641153828005143,
+        -0.0005118457118851935
+      ],
+      "mean": -0.00044942680499318426,
+      "sample_sd": 0.00022939651803958802,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.0010192793464209706,
+        0.00012042573643460206
+      ]
+    },
+    "rod_minus_global.rod_relative_l2": {
+      "paired_differences": [
+        -0.00827378545048067,
+        -0.008743455540183968,
+        -0.011173250931792248
+      ],
+      "mean": -0.009396830640818962,
+      "sample_sd": 0.0015562452524993248,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.013262758161430337,
+        -0.005530903120207587
+      ]
+    },
+    "rod_minus_global.rod_residual_rms_common_k": {
+      "paired_differences": [
+        -0.000997362666011534,
+        -0.0008910114496924488,
+        -0.0009912669789711812
+      ],
+      "mean": -0.0009598803648917213,
+      "sample_sd": 5.97200549285324e-05,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001108233205493069,
+        -0.0008115275242903735
+      ]
+    },
+    "rod_minus_global.global_signed_balance_defect": {
+      "paired_differences": [
+        -0.18225819542567478,
+        -0.25045206119477825,
+        -0.19594466417731837
+      ],
+      "mean": -0.2095516402659238,
+      "sample_sd": 0.03607579771592771,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.29916888985690654,
+        -0.11993439067494104
+      ]
+    },
+    "rod_minus_global.global_symmetric_balance_defect": {
+      "paired_differences": [
+        -2.498535823407884e-05,
+        -3.430989726924935e-05,
+        -2.6952431404160884e-05
+      ],
+      "mean": -2.8749228969163025e-05,
+      "sample_sd": 4.9150908609915715e-06,
+      "exploratory_95_percent_paired_t_interval": [
+        -4.095899153409077e-05,
+        -1.653946640423528e-05
+      ]
+    },
+    "rod_minus_global.rod_signed_balance_defect": {
+      "paired_differences": [
+        2.7938644054307247,
+        2.304787891115666,
+        2.3614539484987063
+      ],
+      "mean": 2.486702081681699,
+      "sample_sd": 0.2675150096032193,
+      "exploratory_95_percent_paired_t_interval": [
+        1.8221579578420983,
+        3.1512462055212995
+      ]
+    },
+    "rod_minus_global.rod_symmetric_balance_defect": {
+      "paired_differences": [
+        0.005093642128041521,
+        0.004338389249491186,
+        0.004369863778960946
+      ],
+      "mean": 0.004600631718831218,
+      "sample_sd": 0.0004272494695065385,
+      "exploratory_95_percent_paired_t_interval": [
+        0.003539285199264788,
+        0.005661978238397647
+      ]
+    },
+    "rod_minus_global.negative_angular_volume_fraction": {
+      "paired_differences": [
+        -2.8935185185185146e-06,
+        -1.7361111111111114e-05,
+        2.3148148148148157e-05
+      ],
+      "mean": 9.645061728395094e-07,
+      "sample_sd": 2.052835325404395e-05,
+      "exploratory_95_percent_paired_t_interval": [
+        -5.003075030758149e-05,
+        5.1959762653260506e-05
+      ]
+    },
+    "rod_minus_global.incoming_angular_max": {
+      "paired_differences": [
+        0.0,
+        3.725290298461914e-09,
+        3.725290298461914e-09
+      ],
+      "mean": 2.483526865641276e-09,
+      "sample_sd": 2.1507973566264877e-09,
+      "exploratory_95_percent_paired_t_interval": [
+        -2.8593499584884386e-09,
+        7.82640368977099e-09
+      ]
+    },
+    "rod_minus_global.sum_cell_vs_boundary_leakage_difference": {
+      "paired_differences": [
+        1.1368683772161603e-13,
+        -2.2737367544323206e-13,
+        0.0
+      ],
+      "mean": -3.789561257387201e-14,
+      "sample_sd": 1.7365951312648878e-13,
+      "exploratory_95_percent_paired_t_interval": [
+        -4.69289758151808e-13,
+        3.9349853300406395e-13
+      ]
+    },
+    "rod_minus_global.elapsed_training_seconds": {
+      "paired_differences": [
+        -2001.6221556663513,
+        16312.092607308325,
+        5892.462455511093
+      ],
+      "mean": 6734.310969051022,
+      "sample_sd": 9185.835225754443,
+      "exploratory_95_percent_paired_t_interval": [
+        -16084.568730028364,
+        29553.190668130406
+      ]
+    },
+    "rod_minus_global.REFL_relative_l2": {
+      "paired_differences": [
+        0.001680981077698894,
+        0.001108850893345145,
+        0.0012911305395377345
+      ],
+      "mean": 0.0013603208368605912,
+      "sample_sd": 0.0002922733479037777,
+      "exploratory_95_percent_paired_t_interval": [
+        0.0006342735911659878,
+        0.0020863680825551944
+      ]
+    },
+    "rod_minus_global.FUEL_A_relative_l2": {
+      "paired_differences": [
+        -0.0004354675910918076,
+        -0.0008848161354444717,
+        -0.0007401185774071305
+      ],
+      "mean": -0.0006868007679811366,
+      "sample_sd": 0.00022937005074650545,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001256587561008046,
+        -0.00011701397495422706
+      ]
+    },
+    "rod_minus_global.FUEL_B_relative_l2": {
+      "paired_differences": [
+        0.0007545570600392547,
+        0.0004263304210172375,
+        0.000576087353707456
+      ],
+      "mean": 0.0005856582782546494,
+      "sample_sd": 0.00016432249872868428,
+      "exploratory_95_percent_paired_t_interval": [
+        0.0001774585622583277,
+        0.0009938579942509712
+      ]
+    },
+    "rod_minus_global.ROD_relative_l2": {
+      "paired_differences": [
+        -0.00827378545048067,
+        -0.008743455540183968,
+        -0.011173250931792248
+      ],
+      "mean": -0.009396830640818962,
+      "sample_sd": 0.0015562452524993248,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.013262758161430337,
+        -0.005530903120207587
+      ]
+    },
+    "rod_minus_global.REFL_residual_rms_common_k": {
+      "paired_differences": [
+        0.00017296499550037588,
+        0.00016823539697053693,
+        0.00017076953472106135
+      ],
+      "mean": 0.00017065664239732472,
+      "sample_sd": 2.366819399728816e-06,
+      "exploratory_95_percent_paired_t_interval": [
+        0.00016477713706933498,
+        0.00017653614772531446
+      ]
+    },
+    "rod_minus_global.FUEL_B_residual_rms_common_k": {
+      "paired_differences": [
+        0.00010626250737057045,
+        9.395283916297762e-05,
+        0.00011539936370736129
+      ],
+      "mean": 0.00010520490341363645,
+      "sample_sd": 1.0762306832436283e-05,
+      "exploratory_95_percent_paired_t_interval": [
+        7.846985114474779e-05,
+        0.0001319399556825251
+      ]
+    },
+    "rod_minus_global.FUEL_A_residual_rms_common_k": {
+      "paired_differences": [
+        -0.00026276131809532853,
+        -0.00023929374464354324,
+        -0.00031419126758913066
+      ],
+      "mean": -0.00027208211010933413,
+      "sample_sd": 3.830884504487785e-05,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.00036724655678249386,
+        -0.0001769176634361744
+      ]
+    },
+    "rod_minus_global.ROD_residual_rms_common_k": {
+      "paired_differences": [
+        -0.000997362666011534,
+        -0.0008910114496924488,
+        -0.0009912669789711812
+      ],
+      "mean": -0.0009598803648917213,
+      "sample_sd": 5.97200549285324e-05,
+      "exploratory_95_percent_paired_t_interval": [
+        -0.001108233205493069,
+        -0.0008115275242903735
+      ]
+    }
+  }
+}

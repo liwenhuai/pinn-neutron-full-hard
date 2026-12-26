@@ -1,0 +1,90 @@
+{
+  "name": "product_s8_mesh60",
+  "quadrature": {
+    "order": 8,
+    "direction_count": 64,
+    "weight_sum": 12.566370614359172,
+    "moment_x2": 4.188790204786393,
+    "moment_x4": 2.5132741228718354,
+    "min_abs_component": 0.10677031774354857
+  },
+  "mesh": 60,
+  "k_eff": 0.48217401223005213,
+  "iterations": 53,
+  "wall_seconds": 11.725034299999606,
+  "balance": {
+    "production": 1.0,
+    "absorption": 0.4189163463969846,
+    "leakage": 1.6550236776031821,
+    "k_balance": 0.4821740206697123,
+    "relative_balance_residual": 1.750334902530436e-08,
+    "vacuum_face_leakage": {
+      "right": 0.5520591983046287,
+      "top": 0.5520591983046265,
+      "back": 0.550905280993927
+    }
+  },
+  "history": [
+    {
+      "iteration": 1,
+      "k_eff": 0.4201349749411473,
+      "delta_k": 0.5798650250588526,
+      "max_relative_delta_phi": 0.6975186842639693
+    },
+    {
+      "iteration": 2,
+      "k_eff": 0.31440950959799874,
+      "delta_k": 0.10572546534314858,
+      "max_relative_delta_phi": 0.8628250683603069
+    },
+    {
+      "iteration": 3,
+      "k_eff": 0.3412543140923902,
+      "delta_k": 0.026844804494391472,
+      "max_relative_delta_phi": 0.450542171968635
+    },
+    {
+      "iteration": 4,
+      "k_eff": 0.3879483101268174,
+      "delta_k": 0.0466939960344272,
+      "max_relative_delta_phi": 0.35768834015542295
+    },
+    {
+      "iteration": 5,
+      "k_eff": 0.4234687653615731,
+      "delta_k": 0.035520455234755666,
+      "max_relative_delta_phi": 0.2307149603775901
+    },
+    {
+      "iteration": 10,
+      "k_eff": 0.4681429618019036,
+      "delta_k": 0.004199573963606595,
+      "max_relative_delta_phi": 0.04652879965012387
+    },
+    {
+      "iteration": 20,
+      "k_eff": 0.48151923090119536,
+      "delta_k": 0.00023720009726813096,
+      "max_relative_delta_phi": 0.0023683272289897702
+    },
+    {
+      "iteration": 30,
+      "k_eff": 0.48214446016284945,
+      "delta_k": 1.0737798350590744e-05,
+      "max_relative_delta_phi": 0.00010837822142111813
+    },
+    {
+      "iteration": 40,
+      "k_eff": 0.48217269966972426,
+      "delta_k": 4.851086738977273e-07,
+      "max_relative_delta_phi": 4.905839326125173e-06
+    },
+    {
+      "iteration": 50,
+      "k_eff": 0.48217397568452025,
+      "delta_k": 2.1923937387757775e-08,
+      "max_relative_delta_phi": 2.2178126649290992e-07
+    }
+  ],
+  "conservation_gate_passed": true
+}

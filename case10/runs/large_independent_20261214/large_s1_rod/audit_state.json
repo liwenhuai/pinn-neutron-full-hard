@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "wall_seconds": 736.3011145591736,
+  "command": [
+    ".\\.venv-cu118\\Scripts\\python.exe",
+    "-u",
+    ".\\CASE10\\revision_physics_audit.py",
+    "--ckpt",
+    ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s1_rod\\outer_200.pt",
+    "--out",
+    ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\large_s1_rod\\unified_physics.json",
+    "--ref",
+    ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_120x120x128.npz",
+    "--ref",
+    ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_240x240x256.npz",
+    "--ref",
+    ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_480x480x512.npz"
+  ]
+}

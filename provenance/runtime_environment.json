@@ -1,0 +1,13 @@
+{
+  "recorded_date": "2026-12-26",
+  "scope": "Current authors' local Python environment used for revision analysis; not a claim that every historical trajectory used an identical environment.",
+  "python": "3.12.16",
+  "torch": "2.4.1+cu118",
+  "torch_cuda": "11.8",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "numba": "0.68.1",
+  "openmc": "Optional for new Monte Carlo calculations; not required to read the archived NPZ outputs. Historical output files do not establish every original OpenMC version.",
+  "hardware_note": "Revision calculations used authors' local NVIDIA GPUs and remote L20 resources as recorded in the manuscript and run provenance. This file records software versions only and does not assert physical peak-memory or energy measurements."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "training_power_resume_wall_seconds": 40127.901057481766,
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 39969.04959607124
+  },
+  "power_recovery": "same trajectory resumed from own outer-131 checkpoint"
+}

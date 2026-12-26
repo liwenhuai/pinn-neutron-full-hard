@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "completion": {
+    "status": "completed",
+    "completed_outer": 200,
+    "inner_per_outer": 100,
+    "completed_updates": 20000,
+    "elapsed_training_seconds": 14489.336126804352
+  },
+  "seed_index": 5,
+  "arm": "global",
+  "segment_count": 3,
+  "cumulative_active_wall_seconds": 139809.81233380435,
+  "cumulative_training_seconds": 139548.34890151024,
+  "initial_random_sha256": "ed7ad7c66d958bd1aa433770e36de5ff44f99a0f9aa98ec5893678fba571f852",
+  "final_checkpoint": "outer_200.pt",
+  "final_checkpoint_sha256": "30d6eabbb78e42f721f5bfd44a781eb148cb6580ac74e517ab523ed078caf376",
+  "intermediate_outer_checkpoints_retained": false,
+  "segmented_same_trajectory": true,
+  "optimizer_state_restored_on_resume": true,
+  "execution_site": "l20_gpu0_then_local_3x2080ti",
+  "site_migration_note": "Owner-requested L20 GPU0 -> local three-card migration at saved outer 168",
+  "parallel_equivalence": "identical seeded global sampling, disjoint shards, SUM gradients",
+  "schedule_timezone": "Asia/Shanghai",
+  "physics_audit": "deferred to local full 120/240/480 reference audit",
+  "manual_local_finalization": true,
+  "finalized_unix": 1798079032.1057677
+}

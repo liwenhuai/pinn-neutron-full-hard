@@ -1,0 +1,382 @@
+{
+  "status": "pass",
+  "purpose": "remote physics audit without unused angular arrays",
+  "required_arrays": [
+    "phi",
+    "x",
+    "y",
+    "z",
+    "k_eff",
+    "bc_left",
+    "bc_right",
+    "bc_bottom",
+    "bc_top",
+    "bc_front",
+    "bc_back"
+  ],
+  "references": [
+    {
+      "source": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_120x120x128.npz",
+      "compact_copy": ".\\EAAI_revision\\results\\audit_refs\\reference_6V_s4_120x120x128.npz",
+      "source_bytes": 368648632,
+      "compact_bytes": 7146867,
+      "compact_sha256": "a428a9a1ab76c84b24fe708c014334ceed6f9360c85554b6baa5542a40d54bc2",
+      "source_member_provenance": {
+        "phi": {
+          "crc32": "9c38d362",
+          "uncompressed_npy_bytes": 14745728
+        },
+        "x": {
+          "crc32": "dc84c2f9",
+          "uncompressed_npy_bytes": 1088
+        },
+        "y": {
+          "crc32": "dc84c2f9",
+          "uncompressed_npy_bytes": 1088
+        },
+        "z": {
+          "crc32": "783027e4",
+          "uncompressed_npy_bytes": 1152
+        },
+        "k_eff": {
+          "crc32": "b4d29926",
+          "uncompressed_npy_bytes": 136
+        },
+        "bc_left": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_right": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_bottom": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_top": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_front": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_back": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        }
+      },
+      "arrays": {
+        "phi": {
+          "sha256": "a067f2306c0e855b6c40774086177cc0afe293aa32d415519a881bb733e3178c",
+          "dtype": "float64",
+          "shape": [
+            128,
+            120,
+            120
+          ]
+        },
+        "x": {
+          "sha256": "7db525dbe501c9f8e83ad602fe81c9b2af2717c21c030ae8a2cfcf06cdc3a02c",
+          "dtype": "float64",
+          "shape": [
+            120
+          ]
+        },
+        "y": {
+          "sha256": "7db525dbe501c9f8e83ad602fe81c9b2af2717c21c030ae8a2cfcf06cdc3a02c",
+          "dtype": "float64",
+          "shape": [
+            120
+          ]
+        },
+        "z": {
+          "sha256": "33ad2f3411259110e9ff7d6f2fdbc52dab2a8e36342b55fb4777533bd11db22c",
+          "dtype": "float64",
+          "shape": [
+            128
+          ]
+        },
+        "k_eff": {
+          "sha256": "c7e78704f9a6f8024eaf566d20d92fd779a7feece7fdde69f69970fba1d9cfed",
+          "dtype": "float64",
+          "shape": []
+        },
+        "bc_left": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_right": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_bottom": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_top": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_front": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_back": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        }
+      },
+      "note": "Exact array copies; no interpolation or numerical modification."
+    },
+    {
+      "source": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_240x240x256.npz",
+      "compact_copy": ".\\EAAI_revision\\results\\audit_refs\\reference_6V_s4_240x240x256.npz",
+      "source_bytes": 2949132544,
+      "compact_bytes": 71700816,
+      "compact_sha256": "cb058ec0c97de262562018ad40afb30b69c8c7d9095c2baffe7dfde9a04dd919",
+      "source_member_provenance": {
+        "phi": {
+          "crc32": "37ad2fe6",
+          "uncompressed_npy_bytes": 117964928
+        },
+        "x": {
+          "crc32": "826d26be",
+          "uncompressed_npy_bytes": 2048
+        },
+        "y": {
+          "crc32": "826d26be",
+          "uncompressed_npy_bytes": 2048
+        },
+        "z": {
+          "crc32": "70c2420e",
+          "uncompressed_npy_bytes": 2176
+        },
+        "k_eff": {
+          "crc32": "21690d47",
+          "uncompressed_npy_bytes": 136
+        },
+        "bc_left": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_right": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_bottom": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_top": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_front": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_back": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        }
+      },
+      "arrays": {
+        "phi": {
+          "sha256": "7228739d61e07d30a82806fc6d8b289d4a12ce77973e963d3fafca6b386fcfc1",
+          "dtype": "float64",
+          "shape": [
+            256,
+            240,
+            240
+          ]
+        },
+        "x": {
+          "sha256": "8b660f0c51ba32f54fb835c3a3db8f8014ce3078af0ec42b8bed969d16b024df",
+          "dtype": "float64",
+          "shape": [
+            240
+          ]
+        },
+        "y": {
+          "sha256": "8b660f0c51ba32f54fb835c3a3db8f8014ce3078af0ec42b8bed969d16b024df",
+          "dtype": "float64",
+          "shape": [
+            240
+          ]
+        },
+        "z": {
+          "sha256": "900c095a2769b6e575fc83ce79270b375706073806d342346eed8966201dfc8d",
+          "dtype": "float64",
+          "shape": [
+            256
+          ]
+        },
+        "k_eff": {
+          "sha256": "3cdcdb153cadac321d334814295ffcd2f241837272e6cdc7f0cec959b1c04df9",
+          "dtype": "float64",
+          "shape": []
+        },
+        "bc_left": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_right": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_bottom": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_top": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_front": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_back": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        }
+      },
+      "note": "Exact array copies; no interpolation or numerical modification."
+    },
+    {
+      "source": ".\\CASE10\\results\\six_vacuum\\reference_6V_s4_480x480x512.npz",
+      "compact_copy": ".\\EAAI_revision\\results\\audit_refs\\reference_6V_s4_480x480x512.npz",
+      "source_bytes": 23592978432,
+      "compact_bytes": 614084619,
+      "compact_sha256": "6334d59936afc90eabac5e3a730bc101187646f227999d0f4bd45ce86b405f97",
+      "source_member_provenance": {
+        "phi": {
+          "crc32": "cf12ba0f",
+          "uncompressed_npy_bytes": 943718528
+        },
+        "x": {
+          "crc32": "6534a744",
+          "uncompressed_npy_bytes": 3968
+        },
+        "y": {
+          "crc32": "6534a744",
+          "uncompressed_npy_bytes": 3968
+        },
+        "z": {
+          "crc32": "a9fe8eda",
+          "uncompressed_npy_bytes": 4224
+        },
+        "k_eff": {
+          "crc32": "9fde9043",
+          "uncompressed_npy_bytes": 136
+        },
+        "bc_left": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_right": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_bottom": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_top": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_front": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        },
+        "bc_back": {
+          "crc32": "851c0e43",
+          "uncompressed_npy_bytes": 132
+        }
+      },
+      "arrays": {
+        "phi": {
+          "sha256": "b5ca0f67fee84f9574bd0d4adb5f48e51a3c161fe79b22de294234c2fdcee3fe",
+          "dtype": "float64",
+          "shape": [
+            512,
+            480,
+            480
+          ]
+        },
+        "x": {
+          "sha256": "a372ebbe1f58325388a3098eab8a0bfb83a2dd7d2e2ce8fcb1d84ab2b582ca7c",
+          "dtype": "float64",
+          "shape": [
+            480
+          ]
+        },
+        "y": {
+          "sha256": "a372ebbe1f58325388a3098eab8a0bfb83a2dd7d2e2ce8fcb1d84ab2b582ca7c",
+          "dtype": "float64",
+          "shape": [
+            480
+          ]
+        },
+        "z": {
+          "sha256": "aabadf3041790f62966370e7c2dfb326aff206f7b7c3173708ad0502b516e2f2",
+          "dtype": "float64",
+          "shape": [
+            512
+          ]
+        },
+        "k_eff": {
+          "sha256": "e4cd6fce1b01f09c98f9265931d612faebd148e2af2dba3c02ca10e15d887438",
+          "dtype": "float64",
+          "shape": []
+        },
+        "bc_left": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_right": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_bottom": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_top": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_front": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        },
+        "bc_back": {
+          "sha256": "a71962744b947463b61084e87b378f086ea8f9ee7178f55d12e7100cfa23f22d",
+          "dtype": "<U1",
+          "shape": []
+        }
+      },
+      "note": "Exact array copies; no interpolation or numerical modification."
+    }
+  ]
+}

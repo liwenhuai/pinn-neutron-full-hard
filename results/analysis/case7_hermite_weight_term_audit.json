@@ -1,0 +1,41 @@
+{
+  "checkpoint": ".\\CASE7-3D-forward\\\u8ba1\u7b973\\case3d_results\\3d_v8_all_hard_buffer_seed3111_method_iterative_ie_SN4\\3d_v8_all_hard_buffer_seed3111_method_iterative_final_ckpt.pt",
+  "precision": "float64",
+  "k_eff": 0.4782882034778595,
+  "groups": {
+    "reflective_layer": {
+      "points": 128,
+      "directions": 24,
+      "reconstruction_max_abs": 0.0,
+      "weight_derivative_rms": 24.679875931054173,
+      "weight_stream_rms": 0.13111945552115822,
+      "full_stream_rms": 0.16140800665091615,
+      "weight_stream_to_full_stream_l2": 0.8123479017043792,
+      "residual_rms": 0.025469415080110473,
+      "residual_to_source_rms": 0.09813881417779582,
+      "residual_without_weight_rms": 0.12991531496541917,
+      "residual_without_weight_to_source_rms": 0.500590018032946,
+      "source_rms": 0.2595243818003356,
+      "weight_stream_max_abs": 1.0027658892132887,
+      "residual_max_abs": 0.17253233653346423
+    },
+    "vacuum_layer": {
+      "points": 128,
+      "directions": 24,
+      "reconstruction_max_abs": 0.0,
+      "weight_derivative_rms": 25.320740816038164,
+      "weight_stream_rms": 0.020350874946767326,
+      "full_stream_rms": 0.06678892172126868,
+      "weight_stream_to_full_stream_l2": 0.3047043494982293,
+      "residual_rms": 0.01968710628736522,
+      "residual_to_source_rms": 0.2889779392762177,
+      "residual_without_weight_rms": 0.018449880863888362,
+      "residual_without_weight_to_source_rms": 0.2708172787871775,
+      "source_rms": 0.06812667547105535,
+      "weight_stream_max_abs": 0.07539293617271074,
+      "residual_max_abs": 0.08601617308286638
+    }
+  },
+  "interpretation": "The weight derivative is a required part of Omega.grad(psi), not a coding artifact. The residual excluding this term is diagnostic only and is not an alternative transport equation.",
+  "reflective_to_vacuum_weight_stream_rms_ratio": 6.44293947381295
+}

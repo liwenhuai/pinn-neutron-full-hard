@@ -1,0 +1,31 @@
+{
+  "run_dir": ".\\EAAI_revision\\results\\case6_inverse_matrix\\2d_inverse_all_hard_buffer_seed101_char_noise_n0.00_m64_uniform_kb+0.00_r0_rep0",
+  "checkpoint": ".\\EAAI_revision\\results\\case6_inverse_matrix\\2d_inverse_all_hard_buffer_seed101_char_noise_n0.00_m64_uniform_kb+0.00_r0_rep0\\inverse_ckpt_epoch_1000.pt",
+  "checkpoint_epoch_zero_based": 999,
+  "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+  "torch_version": "2.4.1+cu118",
+  "reference_grid_shape": [
+    200,
+    200
+  ],
+  "spatial_points": 40000,
+  "directions": 32,
+  "angular_inputs_per_full_inference": 1280000,
+  "chunk_points": 128,
+  "repeats": 3,
+  "full_grid_seconds": [
+    8.747149600007106,
+    8.682191699976102,
+    8.771475500019733
+  ],
+  "mean_full_grid_seconds": 8.73360560000098,
+  "std_full_grid_seconds": 0.04615711418278048,
+  "mean_milliseconds_per_angular_input": 0.0068231293750007655,
+  "peak_allocated_mib": 32.83349609375,
+  "model_trainable_parameters": 1928457,
+  "inferred_physical_parameters": 1,
+  "total_trainable_parameters": 1928458,
+  "training_wall_seconds_including_resume": 2699.580278399999,
+  "training_peak_allocated_mib": 6295.6396484375,
+  "note": "Full-grid inference includes angular-to-scalar reduction; timing excludes file input/output and model loading."
+}

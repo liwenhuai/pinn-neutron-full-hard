@@ -1,0 +1,13 @@
+{
+  "rod_cells": 2,
+  "guaranteed_cells_per_batch": 150,
+  "uniform_points_per_cell": 20,
+  "extra_points": 3000,
+  "adaptive_domain": "global",
+  "active_nodes": 252,
+  "reference_used_in_sampling": false,
+  "shell_cells": null,
+  "shell_cm": 0.0,
+  "shell_frac": 0.5,
+  "shell_points_per_batch": 0
+}

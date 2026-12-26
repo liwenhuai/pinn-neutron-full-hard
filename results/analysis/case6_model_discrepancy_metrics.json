@@ -1,0 +1,1096 @@
+{
+  "records": [
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_model_st+0.05_n0.00_m64_uniform_rep0",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed101_char_model_st+0.05_n0.00_m64_uniform_rep0",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.00_m64_uniform",
+      "run_tag": "model_st+0.05_n0.00_m64_uniform_rep0",
+      "seed": 101,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7884916663169861
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.01150833368301396
+      ],
+      "absolute_relative_error": [
+        0.01438541710376745
+      ],
+      "normalized_flux_relative_l2": 0.0037029634695500135,
+      "final_measurement_rmse": 0.0008173710792290001,
+      "wall_seconds": 13007.717823000043,
+      "peak_gpu_allocated_mib": 17614.6279296875,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.788508951663971
+        ],
+        [
+          0.7884982228279114
+        ],
+        [
+          0.7884916663169861
+        ]
+      ],
+      "last_interval_absolute_change": [
+        6.556510925292969e-06
+      ],
+      "last_interval_relative_change": [
+        8.195638656616211e-06
+      ],
+      "final_logged_pde_loss": 0.005901431664824486,
+      "final_logged_measurement_mse": 6.680954811599804e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_model_st+0.05_n0.05_m64_uniform_rep0",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed101_char_model_st+0.05_n0.05_m64_uniform_rep0",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.05_m64_uniform",
+      "run_tag": "model_st+0.05_n0.05_m64_uniform_rep0",
+      "seed": 101,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7945379018783569
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.005462098121643111
+      ],
+      "absolute_relative_error": [
+        0.0068276226520538885
+      ],
+      "normalized_flux_relative_l2": 0.041090305894613266,
+      "final_measurement_rmse": 0.0008438767257022032,
+      "wall_seconds": 13235.45531530003,
+      "peak_gpu_allocated_mib": 17614.6279296875,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7945499420166016
+        ],
+        [
+          0.7945418357849121
+        ],
+        [
+          0.7945379018783569
+        ]
+      ],
+      "last_interval_absolute_change": [
+        3.933906555175781e-06
+      ],
+      "last_interval_relative_change": [
+        4.9173831939697266e-06
+      ],
+      "final_logged_pde_loss": 0.010116160847246647,
+      "final_logged_measurement_mse": 7.121279281818715e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_model_st-0.05_n0.00_m64_uniform_rep0",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed101_char_model_st-0.05_n0.00_m64_uniform_rep0",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.00_m64_uniform",
+      "run_tag": "model_st-0.05_n0.00_m64_uniform_rep0",
+      "seed": 101,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7728457450866699
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.027154254913330123
+      ],
+      "absolute_relative_error": [
+        0.03394281864166265
+      ],
+      "normalized_flux_relative_l2": 0.003795899683609605,
+      "final_measurement_rmse": 0.0006408384505938874,
+      "wall_seconds": 13041.025406,
+      "peak_gpu_allocated_mib": 17614.6279296875,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7728674411773682
+        ],
+        [
+          0.7728544473648071
+        ],
+        [
+          0.7728457450866699
+        ]
+      ],
+      "last_interval_absolute_change": [
+        8.702278137207031e-06
+      ],
+      "last_interval_relative_change": [
+        1.0877847671508789e-05
+      ],
+      "final_logged_pde_loss": 0.006068533752113581,
+      "final_logged_measurement_mse": 4.1067391975957435e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed101_char_model_st-0.05_n0.05_m64_uniform_rep0",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed101_char_model_st-0.05_n0.05_m64_uniform_rep0",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.05_m64_uniform",
+      "run_tag": "model_st-0.05_n0.05_m64_uniform_rep0",
+      "seed": 101,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7784537672996521
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.021546232700347945
+      ],
+      "absolute_relative_error": [
+        0.02693279087543493
+      ],
+      "normalized_flux_relative_l2": 0.04118349030613899,
+      "final_measurement_rmse": 0.0012900871394167567,
+      "wall_seconds": 13356.485349299968,
+      "peak_gpu_allocated_mib": 17614.6279296875,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7784688472747803
+        ],
+        [
+          0.778458833694458
+        ],
+        [
+          0.7784537672996521
+        ]
+      ],
+      "last_interval_absolute_change": [
+        5.066394805908203e-06
+      ],
+      "last_interval_relative_change": [
+        6.332993507385254e-06
+      ],
+      "final_logged_pde_loss": 0.010496551170945168,
+      "final_logged_measurement_mse": 1.6643248272885103e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_model_st+0.05_n0.00_m64_uniform_rep1",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed202_char_model_st+0.05_n0.00_m64_uniform_rep1",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.00_m64_uniform",
+      "run_tag": "model_st+0.05_n0.00_m64_uniform_rep1",
+      "seed": 202,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7828470468521118
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.017152953147888228
+      ],
+      "absolute_relative_error": [
+        0.021441191434860285
+      ],
+      "normalized_flux_relative_l2": 0.0032047333661466837,
+      "final_measurement_rmse": 0.0008650879088718363,
+      "wall_seconds": 13252.306766399997,
+      "peak_gpu_allocated_mib": 17634.32470703125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7828060388565063
+        ],
+        [
+          0.7828359007835388
+        ],
+        [
+          0.7828470468521118
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.1146068572998047e-05
+      ],
+      "last_interval_relative_change": [
+        1.3932585716247559e-05
+      ],
+      "final_logged_pde_loss": 0.006738155614584684,
+      "final_logged_measurement_mse": 7.483770900762465e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_model_st+0.05_n0.05_m64_uniform_rep1",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed202_char_model_st+0.05_n0.05_m64_uniform_rep1",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.05_m64_uniform",
+      "run_tag": "model_st+0.05_n0.05_m64_uniform_rep1",
+      "seed": 202,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.784247100353241
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.015752899646759078
+      ],
+      "absolute_relative_error": [
+        0.019691124558448847
+      ],
+      "normalized_flux_relative_l2": 0.04430809244513512,
+      "final_measurement_rmse": 0.0008822834711033283,
+      "wall_seconds": 13064.067805300001,
+      "peak_gpu_allocated_mib": 17634.32470703125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7842084169387817
+        ],
+        [
+          0.7842368483543396
+        ],
+        [
+          0.784247100353241
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.0251998901367188e-05
+      ],
+      "last_interval_relative_change": [
+        1.2814998626708984e-05
+      ],
+      "final_logged_pde_loss": 0.013329175300896168,
+      "final_logged_measurement_mse": 7.784241233821376e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_model_st-0.05_n0.00_m64_uniform_rep1",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed202_char_model_st-0.05_n0.00_m64_uniform_rep1",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.00_m64_uniform",
+      "run_tag": "model_st-0.05_n0.00_m64_uniform_rep1",
+      "seed": 202,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7655938267707825
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.034406173229217574
+      ],
+      "absolute_relative_error": [
+        0.04300771653652197
+      ],
+      "normalized_flux_relative_l2": 0.0032692300155758858,
+      "final_measurement_rmse": 0.0014041494974040224,
+      "wall_seconds": 13246.439389499981,
+      "peak_gpu_allocated_mib": 17634.32470703125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7655511498451233
+        ],
+        [
+          0.765582263469696
+        ],
+        [
+          0.7655938267707825
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.1563301086425781e-05
+      ],
+      "last_interval_relative_change": [
+        1.4454126358032227e-05
+      ],
+      "final_logged_pde_loss": 0.007247414905577898,
+      "final_logged_measurement_mse": 1.9716358110599685e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed202_char_model_st-0.05_n0.05_m64_uniform_rep1",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed202_char_model_st-0.05_n0.05_m64_uniform_rep1",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.05_m64_uniform",
+      "run_tag": "model_st-0.05_n0.05_m64_uniform_rep1",
+      "seed": 202,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7674042582511902
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.03259574174880986
+      ],
+      "absolute_relative_error": [
+        0.040744677186012324
+      ],
+      "normalized_flux_relative_l2": 0.044389694929122925,
+      "final_measurement_rmse": 0.0010469448199398694,
+      "wall_seconds": 13078.527766799962,
+      "peak_gpu_allocated_mib": 17634.32470703125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7673623561859131
+        ],
+        [
+          0.7673926949501038
+        ],
+        [
+          0.7674042582511902
+        ]
+      ],
+      "last_interval_absolute_change": [
+        1.1563301086425781e-05
+      ],
+      "last_interval_relative_change": [
+        1.4454126358032227e-05
+      ],
+      "final_logged_pde_loss": 0.013592234812676907,
+      "final_logged_measurement_mse": 1.0960934559989255e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_model_st+0.05_n0.00_m64_uniform_rep2",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed303_char_model_st+0.05_n0.00_m64_uniform_rep2",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.00_m64_uniform",
+      "run_tag": "model_st+0.05_n0.00_m64_uniform_rep2",
+      "seed": 303,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7886261343955994
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.01137386560440068
+      ],
+      "absolute_relative_error": [
+        0.014217332005500849
+      ],
+      "normalized_flux_relative_l2": 0.0033690338023006916,
+      "final_measurement_rmse": 0.0006641841609111176,
+      "wall_seconds": 13041.645438899985,
+      "peak_gpu_allocated_mib": 17644.62158203125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7886238098144531
+        ],
+        [
+          0.7886202335357666
+        ],
+        [
+          0.7886261343955994
+        ]
+      ],
+      "last_interval_absolute_change": [
+        5.900859832763672e-06
+      ],
+      "last_interval_relative_change": [
+        7.37607479095459e-06
+      ],
+      "final_logged_pde_loss": 0.006060422398149967,
+      "final_logged_measurement_mse": 4.4114059960520535e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_model_st+0.05_n0.05_m64_uniform_rep2",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed303_char_model_st+0.05_n0.05_m64_uniform_rep2",
+      "group": "model_st+0.05",
+      "config_id": "model_st+0.05_n0.05_m64_uniform",
+      "run_tag": "model_st+0.05_n0.05_m64_uniform_rep2",
+      "seed": 303,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7776671051979065
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.02233289480209355
+      ],
+      "absolute_relative_error": [
+        0.027916118502616938
+      ],
+      "normalized_flux_relative_l2": 0.049495816230773926,
+      "final_measurement_rmse": 0.0011462538475126064,
+      "wall_seconds": 13219.068683599995,
+      "peak_gpu_allocated_mib": 17644.62158203125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7776668071746826
+        ],
+        [
+          0.7776622772216797
+        ],
+        [
+          0.7776671051979065
+        ]
+      ],
+      "last_interval_absolute_change": [
+        4.827976226806641e-06
+      ],
+      "last_interval_relative_change": [
+        6.034970283508301e-06
+      ],
+      "final_logged_pde_loss": 0.011274105869233608,
+      "final_logged_measurement_mse": 1.3138978829374537e-06
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_model_st-0.05_n0.00_m64_uniform_rep2",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed303_char_model_st-0.05_n0.00_m64_uniform_rep2",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.00_m64_uniform",
+      "run_tag": "model_st-0.05_n0.00_m64_uniform_rep2",
+      "seed": 303,
+      "noise": 0.0,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7726129293441772
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.0273870706558228
+      ],
+      "absolute_relative_error": [
+        0.0342338383197785
+      ],
+      "normalized_flux_relative_l2": 0.0033671229612082243,
+      "final_measurement_rmse": 0.0008716451520779986,
+      "wall_seconds": 13142.432333600009,
+      "peak_gpu_allocated_mib": 17644.62158203125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7726091742515564
+        ],
+        [
+          0.772606372833252
+        ],
+        [
+          0.7726129293441772
+        ]
+      ],
+      "last_interval_absolute_change": [
+        6.556510925292969e-06
+      ],
+      "last_interval_relative_change": [
+        8.195638656616211e-06
+      ],
+      "final_logged_pde_loss": 0.006357464008033276,
+      "final_logged_measurement_mse": 7.597652711410774e-07
+    },
+    {
+      "name": "2d_inverse_all_hard_buffer_seed303_char_model_st-0.05_n0.05_m64_uniform_rep2",
+      "path": "results\\case6_model_discrepancy_physical\\2d_inverse_all_hard_buffer_seed303_char_model_st-0.05_n0.05_m64_uniform_rep2",
+      "group": "model_st-0.05",
+      "config_id": "model_st-0.05_n0.05_m64_uniform",
+      "run_tag": "model_st-0.05_n0.05_m64_uniform_rep2",
+      "seed": 303,
+      "noise": 0.05,
+      "sensors": 64,
+      "epochs": 3000,
+      "n_interior": 2000,
+      "n_bc_per_face": 500,
+      "n_leak_sample": 500,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "inferred": [
+        0.7616379261016846
+      ],
+      "truth": [
+        0.8
+      ],
+      "signed_error": [
+        -0.038362073898315474
+      ],
+      "absolute_relative_error": [
+        0.04795259237289434
+      ],
+      "normalized_flux_relative_l2": 0.049125105142593384,
+      "final_measurement_rmse": 0.000927371656886537,
+      "wall_seconds": 13245.742302500003,
+      "peak_gpu_allocated_mib": 17644.62158203125,
+      "model_trainable_parameters": 1928457,
+      "trainable_parameters": 1928458,
+      "last_logged_epoch": 2999,
+      "last_three_parameter_values": [
+        [
+          0.7616369724273682
+        ],
+        [
+          0.7616328001022339
+        ],
+        [
+          0.7616379261016846
+        ]
+      ],
+      "last_interval_absolute_change": [
+        5.125999450683594e-06
+      ],
+      "last_interval_relative_change": [
+        6.407499313354492e-06
+      ],
+      "final_logged_pde_loss": 0.011637929826974869,
+      "final_logged_measurement_mse": 8.600181899964809e-07
+    }
+  ],
+  "summaries": {
+    "model_st+0.05_n0.00_m64_uniform": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "model_st+0.05",
+      "noise": 0.0,
+      "sensors": 64,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7866549491882324,
+            "sample_std": 0.0032984254678734308,
+            "min": 0.7828470468521118,
+            "max": 0.7886261343955994,
+            "t95_halfwidth": 0.008193743094142116,
+            "t95_lower": 0.7784612060940903,
+            "t95_upper": 0.7948486922823745
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.013345050811767623,
+            "sample_std": 0.0032984254678734308,
+            "min": -0.017152953147888228,
+            "max": -0.01137386560440068,
+            "t95_halfwidth": 0.008193743094142116,
+            "t95_lower": -0.021538793905909737,
+            "t95_upper": -0.005151307717625507
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.016681313514709528,
+            "sample_std": 0.004123031834841789,
+            "min": 0.014217332005500849,
+            "max": 0.021441191434860285,
+            "t95_halfwidth": 0.010242178867677646,
+            "t95_lower": 0.006439134647031882,
+            "t95_upper": 0.026923492382387174
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 9.834766387939453e-06,
+            "sample_std": 3.5723960681965506e-06,
+            "min": 7.37607479095459e-06,
+            "max": 1.3932585716247559e-05,
+            "t95_halfwidth": 8.874323794315657e-06,
+            "t95_lower": 9.604425936237965e-07,
+            "t95_upper": 1.870909018225511e-05
+          },
+          "success_below_5pct_count": 3
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.003425576879332463,
+        "sample_std": 0.00025388215505326247,
+        "min": 0.0032047333661466837,
+        "max": 0.0037029634695500135,
+        "t95_halfwidth": 0.0006306782357082539,
+        "t95_lower": 0.002794898643624209,
+        "t95_upper": 0.0040562551150407165
+      },
+      "wall_seconds": {
+        "n": 3,
+        "mean": 13100.556676100008,
+        "sample_std": 132.50976646913475,
+        "min": 13007.717823000043,
+        "max": 13252.306766399997,
+        "t95_halfwidth": 329.172508061207,
+        "t95_lower": 12771.384168038801,
+        "t95_upper": 13429.729184161215
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 17631.19140625,
+        "sample_std": 15.24034040199796,
+        "min": 17614.6279296875,
+        "max": 17644.62158203125,
+        "t95_halfwidth": 37.85910433251532,
+        "t95_lower": 17593.332301917486,
+        "t95_upper": 17669.050510582514
+      }
+    },
+    "model_st+0.05_n0.05_m64_uniform": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "model_st+0.05",
+      "noise": 0.05,
+      "sensors": 64,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": 0.05,
+      "sigma_s_model_bias": 0.05,
+      "regions": [
+        0
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7854840358098348,
+            "sample_std": 0.008503143662852502,
+            "min": 0.7776671051979065,
+            "max": 0.7945379018783569,
+            "t95_halfwidth": 0.02112297984132273,
+            "t95_lower": 0.7643610559685121,
+            "t95_upper": 0.8066070156511576
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.014515964190165246,
+            "sample_std": 0.0085031436628525,
+            "min": -0.02233289480209355,
+            "max": -0.005462098121643111,
+            "t95_halfwidth": 0.021122979841322727,
+            "t95_lower": -0.03563894403148797,
+            "t95_upper": 0.006607015651157481
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.018144955237706557,
+            "sample_std": 0.010628929578565626,
+            "min": 0.0068276226520538885,
+            "max": 0.027916118502616938,
+            "t95_halfwidth": 0.026403724801653417,
+            "t95_lower": -0.00825876956394686,
+            "t95_upper": 0.044548680039359974
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 7.92245070139567e-06,
+            "sample_std": 4.273759366973242e-06,
+            "min": 4.9173831939697266e-06,
+            "max": 1.2814998626708984e-05,
+            "t95_halfwidth": 1.061660681444445e-05,
+            "t95_lower": -2.6941561130487797e-06,
+            "t95_upper": 1.853905751584012e-05
+          },
+          "success_below_5pct_count": 3
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.0449647381901741,
+        "sample_std": 0.004241053964368324,
+        "min": 0.041090305894613266,
+        "max": 0.049495816230773926,
+        "t95_halfwidth": 0.010535362090455592,
+        "t95_lower": 0.03442937609971851,
+        "t95_upper": 0.0555001002806297
+      },
+      "wall_seconds": {
+        "n": 3,
+        "mean": 13172.863934733343,
+        "sample_std": 94.57578315496731,
+        "min": 13064.067805300001,
+        "max": 13235.45531530003,
+        "t95_halfwidth": 234.9392695535759,
+        "t95_lower": 12937.924665179768,
+        "t95_upper": 13407.803204286918
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 17631.19140625,
+        "sample_std": 15.24034040199796,
+        "min": 17614.6279296875,
+        "max": 17644.62158203125,
+        "t95_halfwidth": 37.85910433251532,
+        "t95_lower": 17593.332301917486,
+        "t95_upper": 17669.050510582514
+      }
+    },
+    "model_st-0.05_n0.00_m64_uniform": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "model_st-0.05",
+      "noise": 0.0,
+      "sensors": 64,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7703508337338766,
+            "sample_std": 0.004121333185715788,
+            "min": 0.7655938267707825,
+            "max": 0.7728457450866699,
+            "t95_halfwidth": 0.010237959189324715,
+            "t95_lower": 0.7601128745445519,
+            "t95_upper": 0.7805887929232013
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.0296491662661235,
+            "sample_std": 0.004121333185715788,
+            "min": -0.034406173229217574,
+            "max": -0.027154254913330123,
+            "t95_halfwidth": 0.010237959189324715,
+            "t95_lower": -0.039887125455448216,
+            "t95_upper": -0.019411207076798782
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.037061457832654375,
+            "sample_std": 0.005151666482144735,
+            "min": 0.03394281864166265,
+            "max": 0.04300771653652197,
+            "t95_halfwidth": 0.012797448986655894,
+            "t95_lower": 0.024264008845998483,
+            "t95_upper": 0.04985890681931027
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 1.1175870895385742e-05,
+            "sample_std": 3.139869497076493e-06,
+            "min": 8.195638656616211e-06,
+            "max": 1.4454126358032227e-05,
+            "t95_halfwidth": 7.79986822766226e-06,
+            "t95_lower": 3.376002667723482e-06,
+            "t95_upper": 1.8975739123048004e-05
+          },
+          "success_below_5pct_count": 3
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.0034774175534645715,
+        "sample_std": 0.00028012302229097914,
+        "min": 0.0032692300155758858,
+        "max": 0.003795899683609605,
+        "t95_halfwidth": 0.0006958641636024996,
+        "t95_lower": 0.002781553389862072,
+        "t95_upper": 0.0041732817170670716
+      },
+      "wall_seconds": {
+        "n": 3,
+        "mean": 13143.29904303333,
+        "sample_std": 102.70973441336476,
+        "min": 13041.025406,
+        "max": 13246.439389499981,
+        "t95_halfwidth": 255.14512462010006,
+        "t95_lower": 12888.15391841323,
+        "t95_upper": 13398.44416765343
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 17631.19140625,
+        "sample_std": 15.24034040199796,
+        "min": 17614.6279296875,
+        "max": 17644.62158203125,
+        "t95_halfwidth": 37.85910433251532,
+        "t95_lower": 17593.332301917486,
+        "t95_upper": 17669.050510582514
+      }
+    },
+    "model_st-0.05_n0.05_m64_uniform": {
+      "runs": 3,
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "group": "model_st-0.05",
+      "noise": 0.05,
+      "sensors": 64,
+      "layout": "uniform",
+      "keff_bias": 0.0,
+      "sigma_t_model_bias": -0.05,
+      "sigma_s_model_bias": -0.05,
+      "regions": [
+        0
+      ],
+      "parameters": [
+        {
+          "region": 0,
+          "truth": 0.8,
+          "inferred": {
+            "n": 3,
+            "mean": 0.7691653172175089,
+            "sample_std": 0.008545122896187878,
+            "min": 0.7616379261016846,
+            "max": 0.7784537672996521,
+            "t95_halfwidth": 0.02122726203796151,
+            "t95_lower": 0.7479380551795474,
+            "t95_upper": 0.7903925792554705
+          },
+          "signed_error": {
+            "n": 3,
+            "mean": -0.03083468278249109,
+            "sample_std": 0.008545122896187878,
+            "min": -0.038362073898315474,
+            "max": -0.021546232700347945,
+            "t95_halfwidth": 0.02122726203796151,
+            "t95_lower": -0.0520619448204526,
+            "t95_upper": -0.009607420744529582
+          },
+          "absolute_relative_error": {
+            "n": 3,
+            "mean": 0.03854335347811386,
+            "sample_std": 0.010681403620234847,
+            "min": 0.02693279087543493,
+            "max": 0.04795259237289434,
+            "t95_halfwidth": 0.026534077547451886,
+            "t95_lower": 0.012009275930661978,
+            "t95_upper": 0.06507743102556575
+          },
+          "last_interval_relative_change": {
+            "n": 3,
+            "mean": 9.064873059590658e-06,
+            "sample_std": 4.66737893413994e-06,
+            "min": 6.332993507385254e-06,
+            "max": 1.4454126358032227e-05,
+            "t95_halfwidth": 1.1594412025326085e-05,
+            "t95_lower": -2.529538965735427e-06,
+            "t95_upper": 2.0659285084916743e-05
+          },
+          "success_below_5pct_count": 3
+        }
+      ],
+      "normalized_flux_relative_l2": {
+        "n": 3,
+        "mean": 0.04489943012595177,
+        "sample_std": 0.003995270207484436,
+        "min": 0.04118349030613899,
+        "max": 0.049125105142593384,
+        "t95_halfwidth": 0.009924801391044655,
+        "t95_lower": 0.034974628734907115,
+        "t95_upper": 0.05482423151699642
+      },
+      "wall_seconds": {
+        "n": 3,
+        "mean": 13226.918472866644,
+        "sample_std": 139.93161486548087,
+        "min": 13078.527766799962,
+        "max": 13356.485349299968,
+        "t95_halfwidth": 347.6094015534641,
+        "t95_lower": 12879.30907131318,
+        "t95_upper": 13574.527874420108
+      },
+      "peak_gpu_allocated_mib": {
+        "n": 3,
+        "mean": 17631.19140625,
+        "sample_std": 15.24034040199796,
+        "min": 17614.6279296875,
+        "max": 17644.62158203125,
+        "t95_halfwidth": 37.85910433251532,
+        "t95_lower": 17593.332301917486,
+        "t95_upper": 17669.050510582514
+      }
+    }
+  },
+  "interval_note": "Student-t intervals across three independent seeds are descriptive and very wide; they are not posterior detector-calibration intervals.",
+  "convergence_note": "Last-interval parameter changes and final PDE/measurement losses are reported to prevent interpreting an unfinished fit as physical non-identifiability."
+}

@@ -1,0 +1,8 @@
+{
+  "gloo_failure_fresh_replacement": true,
+  "fresh_replacement_same_frozen_seed": true,
+  "failed_partial_attempt_archive": ".\\CASE10\\results\\six_vacuum\\large_independent_20261214\\recovery_archive\\large_s1_global_gloo_timeout_outer049",
+  "power_interruption_resume_from_own_outer": 131,
+  "parent_checkpoint_used_for_initialization": false,
+  "not_an_additional_random_seed": true
+}

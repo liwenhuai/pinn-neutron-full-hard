@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "source": "l20_extension_weekend_night",
+  "seed_index": 4,
+  "arm": "global",
+  "remote_dir": "<REMOTE_HOME>/eaai_case10/CASE10/results/six_vacuum/large_independent_extension_20261219/large_s4_global",
+  "cuda_visible_devices": "1",
+  "physical_gpu_uuid": "GPU-51ddc880-a73c-6440-6a80-3fe9b0f6a699",
+  "retrieved_unix": 1797866735.6264534,
+  "initial_checkpoint_sha256": "857fd67382aaa06c03d19166a1bfdb4b86dd25095ea5ab94377515ad80e1b76a",
+  "final_checkpoint_sha256": "607e05bf5158559887aeab52505dfdc3ba903a6576449e9f4321f2eeabaf292f",
+  "retrieved_files": [
+    "initial_random.pt",
+    "outer_200.pt",
+    "run.json",
+    "completion.json",
+    "history.json",
+    "source_hashes.json",
+    "seed_provenance.json",
+    "training_state.json",
+    "job_finished.json",
+    "run.log",
+    "sampling_regions.json",
+    "night_state.json",
+    "progress.json",
+    "fresh_config_large_6V_s4.json"
+  ],
+  "intermediate_outer_checkpoints_retrieved": false,
+  "night_segment_json_evidence_retrieved": true,
+  "pre_outer_restarts_archived_remotely_not_retrieved": 1,
+  "physics_audit_status": "pending"
+}

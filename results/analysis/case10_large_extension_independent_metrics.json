@@ -1,0 +1,211 @@
+{
+  "status": "completed",
+  "matrix": "CASE10 six-vacuum large extension, seeds 4-5 x arms global/rod",
+  "reference": "480-grid S4 reference k=1.0111608129948553 (fields[-1])",
+  "trajectory_count": 4,
+  "per_trajectory": [
+    {
+      "seed_index": 4,
+      "arm": "global",
+      "k_eff": 1.0085951089859009,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.002537384732459458,
+      "global_relative_l2": 0.005226270997861086,
+      "rod_relative_l2": 0.02233816297288278,
+      "global_signed_balance_defect": 3.3970672443147123,
+      "global_symmetric_balance_defect": 0.0004572661906751708,
+      "negative_angular_volume_fraction": 6.944444444444444e-05,
+      "elapsed_training_seconds": 161432.54379701614,
+      "elapsed_training_seconds_basis": "sum_of_segment_training_elapsed_seconds",
+      "execution_site": null,
+      "segmented_same_trajectory": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_extension_20261219\\large_s4_global",
+      "checkpoint_sha256": "607e05bf5158559887aeab52505dfdc3ba903a6576449e9f4321f2eeabaf292f",
+      "REFL_relative_l2": 0.006322592080968045,
+      "FUEL_A_relative_l2": 0.005147613894299459,
+      "FUEL_B_relative_l2": 0.004264628193547978,
+      "ROD_relative_l2": 0.02233816297288278
+    },
+    {
+      "seed_index": 4,
+      "arm": "rod",
+      "k_eff": 1.007665753364563,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0034564824757603585,
+      "global_relative_l2": 0.004756952995211657,
+      "rod_relative_l2": 0.016030889777704154,
+      "global_signed_balance_defect": 4.178104612635138,
+      "global_symmetric_balance_defect": 0.0005616980453522529,
+      "negative_angular_volume_fraction": 8.680555555555556e-05,
+      "elapsed_training_seconds": 135323.37496566772,
+      "elapsed_training_seconds_basis": "mixed_segment_training_and_active_wall_seconds",
+      "execution_site": "l20_gpu1_then_local_gpu1_then_local_3x2080ti",
+      "segmented_same_trajectory": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_extension_20261219\\large_s4_rod",
+      "checkpoint_sha256": "67d3f72ec2df8a1494ffa4dc03203cc624c717bdbf5e4ff49cca2cf2d8230430",
+      "REFL_relative_l2": 0.007449162259145551,
+      "FUEL_A_relative_l2": 0.004436806554688023,
+      "FUEL_B_relative_l2": 0.0047331722039637165,
+      "ROD_relative_l2": 0.016030889777704154
+    },
+    {
+      "seed_index": 5,
+      "arm": "global",
+      "k_eff": 1.0084694623947144,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0026616444837984643,
+      "global_relative_l2": 0.005223928329813003,
+      "rod_relative_l2": 0.02439004604004601,
+      "global_signed_balance_defect": 3.2693424495763566,
+      "global_symmetric_balance_defect": 0.0004397692759192032,
+      "negative_angular_volume_fraction": 8.969907407407407e-05,
+      "elapsed_training_seconds": 139548.34890151024,
+      "elapsed_training_seconds_basis": "sum_of_segment_training_elapsed_seconds",
+      "execution_site": "l20_gpu0_then_local_3x2080ti",
+      "segmented_same_trajectory": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_extension_20261219\\large_s5_global",
+      "checkpoint_sha256": "30d6eabbb78e42f721f5bfd44a781eb148cb6580ac74e517ab523ed078caf376",
+      "REFL_relative_l2": 0.005689108704118636,
+      "FUEL_A_relative_l2": 0.00520595986130907,
+      "FUEL_B_relative_l2": 0.0040284929645146,
+      "ROD_relative_l2": 0.02439004604004601
+    },
+    {
+      "seed_index": 5,
+      "arm": "rod",
+      "k_eff": 1.007739543914795,
+      "k_ref": 1.0111608129948553,
+      "k_relative_error": -0.0033835063978866486,
+      "global_relative_l2": 0.004749443518151363,
+      "rod_relative_l2": 0.014050681346632373,
+      "global_signed_balance_defect": 3.5372690117239927,
+      "global_symmetric_balance_defect": 0.00047563867798113224,
+      "negative_angular_volume_fraction": 4.050925925925926e-05,
+      "elapsed_training_seconds": 155052.15983486176,
+      "elapsed_training_seconds_basis": "sum_of_segment_training_elapsed_seconds",
+      "execution_site": "l20_extension_gpu0_continuous",
+      "segmented_same_trajectory": true,
+      "run_dir": ".\\CASE10\\results\\six_vacuum\\large_independent_extension_20261219\\large_s5_rod",
+      "checkpoint_sha256": "82c667c0a2bbf84a9c966a61fe639aeaf65c1fe5bf5ec44499610c266ac9accc",
+      "REFL_relative_l2": 0.007320378584806674,
+      "FUEL_A_relative_l2": 0.004479074004877879,
+      "FUEL_B_relative_l2": 0.004534594787241333,
+      "ROD_relative_l2": 0.014050681346632373
+    }
+  ],
+  "per_arm_summary": {
+    "global": {
+      "n_seeds": 2,
+      "statistics_note": "two seeds per arm: descriptive mean/std only, no significance claims",
+      "k_eff": {
+        "mean": 1.0085322856903076,
+        "std": 8.884555666096462e-05
+      },
+      "k_ref": {
+        "mean": 1.0111608129948553,
+        "std": 0.0
+      },
+      "k_relative_error": {
+        "mean": -0.002599514608128961,
+        "std": 8.786491280036565e-05
+      },
+      "global_relative_l2": {
+        "mean": 0.005225099663837045,
+        "std": 1.6565164628683965e-06
+      },
+      "rod_relative_l2": {
+        "mean": 0.023364104506464395,
+        "std": 0.0014509004309929726
+      },
+      "global_signed_balance_defect": {
+        "mean": 3.3332048469455344,
+        "std": 0.09031506848515121
+      },
+      "global_symmetric_balance_defect": {
+        "mean": 0.000448517733297187,
+        "std": 1.2372187073787674e-05
+      },
+      "negative_angular_volume_fraction": {
+        "mean": 7.957175925925927e-05,
+        "std": 1.4322185961533081e-05
+      },
+      "elapsed_training_seconds": {
+        "mean": 150490.4463492632,
+        "std": 15474.462611420255
+      },
+      "REFL_relative_l2": {
+        "mean": 0.00600585039254334,
+        "std": 0.00044794039153917036
+      },
+      "FUEL_A_relative_l2": {
+        "mean": 0.005176786877804264,
+        "std": 4.125682892738242e-05
+      },
+      "FUEL_B_relative_l2": {
+        "mean": 0.004146560579031289,
+        "std": 0.00016697282172654037
+      },
+      "ROD_relative_l2": {
+        "mean": 0.023364104506464395,
+        "std": 0.0014509004309929726
+      }
+    },
+    "rod": {
+      "n_seeds": 2,
+      "statistics_note": "two seeds per arm: descriptive mean/std only, no significance claims",
+      "k_eff": {
+        "mean": 1.007702648639679,
+        "std": 5.217779845648681e-05
+      },
+      "k_ref": {
+        "mean": 1.0111608129948553,
+        "std": 0.0
+      },
+      "k_relative_error": {
+        "mean": -0.0034199944368235036,
+        "std": 5.160187952889781e-05
+      },
+      "global_relative_l2": {
+        "mean": 0.0047531982566815095,
+        "std": 5.310002152498854e-06
+      },
+      "rod_relative_l2": {
+        "mean": 0.015040785562168264,
+        "std": 0.0014002188097736307
+      },
+      "global_signed_balance_defect": {
+        "mean": 3.8576868121795655,
+        "std": 0.45313919903002725
+      },
+      "global_symmetric_balance_defect": {
+        "mean": 0.0005186683616666926,
+        "std": 6.085316225274372e-05
+      },
+      "negative_angular_volume_fraction": {
+        "mean": 6.36574074074074e-05,
+        "std": 3.273642505493276e-05
+      },
+      "elapsed_training_seconds": {
+        "mean": 145187.76740026474,
+        "std": 13950.357565577653
+      },
+      "REFL_relative_l2": {
+        "mean": 0.007384770421976113,
+        "std": 9.106380943113973e-05
+      },
+      "FUEL_A_relative_l2": {
+        "mean": 0.004457940279782951,
+        "std": 2.9887600652711963e-05
+      },
+      "FUEL_B_relative_l2": {
+        "mean": 0.004633883495602524,
+        "std": 0.00014041543795490413
+      },
+      "ROD_relative_l2": {
+        "mean": 0.015040785562168264,
+        "std": 0.0014002188097736307
+      }
+    }
+  },
+  "site_migration_note": "large_s4_rod trained on L20 GPU1 through outer 46 then resumed locally after GPU1 was permanently released to other users"
+}
