@@ -1,112 +1,25 @@
 {
-  "deterministic_path": ".\\EAAI_revision\\results\\reference_conservative\\product_s32\\product_s32_mesh80.npz",
-  "openmc_path": ".\\EAAI_revision\\reference_update_20261225\\openmc_case7_calc4_100cube.npz",
-  "openmc_metadata": {
-    "x": {
-      "shape": [
-        100
-      ],
-      "dtype": "float64"
+  "deterministic_path": "results/reference_conservative/product_s32/product_s32_mesh80.npz",
+  "openmc_path": "reference_update_20261226/case7_final/case7_openmc_reference.npz",
+  "openmc_sha256": "8f6e53f2a57479da17a4db9dda4cffb55d549358333d4231848470412bf2f55e",
+  "openmc_provenance": {
+    "purpose": "Fresh Monte Carlo reference adopted for the revised CASE7 analysis",
+    "openmc_version": "0.15.0",
+    "python_version": "3.12.16",
+    "settings": {
+      "particles": 1000000,
+      "batches": 200,
+      "inactive": 50,
+      "seed": 20261226,
+      "run_mode": "eigenvalue",
+      "energy_mode": "multi-group"
     },
-    "y": {
-      "shape": [
-        100
-      ],
-      "dtype": "float64"
-    },
-    "z": {
-      "shape": [
-        100
-      ],
-      "dtype": "float64"
-    },
-    "scalar_flux": {
-      "shape": [
-        1000000
-      ],
-      "dtype": "float64"
-    },
-    "scalar_flux_raw": {
-      "shape": [
-        1000000
-      ],
-      "dtype": "float64"
-    },
-    "keff": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "keff_std": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "interfaces_x": {
-      "shape": [
-        1
-      ],
-      "dtype": "float64"
-    },
-    "interfaces_y": {
-      "shape": [
-        1
-      ],
-      "dtype": "float64"
-    },
-    "interfaces_z": {
-      "shape": [
-        1
-      ],
-      "dtype": "float64"
-    },
-    "sigma_t_fuel": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "sigma_s_fuel": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "nu_sigma_f_fuel": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "sigma_t_ref": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "sigma_s_ref": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "x_end": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "y_end": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "z_end": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "leakage_xplus": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "leakage_yplus": {
-      "shape": [],
-      "dtype": "float64"
-    },
-    "leakage_zplus": {
-      "shape": [],
-      "dtype": "float64"
-    }
-  },
-  "openmc_generator": {
-    "path": ".\\EAAI_revision\\case7_training\\openmc_3d.py",
-    "sha256": "13c63d35cc500b58af8b10bcf5f981829421de47c05de9bbf1cf765d9972b3d5",
-    "script_defaults_not_verified_as_run_configuration": {
+    "mesh": [
+      100,
+      100,
+      100
+    ],
+    "config": {
       "x_end": 1.0,
       "y_end": 1.0,
       "z_end": 1.0,
@@ -119,40 +32,85 @@
       "interfaces_z": [
         0.5
       ],
-      "sigma_t_fuel": 1.0,
-      "sigma_s_fuel": 0.7,
+      "Sigma_t_fuel": 1.0,
+      "Sigma_s_fuel": 0.7,
       "nu_sigma_f_fuel": 0.8,
-      "sigma_t_ref": 0.8,
-      "sigma_s_ref": 0.75,
+      "Sigma_t_ref": 0.8,
+      "Sigma_s_ref": 0.75,
       "nu": 1.0,
-      "nx": 20,
-      "ny": 20,
-      "nz": 20,
-      "particles": 100000,
-      "batches": 100,
-      "inactive": 20,
-      "output": "openmc_3d_8region.npz"
+      "nx": 100,
+      "ny": 100,
+      "nz": 100,
+      "particles": 1000000,
+      "batches": 200,
+      "inactive": 50,
+      "seed": 20261226
     },
-    "explicit_random_seed_in_script": false,
-    "actual_configuration_evidence": "The archived NPZ verifies material data and a 100-cubed tally mesh, but contains no particles, batches, inactive batches, seed, or OpenMC version."
+    "keff": 0.4835470133611203,
+    "keff_std": 3.3781466115539226e-05,
+    "output_npz": "case7_openmc_100cube_seed20261226.npz",
+    "output_npz_sha256": "8bdac89754d75c677cf6d48131102da89690244fce70ea86bc0ef2fa7cdf8181",
+    "statepoint_file": "statepoint.200.h5",
+    "statepoint_sha256": "d5ac422333a2b5596ae39f22cf77ef8ca3d0139cd509ca83c162ae50dad74b38",
+    "uncertainty_note": "scalar_flux_raw_std is the OpenMC tally standard deviation; scalar_flux_std uses the same mean-flux normalization as scalar_flux. No normalization-uncertainty propagation is applied.",
+    "retained_files": [
+      "settings.xml",
+      "geometry.xml",
+      "materials.xml",
+      "tallies.xml",
+      "mgxs_multi.h5",
+      "run.log",
+      "statepoint.200.h5",
+      "statepoint.200.compressed.h5"
+    ],
+    "command": "python case7_training/openmc_3d_with_provenance.py --nx 100 --ny 100 --nz 100 --particles 1000000 --batches 200 --inactive 50 --seed 20261226 --output case7_openmc_100cube_seed20261226.npz",
+    "standardized_reference": "case7_openmc_reference.npz",
+    "standardized_reference_sha256": "8f6e53f2a57479da17a4db9dda4cffb55d549358333d4231848470412bf2f55e",
+    "retained_file_sha256": {
+      "settings.xml": "457518ed9f39aef5caaca51ffe14e714bf11f570b515d5f5cb53df7c46501e95",
+      "geometry.xml": "4c0ecad760db25fda3e0dffe8393171a77ced5eb1bf5a3b1687f74fc79e30ec5",
+      "materials.xml": "db0a7f35f8077d7cf73927415969fb11bb685274a00c8d6a4f5a59809ea3d077",
+      "tallies.xml": "fb205687190d99041d3153657958936bf35a3794ac26c950ad8cdfb3b24a5b8d",
+      "mgxs_multi.h5": "989641fd9269773e95bcd852d1565e2028f9fd7346d11b57b8d1ebbd73e5f249",
+      "run.log": "15f10425b0b2c4fb834734d114fd867c1126820aa41540430938637cbac4546a",
+      "statepoint.200.h5": "d5ac422333a2b5596ae39f22cf77ef8ca3d0139cd509ca83c162ae50dad74b38",
+      "statepoint.200.compressed.h5": "a78ae03b5f9ef9a568bdafccf8ec234dd3ffdc76e68074c66eb8a6d23938113d"
+    },
+    "cross_section_provenance": "One-group isotropic MGXS library generated directly from the CASE7 macroscopic cross sections",
+    "raw_mesh_tally_order": "(z,y,x)",
+    "analysis_array_order": "(x,y,z)",
+    "compressed_statepoint": {
+      "file": "statepoint.200.compressed.h5",
+      "source_file": "statepoint.200.h5",
+      "source_sha256": "d5ac422333a2b5596ae39f22cf77ef8ca3d0139cd509ca83c162ae50dad74b38",
+      "sha256": "a78ae03b5f9ef9a568bdafccf8ec234dd3ffdc76e68074c66eb8a6d23938113d",
+      "bytes": 58205570,
+      "transformation": "h5repack -f GZIP=4; numerical content unchanged"
+    }
   },
-  "orientation": "OpenMC (z,y,x) transposed to deterministic (x,y,z)",
+  "orientation": "OpenMC tally converted from (z,y,x) to standardized (x,y,z)",
   "deterministic_k_eff": 0.4834699558770621,
-  "openmc_k_eff": 0.4835466404116936,
-  "openmc_keff_std": 4.045601523553166e-05,
-  "deterministic_minus_openmc_pcm": -15.858766915681546,
-  "deterministic_minus_openmc_in_openmc_std": -1.8955038993595412,
-  "normalized_flux_relative_l2": 0.006059714605714076,
+  "openmc_k_eff": 0.4835470133611203,
+  "openmc_keff_std": 3.3781466115539226e-05,
+  "deterministic_minus_openmc_pcm": -15.93588253655115,
+  "deterministic_minus_openmc_in_openmc_std": -2.281058015501096,
+  "normalized_flux_relative_l2": 0.004530024619678719,
   "region_flux_relative_l2": {
-    "0": 0.0045925090852709,
-    "1": 0.006711516560847399,
-    "2": 0.006892052718641614,
-    "3": 0.007314598789556589,
-    "4": 0.006897331715137969,
-    "5": 0.007341854749616151,
-    "6": 0.007588208467210293,
-    "7": 0.009513925868052064
+    "0": 0.0033868326065501857,
+    "1": 0.004925415600048953,
+    "2": 0.005190846483880973,
+    "3": 0.005470456082495302,
+    "4": 0.005251665224441624,
+    "5": 0.005439164007288422,
+    "6": 0.005805394025223606,
+    "7": 0.00725781727583296
   },
   "normalization": "Each field has unit arithmetic mean on the common S32 cell-centered grid.",
-  "caveat": "The archived NPZ provides a k-eff standard error but no voxel-wise flux standard errors; spatial flux differences therefore do not include Monte Carlo confidence intervals."
+  "interpolated_voxel_standard_error": {
+    "median": 0.0071057069081455135,
+    "maximum": 0.018716214049469153,
+    "median_relative": 0.00822852184900125,
+    "maximum_relative": 0.022499253124427666
+  },
+  "uncertainty_note": "OpenMC voxel-wise tally standard deviations are retained and interpolated for diagnostics. No spatial covariance or normalization-uncertainty propagation is assumed."
 }

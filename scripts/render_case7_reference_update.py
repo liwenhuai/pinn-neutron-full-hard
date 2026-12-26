@@ -33,14 +33,16 @@ names = [
     'case7_high_sampling_refinement', 'case7_source_iteration_sensitivity',
     'case7_structural_ablation_and_residuals', 'case7_isolated_cost_accuracy',
 ]
-destination = ROOT / 'revision_submission' / 'figures'
+submission = ROOT / 'revision_submission'
+destination = submission / 'figures' if submission.is_dir() else ROOT / 'results' / 'figures'
 destination.mkdir(parents=True, exist_ok=True)
 copied = []
 for name in names:
     for suffix in ('.png', '.pdf'):
         source = ROOT / 'results' / 'figures' / (name + suffix)
         target = destination / source.name
-        shutil.copy2(source, target)
+        if source.resolve() != target.resolve():
+            shutil.copy2(source, target)
         copied.append(str(target.relative_to(ROOT)))
 print('Copied updated figure assets:')
 print('\n'.join(copied))

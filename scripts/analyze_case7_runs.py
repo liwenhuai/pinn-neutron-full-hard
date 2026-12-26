@@ -40,12 +40,21 @@ def main():
         ROOT / 'results' / 'case7_optimization20'])
     ap.add_argument('--output', type=Path, default=ROOT / 'results' / 'analysis' / 'case7_controlled_metrics')
     ap.add_argument('--reference', type=Path,
-                    default=ROOT / 'reference_update_20261225' / 'case7_openmc_reference.npz')
+                    default=ROOT / 'reference_update_20261226' / 'case7_final' / 'case7_openmc_reference.npz')
     ap.add_argument('--surface-replicates', type=int, default=200)
     args = ap.parse_args()
     with np.load(args.reference) as ref:
         reference = {key: ref[key] for key in ('x', 'y', 'z', 'phi', 'k_eff')}
     reference_k = float(reference['k_eff'])
+    # Checkpoint tensors are unchanged by a reference-only reanalysis. Preserve
+    # their previously verified state digests when the lightweight analysis
+    # environment does not include PyTorch; never install training dependencies.
+    previous_checkpoint_hashes = {}
+    previous_path = args.output.with_suffix('.json')
+    if previous_path.is_file():
+        previous = json.loads(previous_path.read_text(encoding='utf-8'))
+        previous_checkpoint_hashes = {r['name']: r.get('checkpoint_state_sha256', '')
+                                      for r in previous.get('records', [])}
     records = []
     for run_root in args.run_roots:
         if not run_root.exists():
@@ -81,7 +90,12 @@ def main():
             record['k_error_over_10pct'] = record['absolute_k_relative_error'] > .1
             record['flux_l2_over_1'] = record['normalized_flux_relative_l2'] > 1.
             checkpoints = list(directory.glob('*final_ckpt.pt'))
-            record['checkpoint_state_sha256'] = checkpoint_digest(checkpoints[0])[0] if checkpoints else ''
+            try:
+                record['checkpoint_state_sha256'] = checkpoint_digest(checkpoints[0])[0] if checkpoints else ''
+            except ModuleNotFoundError as exc:
+                if exc.name != 'torch' or directory.name not in previous_checkpoint_hashes:
+                    raise
+                record['checkpoint_state_sha256'] = previous_checkpoint_hashes[directory.name]
             history_files = sorted(directory.glob('*outer_history.npz'), key=lambda p: ('SN' not in p.name, p.name))
             if history_files:
                 with np.load(history_files[0]) as hist:

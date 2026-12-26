@@ -99,14 +99,13 @@ def reference_convergence():
 
 def openmc_comparison():
     det_path = ROOT / 'results' / 'reference_conservative' / 'product_s32' / 'product_s32_mesh80.npz'
-    mc_path = ROOT / 'reference_update_20261225' / 'openmc_case7_calc4_100cube.npz'
+    mc_path = ROOT / 'reference_update_20261226' / 'case7_final' / 'case7_openmc_reference.npz'
     comparison = json.loads((ANALYSIS / 'case7_openmc_comparison.json').read_text(encoding='utf-8'))
     with np.load(det_path) as det, np.load(mc_path) as mc:
         x, y, z = (mc[key] for key in ('x', 'y', 'z'))
-        mc_phi = mc['scalar_flux'] if 'scalar_flux' in mc else mc['phi']
-        if mc_phi.ndim == 1:
-            mc_phi = mc_phi.reshape(len(z), len(y), len(x))
-        mc_phi = mc_phi.transpose(2, 1, 0)
+        mc_phi = mc['phi']
+        if mc_phi.shape != (len(x), len(y), len(z)):
+            raise ValueError(f'Unexpected standardized OpenMC shape: {mc_phi.shape}')
         rx, ry, rz = (det[key] for key in ('x', 'y', 'z'))
         RX, RY, RZ = np.meshgrid(rx, ry, rz, indexing='ij')
         interp = RegularGridInterpolator((x, y, z), mc_phi, bounds_error=True)

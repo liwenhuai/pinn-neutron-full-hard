@@ -22,13 +22,13 @@ The manuscript contains nine cases, CASE1–CASE9. **The manuscript's CASE9 is s
 | `data/supplementary` | Direction-, location-, seed-, configuration-, and trajectory-level CSV records |
 | `results` | Analysis outputs and current figure assets |
 | `provenance` | File hashes, run inventory, and records of excluded large files |
-| `reference_update_20261225` | Provenance for the adopted CASE7 reference update |
+| `reference_update_20261226/case7_final` | Fresh CASE7 OpenMC reference, complete inputs, statepoint, uncertainties, and provenance |
 
 ## Environment
 
 The current authors' local Python environment is recorded in `provenance/runtime_environment.json`; core package constraints are listed in `requirements.txt`. The principal environment is Python 3.12.16 with PyTorch 2.4.1+cu118. A CUDA-compatible PyTorch build is required for GPU training; CPU-only execution is generally limited to lightweight analysis and validation.
 
-OpenMC is optional and is needed only to generate new Monte Carlo results, not to read the archived NPZ outputs or run the deterministic/PINN analysis. Historical NPZ files do not establish every original OpenMC version or run setting.
+OpenMC is optional and is needed only to regenerate the CASE7 Monte Carlo reference, not to read the supplied NPZ output or run the deterministic/PINN analysis. The adopted CASE7 result was generated with OpenMC 0.15.0 using 1,000,000 particles per batch, 200 batches including 50 inactive batches, seed 20261226, and a `100^3` tally mesh. The generation script, XML inputs, MGXS library, gzip-repacked HDF5 statepoint, run log, voxel-wise tally standard deviations, and SHA-256 provenance are supplied. The compressed statepoint retains the numerical content of the original and is below GitHub's single-file size limit.
 
 Install the Python dependencies in a new environment using the requirements file appropriate for the target CUDA platform. Do not overwrite an existing shared environment merely to match these versions.
 
@@ -88,7 +88,7 @@ Inspect each script's embedded protocol and the corresponding archived configura
 | CASE7 | `case7_training/train_3d_8region.py` | `scripts/run_case7_*.py`, deterministic/OpenMC reference scripts |
 | CASE8 | `legacy/case8/inverse_3d_8region.py` | `legacy/case8/inverse_3d_8region_ddp.py` |
 
-Random seeds, completed run metadata, metrics, and checkpoint hashes are retained in the run records where available. Some original scripts contain their configurations directly rather than using separate configuration files. The repository distinguishes surviving script settings from metadata that can actually be established for an archived result.
+Random seeds, completed run metadata, metrics, and checkpoint hashes are retained in the run records. Some original training scripts contain their configurations directly rather than using separate configuration files. Current reference results are linked to their actual generation inputs and post-processing scripts.
 
 ## CASE9 fresh-run staging
 
@@ -112,20 +112,25 @@ The staging script copies the relevant source snapshot, rewrites case/reference 
 
 ## Large files and archival limitations
 
-GitHub's single-file limit is enforced below 100 MB in this curated repository. Some large checkpoints and the finest CASE9 reference array are not included. Their sizes, known hashes, source-relative provenance, and exclusion status are recorded in:
+GitHub's single-file limit is enforced below 100 MB in this curated repository. Some large checkpoints and the finest CASE9 reference array are not included. The original uncompressed CASE7 statepoint is also excluded; the supplied gzip-repacked statepoint contains the same numerical data, and both original and compressed hashes are recorded in the CASE7 provenance JSON. The CASE9 exclusions are listed in:
 
 ```text
 provenance/case10_excluded_large_files.json
 ```
 
-Consequently, the GitHub package contains the full analysis records and feasible smaller checkpoints, but it is not a byte-for-byte copy of every large local checkpoint. A separate full permanent archive must supply those excluded files if complete checkpoint-level reproduction is required.
+Consequently, the GitHub package contains the full analysis records and feasible smaller checkpoints, but it is not a byte-for-byte copy of every large local checkpoint. The excluded local checkpoints are not required to read the included aggregate analyses or regenerate their figures and tables.
 
-Additional limitations are stated explicitly in the manuscript and Supplementary Material:
+The reference-validation workflow is:
 
-- Original OpenSN input decks and complete solver metadata were not recovered.
-- The adopted CASE7 OpenMC NPZ does not establish every actual particle, batch, inactive-batch, seed, software-version, or voxel-wise uncertainty setting.
-- Script defaults are not silently substituted for unavailable historical run metadata.
-- Physical peak GPU memory and energy use are not claimed where reliable measurements are unavailable.
+```bash
+python scripts/prepare_case7_openmc_rerun.py
+python scripts/compare_case7_openmc.py
+python scripts/summarize_case7_reference.py
+python scripts/analyze_case7_runs.py
+python scripts/plot_revision_figures.py
+```
+
+The actual OpenMC generation command and all input files are retained under `reference_update_20261226/case7_final`. Physical peak GPU memory and energy use are not claimed where reliable measurements are unavailable.
 
 ## License
 

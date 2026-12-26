@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <cross_sections>mgxs_multi.h5</cross_sections>
+  <material id="1" name="fuel">
+    <density units="macro" value="1.0"/>
+    <macroscopic name="fuel"/>
+  </material>
+  <material id="2" name="reflector">
+    <density units="macro" value="1.0"/>
+    <macroscopic name="reflector"/>
+  </material>
+</materials>

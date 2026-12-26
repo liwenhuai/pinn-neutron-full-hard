@@ -34,7 +34,7 @@ def main():
     records.sort(key=lambda r: (r['family'], r['order'], r['mesh']))
     import hashlib
     import numpy as np
-    reference_path = ROOT / 'reference_update_20261225' / 'case7_openmc_reference.npz'
+    reference_path = ROOT / 'reference_update_20261226' / 'case7_final' / 'case7_openmc_reference.npz'
     with np.load(reference_path) as reference:
         openmc_k = float(reference['k_eff'])
         openmc_std = float(reference['keff_std'])
@@ -44,9 +44,10 @@ def main():
         sha256=hashlib.sha256(reference_path.read_bytes()).hexdigest(),
         mesh=mesh, k_eff=openmc_k, k_eff_standard_error=openmc_std,
         normalization='Unit arithmetic mean of the scalar-flux field.',
-        metadata_limitations=('The surviving archive does not contain particles, batches, inactive batches, '
-                              'random seed, OpenMC version, statepoint, XML inputs, run log, or voxel-wise '
-                              'flux standard deviations. Script defaults are not treated as actual run settings.'))
+        configuration=('Fresh OpenMC 0.15.0 eigenvalue run: 1,000,000 particles per batch, '
+                       '200 batches including 50 inactive batches, seed 20261226, 100-cubed tally. '
+                       'XML inputs, MGXS library, statepoint, run log, voxel-wise standard deviations, '
+                       'and SHA-256 provenance are retained.'))
     highest = next(r for r in records if r['family'] == 'product' and r['order'] == 32 and r['mesh'] == 80)
     for r in records:
         r['k_minus_openmc_pcm'] = (r['k_eff'] - openmc_k) / openmc_k * 1e5

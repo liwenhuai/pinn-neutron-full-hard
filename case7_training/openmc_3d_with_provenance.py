@@ -410,8 +410,7 @@ def write_provenance(res, config, output_filename):
     output = Path(output_filename).resolve()
     statepoint = Path(res['statepoint_file']).resolve()
     payload = {
-        'historical_result_used_in_manuscript': False,
-        'purpose': 'Future reproducible OpenMC runs; not a reconstruction of the archived historical run.',
+        'purpose': 'Fresh reproducible OpenMC reference calculation with complete run metadata.',
         'openmc_version': res['openmc_version'],
         'python_version': platform.python_version(),
         'settings': {

@@ -79,7 +79,7 @@ def main():
                    '--inner_log_freq', '100', '--n_interior', str(opts.get('n_interior', 1000)),
                    '--n_bc_per_face', str(opts.get('n_bc_per_face', 100)),
                    '--pde_chunk_size', '500', '--plot_freq', str(args.outer),
-                   '--ref_path', str(ROOT / 'case7_training' / 'openmc_3d_8region.npz'),
+                   '--ref_path', str(ROOT / 'reference_update_20261226' / 'case7_final' / 'case7_openmc_reference.npz'),
                    '--save_dir', str(output), '--run_tag', name]
             if 'lr' in opts:
                 cmd.extend(('--lr', str(opts['lr'])))

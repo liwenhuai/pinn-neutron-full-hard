@@ -75,7 +75,7 @@ def main():
                    '--n_outer_iters', str(args.outer), '--inner_epochs', str(args.inner),
                    '--inner_log_freq', '100', '--n_interior', str(args.n_interior),
                    '--n_bc_per_face', str(args.nbc), '--pde_chunk_size', '500',
-                   '--plot_freq', str(args.outer), '--ref_path', str(ROOT / 'case7_training' / 'openmc_3d_8region.npz'),
+                   '--plot_freq', str(args.outer), '--ref_path', str(ROOT / 'reference_update_20261226' / 'case7_final' / 'case7_openmc_reference.npz'),
                    '--save_dir', str(output), '--run_tag', tag]
             for key, value in job['options'].items():
                 if isinstance(value, bool):

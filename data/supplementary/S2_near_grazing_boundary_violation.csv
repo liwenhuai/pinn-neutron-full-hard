@@ -1,4 +1,4 @@
-implementation,face,probe_index,omega_x,omega_y,omega_z,normal_component,max_abs_corrected,max_relative_to_free
+﻿implementation,face,probe_index,omega_x,omega_y,omega_z,normal_component,max_abs_corrected,max_relative_to_free
 hard_char_original_seed101,right,0,-1e-08,-0.37365814114725077,-0.9275664900988937,-1e-08,0.4356425404548645,0.9636434316635132
 hard_char_original_seed101,right,1,-1e-06,-0.37365814114706397,-0.92756649009843,-1e-06,0.43568456172943115,0.9637521505355835
 hard_char_original_seed101,right,2,-0.0001,-0.3736581392789601,-0.9275664854610612,-0.0001,0.4398902952671051,0.9745986461639404

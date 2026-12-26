@@ -2118,7 +2118,7 @@ def main():
     parser.add_argument('--phi_old_from_net', action='store_true',
                         help='Use previous-iterate network (no_grad) as fixed source instead of grid interp.')
     # I/O
-    parser.add_argument('--ref_path', type=str, default='openmc_3d_8region.npz')
+    parser.add_argument('--ref_path', type=str, default='../reference_update_20261226/case7_final/case7_openmc_reference.npz')
     parser.add_argument('--plot_freq', type=int, default=1)
     parser.add_argument('--output', type=str, default='output.npz')
     parser.add_argument('--save_dir', type=str, default='case3d_results')
