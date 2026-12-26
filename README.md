@@ -21,7 +21,6 @@ The manuscript contains nine cases, CASE1–CASE9. **The manuscript's CASE9 is s
 | `scripts` | Controlled experiments, reference generation, audits, analysis, and figure regeneration |
 | `data/supplementary` | Direction-, location-, seed-, configuration-, and trajectory-level CSV records |
 | `results` | Analysis outputs and current figure assets |
-| `paper_assets` | Revised manuscript, response letter, Supplementary Material, PDFs, and figures |
 | `provenance` | File hashes, run inventory, and records of excluded large files |
 | `reference_update_20261225` | Provenance for the adopted CASE7 reference update |
 
@@ -127,10 +126,6 @@ Additional limitations are stated explicitly in the manuscript and Supplementary
 - The adopted CASE7 OpenMC NPZ does not establish every actual particle, batch, inactive-batch, seed, software-version, or voxel-wise uncertainty setting.
 - Script defaults are not silently substituted for unavailable historical run metadata.
 - Physical peak GPU memory and energy use are not claimed where reliable measurements are unavailable.
-
-## Manuscript and response documents
-
-`paper_assets` contains the current revised manuscript, point-by-point response, Supplementary Material, bibliography, compiled PDFs, and figure files. The source TeX and PDF in that directory are synchronized copies of the same revision.
 
 ## License
 
